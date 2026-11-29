@@ -16,7 +16,7 @@
 1. `bash install.sh` מהתיקייה הזאת. הוא מתקין את uv, את ספריות הפייתון, את ffmpeg, את מודל התמלול (1.7GB, לוקח זמן), את פונט הכותרות Larken, ואת הפאנל "בוחר פריימים" לפרמייר.
    - הוא משנה דברים בפרמייר: מתקין פאנל, מפעיל `PlayerDebugMode`, ויוצר פריסת קיצורים חדשה בשם Frame Picker (עם גיבוי של ההגדרות). **לפני שמריצים, להסביר את זה לקרני ולקבל אישור.** בלי הפאנל: `bash install.sh --no-frame-picker`.
 2. אם משהו נכשל, לתקן ולהריץ שוב. כל שלב בודק מה כבר קיים.
-3. **בדיקה:** ליצור קליפ בדיקה קצר עם `bin/ffmpeg -f lavfi -i testsrc=duration=3:size=1280x720:rate=30 -f lavfi -i sine=duration=3 -shortest test.mp4`, לפתוח פרויקט עם `uv run tools/new_project.py test`, לשים אותו ב-`raw/`, ולהריץ `ingest.py` ו-`sheet.py`. אחר כך למחוק את פרויקט הבדיקה.
+3. **בדיקה:** ליצור קליפ בדיקה קצר עם `bin/ffmpeg -f lavfi -i testsrc=duration=3:size=1280x720:rate=30 -f lavfi -i sine=duration=3 -shortest test.mp4`, לפתוח פרויקט עם `uv run tools/new_project.py test`, לשים אותו ב-`raw/`, ולהריץ `uv run tools/ingest.py test` ואז `uv run tools/sheet.py projects/test/work/proxies/test.mp4`. להסתכל בדף שנוצר (`test_sheet.jpg`). אחר כך למחוק את פרויקט הבדיקה.
 
 ## שלב 2: הזיכרון
 
