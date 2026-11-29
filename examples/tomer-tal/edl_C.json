@@ -1,0 +1,341 @@
+{
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "grade": "curves=all='0/0 0.12/0.02 0.30/0.20 0.50/0.52 0.70/0.82 0.85/0.95 1/1',eq=saturation=1.55",
+ "captions": {
+  "enabled": false
+ },
+ "texts": [],
+ "loudness": -14,
+ "name": "style_C",
+ "title": "סגנון C - בואו (המקום והאנשים)",
+ "clips": [
+  {
+   "src": "raw/Video_27-10-2026__12_43_05.mp4",
+   "in": 2.0,
+   "out": 3.98,
+   "why": "C: הוק: השף הולך למצלמה ומצביע, 'בואו'",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true,
+   "zoom": 1.0,
+   "zoom_end": 1.08
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_45_06.mp4",
+   "in": 3.6,
+   "out": 4.59,
+   "why": "C: הצוות יושב בחוץ",
+   "no_captions": true,
+   "rotate": "ccw",
+   "zoom": 1.5,
+   "frame": {
+    "x": 0.5,
+    "y": 0.6
+   },
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_22_21.mp4",
+   "in": 1.5,
+   "out": 2.49,
+   "why": "C: שף ליד הדלפק והחלונות",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_24_41.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "C: דרופ: הבר",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_31_22.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "C: הצוות בדלפק",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_47_51.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "C: מלצרית עם צלחות",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_24_41.mp4",
+   "in": 2.7,
+   "out": 3.69,
+   "why": "C: אנשים בבר (משקה)",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_53_11.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "C: מלצרית עורכת שולחן (ערב)",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_39_19.mp4",
+   "in": 1.1,
+   "out": 2.09,
+   "why": "C: צלחת על הפס",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_22_36.mp4",
+   "in": 2.0,
+   "out": 2.99,
+   "why": "C: מנות על השולחן",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_49_18.mp4",
+   "in": 3.5,
+   "out": 4.49,
+   "why": "C: מגש לחם (ביס מהיר)",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_51_24.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "C: לחם, קלוז",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_27_33.mp4",
+   "in": 0.5,
+   "out": 1.985,
+   "why": "C: מנה גמורה (ארוחה ארוכה)",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_57_41.mp4",
+   "in": 3.1,
+   "out": 4.09,
+   "why": "C: פרץ אש",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.12
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_58_50.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "C: להבה מתחת למחבת",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_58_16.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "C: עשבים ואדים",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.1
+  },
+  {
+   "src": "raw/Video_27-10-2026__15_01_36.mp4",
+   "in": 3.0,
+   "out": 3.99,
+   "why": "C: ירוקים (עונתי)",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_17_26.mp4",
+   "in": 2.1,
+   "out": 3.09,
+   "why": "C: סכין",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.1
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_38_23.mp4",
+   "in": 2.0,
+   "out": 2.99,
+   "why": "C: ירקות צלויים",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_02_18.mp4",
+   "in": 7.8,
+   "out": 8.79,
+   "why": "C: פסטה מורמת",
+   "no_captions": true,
+   "frame": "center",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_02_40.mp4",
+   "in": 3.0,
+   "out": 3.99,
+   "why": "C: רוטב על הפסטה",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_01_17.mp4",
+   "in": 1.6,
+   "out": 3.085,
+   "why": "C: תומר יוצק שמן (השם שלו)",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_30_38.mp4",
+   "in": 15.0,
+   "out": 16.485,
+   "why": "C: זרם שמן על מנה",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_56_04.mp4",
+   "in": 34.6,
+   "out": 36.085,
+   "why": "C: תומר מאחורי הלהבה",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_56_53.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "C: תומר ליד הכיריים",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_43_05.mp4",
+   "in": 14.1,
+   "out": 16.08,
+   "why": "C: סיום: השף מחייך למצלמה",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true,
+   "zoom": 1.0,
+   "zoom_end": 1.06
+  }
+ ],
+ "voice": {
+  "src": "assets/voice_C.wav",
+  "volume": 1.0,
+  "segments": [
+   {
+    "in": 0,
+    "out": 29.7,
+    "at": 0
+   }
+  ],
+  "source_segments": [
+   {
+    "in": 60.8,
+    "out": 62.65,
+    "at": 0.3,
+    "text": "Bo'u means come in Hebrew."
+   },
+   {
+    "in": 9.15,
+    "out": 11.7,
+    "at": 3.9,
+    "text": "Bo'u offers a full range experience."
+   },
+   {
+    "in": 12.24,
+    "out": 15.4,
+    "at": 6.8,
+    "text": "You can come for a drink, spend an evening with us,"
+   },
+   {
+    "in": 16.34,
+    "out": 19.85,
+    "at": 10.3,
+    "text": "enjoy a quick bite or sit for a long meal."
+   },
+   {
+    "in": 27.36,
+    "out": 30.95,
+    "at": 14.3,
+    "text": "With the fire in the heart of everything we do."
+   },
+   {
+    "in": 23.56,
+    "out": 26.85,
+    "at": 18.3,
+    "text": "Our cooking is driven by seasonal ingredients."
+   },
+   {
+    "in": 3.82,
+    "out": 9.0,
+    "at": 22.0,
+    "text": "Tomer Tal, and I am chef and co-owner of Bo'u restaurant in Tel Aviv."
+   },
+   {
+    "in": 62.9,
+    "out": 64.4,
+    "at": 27.6,
+    "text": "So what are you waiting for?"
+   }
+  ],
+  "_note": "segments of voice_soundcleaner_strong.wav, pre-placed (no extra processing)"
+ },
+ "music": {
+  "src": "assets/music_bed_C.wav",
+  "start": 0,
+  "volume": 0.12,
+  "duck": false,
+  "fade_in": 0.02,
+  "fade_out": 0.8,
+  "pieces": [
+   [
+    123.196,
+    146.961
+   ],
+   [
+    164.785,
+    170.726
+   ]
+  ],
+  "_note": "Morning Haze (Artlist). pieces = track in/out, back to back"
+ }
+}

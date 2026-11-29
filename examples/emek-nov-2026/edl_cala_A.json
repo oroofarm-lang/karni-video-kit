@@ -1,0 +1,201 @@
+{
+ "name": "cala_A",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "grade": "eq=contrast=1.05:saturation=1.07:gamma=0.98,colorbalance=bs=0.03:bm=0.015,noise=alls=5:allf=t",
+ "clips": [
+  {
+   "src": "raw/V_19_48_41.mp4",
+   "in": 10.9,
+   "out": 13.217,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_42_20.mp4",
+   "in": 1.0,
+   "out": 2.045,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_42_33.mp4",
+   "in": 0.5,
+   "out": 1.568,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_46_11.mp4",
+   "in": 0.9,
+   "out": 1.945,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_43_49.mp4",
+   "in": 1.9,
+   "out": 3.549,
+   "speed": 1.0,
+   "volume": 0.25,
+   "mute": false,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_43_49.mp4",
+   "in": 4.2,
+   "out": 5.314,
+   "speed": 1.0,
+   "volume": 0.2,
+   "mute": false,
+   "no_captions": true,
+   "rotate": "ccw",
+   "zoom": 1.0,
+   "zoom_end": 1.06
+  },
+  {
+   "src": "raw/V_19_44_41.mp4",
+   "in": 0.8,
+   "out": 1.845,
+   "speed": 1.0,
+   "volume": 0.15,
+   "mute": false,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_46_17.mp4",
+   "in": 1.6,
+   "out": 2.645,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_46_31.mp4",
+   "in": 0.3,
+   "out": 1.345,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_47_35.mp4",
+   "in": 0.8,
+   "out": 1.868,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_47_49.mp4",
+   "in": 3.2,
+   "out": 4.245,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_47_09.mp4",
+   "in": 2.8,
+   "out": 3.868,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_48_20.mp4",
+   "in": 6.3,
+   "out": 7.345,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_49_02.mp4",
+   "in": 1.8,
+   "out": 2.845,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_48_41.mp4",
+   "in": 13.6,
+   "out": 15.713,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw",
+   "zoom": 1.0,
+   "zoom_end": 1.05
+  }
+ ],
+ "music": {
+  "src": "music/Ziv Moran - Groove It Forward.mp3",
+  "start": 0.98,
+  "volume": 0.5,
+  "duck": false,
+  "fade_in": 0.05,
+  "fade_out": 1.2
+ },
+ "captions": {
+  "enabled": false
+ },
+ "texts": [
+  {
+   "text": "Calamari",
+   "start": 0.3,
+   "end": 2.6,
+   "y": 0.43,
+   "font": "Marvelous Photograph Script",
+   "size": 320,
+   "outline": 4,
+   "blur": 10,
+   "fade": 0.35
+  },
+  {
+   "text": "עמק בראסרי",
+   "start": 0.55,
+   "end": 2.6,
+   "y": 0.505,
+   "font": "Bellefair",
+   "size": 78,
+   "outline": 4,
+   "blur": 8,
+   "fade": 0.35
+  }
+ ],
+ "loudness": -14
+}

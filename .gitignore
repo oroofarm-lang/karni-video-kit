@@ -1,0 +1,85 @@
+
+# ---- standard block (projects-hub, 2026-11-20) ----
+# Media and archives (kept on disk only, see docs/MEDIA.md)
+*.mp4
+*.mov
+*.mxf
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.aif
+*.aiff
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.arw
+*.dng
+*.cr2
+*.tif
+*.tiff
+*.psd
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.pkg
+*.dmg
+# Models, builds, environments, caches
+models/
+build/
+dist/
+.venv/
+venv/
+node_modules/
+.uv-cache/
+.next*/
+__pycache__/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.bin
+bin/
+# Secrets and OS files
+.env*
+!.env.example
+.DS_Store
+*.log
+# Small images that are part of the code stay in the repo
+!**/assets/**/*.png
+!**/assets/**/*.jpg
+!**/assets/**/*.jpeg
+!**/icons/**/*.png
+!**/static/**/*.png
+!**/static/**/*.jpg
+!**/resources/**/*.png
+!**/fonts/**
+!**/*.imageset/*.png
+!**/mipmap-*/*.png
+!**/drawable*/*.png
+# ---- video-studio specific ----
+# Raw footage folders and camera sidecar/proxy files
+**/1_חומר גלם/
+*.LRF
+*.lrv
+*.THM
+*.raw
+*.cfa
+*.opus
+# Effects font packs (large, kept on disk)
+library/effects/**/*.ttf
+library/effects/**/*.otf
+library/effects/**/*.TTF
+library/effects/**/*.OTF
+
+# ---- karni-video-kit ----
+# Karni's own projects stay local
+projects/

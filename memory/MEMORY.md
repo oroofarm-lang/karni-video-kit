@@ -1,0 +1,14 @@
+- [Speech cleanup: use Sound Cleaner only](dont-process-speech-audio.md): never my own ffmpeg chain; not in this kit; check if installed
+- [Editing style: subtle effects](editing-style-effects.md): occasional slow-mo, reverse and light moves, never overdone
+- [Karni's style / library](reference-library-plan.md): read docs/סגנון_קרני.md before editing food or chef videos
+- [User is Karni, the editor](user-karni-editor.md): Instagram videos for Chaim Yosef; the hook is rule #1; structure is flexible
+- [Music: Artlist, chosen together](music-artlist-workflow.md): licensed only, discuss per project, pick before cutting
+- [Sound levels: I mix too loud](sound-levels-too-loud.md): keep clip sound/SFX low, only on moments that earn it
+- [Weddings track](weddings-channel.md): superseded by staged workflow; every wedding job also delivers a selects sequence
+- [Premiere XML import](premiere-xml-import.md): Karni prefers Premiere 2023 (works); text gotchas; no "&" in media paths; centre offset in source units
+- [Wedding project bins](wedding-project-bins.md): הכנות(incl. outdoor), קבלת פנים, חופה, ריקודים, Seq, Sync, Sound, Logos — nothing loose
+- [Titles = live Premiere text](titles-as-premiere-text.md): never PNG titles; build editable text graphics (logo/heart may stay images)
+- [Wedding staged workflow](wedding-staged-workflow.md): moments per file, frame-picker plugin, then long film; doc in docs/weddings/ארכיטקטורה.md
+- [Wedding audio craft](wedding-audio-craft.md): DJ mix on phrase 1s, audio before picture, 2-3 keyframes max, full sentences, sync sequences
+- [No auto preview renders](no-auto-preview-render.md): stop at Premiere import + mix check; render MP4 only when asked
+- [Bar reels: fast and young](bar-fast-young-style.md): 12-14s, 1-beat cuts, inviting text; liked bar_E/F at Emek

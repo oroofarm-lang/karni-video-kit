@@ -1,0 +1,326 @@
+{
+ "name": "v4",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "grade": "curves=all='0/0 0.12/0.02 0.30/0.20 0.50/0.52 0.70/0.82 0.85/0.95 1/1',eq=saturation=1.55",
+ "clips": [
+  {
+   "src": "raw/Video_27-10-2026__13_02_18.mp4",
+   "in": 7.8,
+   "out": 9.78,
+   "why": "v4: HOOK: pasta pulled high out of the pan",
+   "no_captions": true,
+   "zoom": 1.0,
+   "zoom_end": 1.06,
+   "frame": "center"
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_01_17.mp4",
+   "in": 1.6,
+   "out": 3.085,
+   "why": "v4: Tomer pours oil into pan (his name)",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_56_04.mp4",
+   "in": 20.6,
+   "out": 21.59,
+   "why": "v4: Tomer lays seafood in pan",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_57_50.mp4",
+   "in": 2.0,
+   "out": 2.495,
+   "why": "v4: seafood pan close",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_56_53.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "v4: Tomer at the stove, other angle",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_57_41.mp4",
+   "in": 3.1,
+   "out": 4.09,
+   "why": "v4: DROP: flame burst",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_47_51.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "v4: waiter with plates by the windows (Tel Aviv)",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_39_19.mp4",
+   "in": 1.1,
+   "out": 2.09,
+   "why": "v4: plate handed over the pass",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_31_22.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "v4: team at the counter (full range)",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_24_41.mp4",
+   "in": 2.7,
+   "out": 3.69,
+   "why": "v4: bar (a drink)",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_22_36.mp4",
+   "in": 2.0,
+   "out": 3.485,
+   "why": "v4: dishes on the table (evening)",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_49_18.mp4",
+   "in": 3.5,
+   "out": 4.49,
+   "why": "v4: bread tray served (quick bite)",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_51_09.mp4",
+   "in": 15.0,
+   "out": 15.99,
+   "why": "v4: bread tray close",
+   "rotate": "ccw",
+   "no_captions": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_36_22.mp4",
+   "in": 2.0,
+   "out": 3.98,
+   "why": "v4: crudo from above (long meal), push-in",
+   "rotate": "ccw",
+   "no_captions": true,
+   "zoom": 1.0,
+   "zoom_end": 1.08
+  },
+  {
+   "src": "raw/Video_27-10-2026__15_01_36.mp4",
+   "in": 3.0,
+   "out": 4.485,
+   "why": "v4: hands press greens onto plate (seasonal)",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_17_26.mp4",
+   "in": 2.1,
+   "out": 3.09,
+   "why": "v4: knife julienne",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_38_23.mp4",
+   "in": 2.0,
+   "out": 2.99,
+   "why": "v4: tongs, grilled greens",
+   "rotate": "ccw",
+   "no_captions": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_59_33.mp4",
+   "in": 5.0,
+   "out": 5.99,
+   "why": "v4: crumble disc on plate",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_58_50.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "v4: young chef, flame under pan (fire)",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_57_15.mp4",
+   "in": 3.0,
+   "out": 3.495,
+   "why": "v4: tongs in hot pan",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_58_16.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "v4: herbs into steaming pan",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_58_48.mp4",
+   "in": 1.0,
+   "out": 1.99,
+   "why": "v4: sauce poured from pot",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_02_27.mp4",
+   "in": 23.6,
+   "out": 24.59,
+   "why": "v4: pasta twirled into a nest (techniques)",
+   "rotate": "ccw",
+   "no_captions": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_02_40.mp4",
+   "in": 3.0,
+   "out": 4.98,
+   "why": "v4: sauce poured over the pasta",
+   "rotate": "ccw",
+   "no_captions": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_03_18.mp4",
+   "in": 2.0,
+   "out": 2.99,
+   "why": "v4: cheese grating macro",
+   "rotate": "ccw",
+   "no_captions": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_34_29.mp4",
+   "in": 17.0,
+   "out": 17.99,
+   "why": "v4: pipette drops on crudo",
+   "rotate": "ccw",
+   "no_captions": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_35_11.mp4",
+   "in": 4.0,
+   "out": 4.99,
+   "why": "v4: oil drizzle on crudo",
+   "rotate": "ccw",
+   "no_captions": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_27_33.mp4",
+   "in": 0.5,
+   "out": 3.471,
+   "why": "v4: END hero dish, push-in",
+   "rotate": "ccw",
+   "no_captions": true,
+   "zoom": 1.0,
+   "zoom_end": 1.08,
+   "mute": true
+  }
+ ],
+ "voice": {
+  "src": "assets/voice_soundcleaner_strong.wav",
+  "volume": 1.0,
+  "segments": [
+   {
+    "in": 60.8,
+    "out": 62.65,
+    "at": 0.1
+   },
+   {
+    "in": 3.82,
+    "out": 9.0,
+    "at": 2.07
+   },
+   {
+    "in": 9.15,
+    "out": 11.7,
+    "at": 7.42
+   },
+   {
+    "in": 12.24,
+    "out": 15.4,
+    "at": 10.12
+   },
+   {
+    "in": 16.34,
+    "out": 19.74,
+    "at": 13.48
+   },
+   {
+    "in": 23.56,
+    "out": 26.56,
+    "at": 17.08
+   },
+   {
+    "in": 27.36,
+    "out": 30.76,
+    "at": 20.26
+   },
+   {
+    "in": 32.0,
+    "out": 38.68,
+    "at": 23.84
+   },
+   {
+    "in": 62.9,
+    "out": 64.35,
+    "at": 30.74
+   }
+  ],
+  "_note": "נוקה עם Sound Cleaner של המשתמש, בעוצמה חזקה. בלי עיבוד נוסף."
+ },
+ "music": {
+  "src": "assets/music_bed_v3_raw.wav",
+  "start": 0,
+  "volume": 0.12,
+  "duck": false,
+  "fade_in": 0.05,
+  "fade_out": 0.8,
+  "_note": "Peter Spacey - Morning Haze (Artlist). 36.06 עד 63.78, ואחריו 164.79 עד 170.23. הדרופ נוחת בשנייה 5.94. 121.2 BPM"
+ },
+ "captions": {
+  "enabled": false
+ },
+ "texts": [],
+ "loudness": -14
+}

@@ -1,0 +1,229 @@
+{
+ "name": "cala_B",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "grade": "eq=contrast=1.05:saturation=1.07:gamma=0.98,colorbalance=bs=0.03:bm=0.015,noise=alls=5:allf=t",
+ "clips": [
+  {
+   "src": "raw/V_19_43_49.mp4",
+   "in": 1.9,
+   "out": 3.683,
+   "speed": 1.0,
+   "volume": 0.25,
+   "mute": false,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_43_49.mp4",
+   "in": 4.5,
+   "out": 6.079,
+   "speed": 1.0,
+   "volume": 0.2,
+   "mute": false,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_44_41.mp4",
+   "in": 1.0,
+   "out": 2.579,
+   "speed": 1.0,
+   "volume": 0.15,
+   "mute": false,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_46_11.mp4",
+   "in": 0.9,
+   "out": 1.968,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_42_20.mp4",
+   "in": 1.0,
+   "out": 2.695,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_42_33.mp4",
+   "in": 0.5,
+   "out": 2.079,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_46_17.mp4",
+   "in": 1.6,
+   "out": 3.179,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_46_31.mp4",
+   "in": 0.3,
+   "out": 1.879,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_47_49.mp4",
+   "in": 3.2,
+   "out": 4.779,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_47_09.mp4",
+   "in": 2.5,
+   "out": 4.613,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_48_20.mp4",
+   "in": 6.0,
+   "out": 8.09,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_48_41.mp4",
+   "in": 10.9,
+   "out": 13.547,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_49_02.mp4",
+   "in": 2.0,
+   "out": 4.09,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw",
+   "zoom": 1.0,
+   "zoom_end": 1.05
+  }
+ ],
+ "music": {
+  "src": "music/Ziv Moran - Groove It Forward.mp3",
+  "start": 0.98,
+  "volume": 0.5,
+  "duck": false,
+  "fade_in": 0.05,
+  "fade_out": 1.2
+ },
+ "captions": {
+  "enabled": false
+ },
+ "texts": [
+  {
+   "text": "קלמרי על פלנצ'ה לוהטת",
+   "start": 0.2,
+   "end": 4.94,
+   "y": 0.7,
+   "font": "Heebo Black",
+   "size": 92,
+   "outline": 6,
+   "fade": 0.2
+  },
+  {
+   "text": "תפוחי אדמה מעוכים\nישר מהפחמים",
+   "start": 5.04,
+   "end": 9.28,
+   "y": 0.7,
+   "font": "Heebo Black",
+   "size": 92,
+   "outline": 6,
+   "fade": 0.2
+  },
+  {
+   "text": "הכול נפגש בקערה",
+   "start": 9.38,
+   "end": 14.02,
+   "y": 0.7,
+   "font": "Heebo Black",
+   "size": 92,
+   "outline": 6,
+   "fade": 0.2
+  },
+  {
+   "text": "ומרכיבים על הצלחת",
+   "start": 14.12,
+   "end": 18.22,
+   "y": 0.7,
+   "font": "Heebo Black",
+   "size": 92,
+   "outline": 6,
+   "fade": 0.2
+  },
+  {
+   "text": "ושמן אריסה מעל",
+   "start": 18.32,
+   "end": 20.87,
+   "y": 0.7,
+   "font": "Heebo Black",
+   "size": 92,
+   "outline": 6,
+   "fade": 0.2
+  },
+  {
+   "text": "Calamari",
+   "start": 20.970000000000006,
+   "end": 22.860000000000003,
+   "y": 0.43,
+   "font": "Marvelous Photograph Script",
+   "size": 320,
+   "outline": 4,
+   "blur": 10,
+   "fade": 0.35
+  },
+  {
+   "text": "עמק בראסרי",
+   "start": 21.220000000000006,
+   "end": 22.860000000000003,
+   "y": 0.505,
+   "font": "Bellefair",
+   "size": 78,
+   "outline": 4,
+   "blur": 8,
+   "fade": 0.35
+  }
+ ],
+ "loudness": -14
+}

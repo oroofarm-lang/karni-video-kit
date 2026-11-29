@@ -1,0 +1,389 @@
+{
+ "name": "v2",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "grade": "curves=all='0/0 0.12/0.02 0.30/0.20 0.50/0.52 0.70/0.82 0.85/0.95 1/1',eq=saturation=1.55",
+ "clips": [
+  {
+   "src": "raw/Video_27-10-2026__13_56_04.mp4",
+   "in": 34.2,
+   "out": 35.25,
+   "why": "הוק: אש במחבת מול תומר | Bo'u means",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_57_41.mp4",
+   "in": 2.85,
+   "out": 3.8,
+   "why": "הוק: כדור האש | come in Hebrew",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_18_29.mp4",
+   "in": 0.3,
+   "out": 1.6,
+   "why": "My name is Tomer Tal",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_17_29.mp4",
+   "in": 2.0,
+   "out": 3.1,
+   "why": "and I am chef",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_21_58.mp4",
+   "in": 0.5,
+   "out": 1.5,
+   "why": "and co-owner",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_53_11.mp4",
+   "in": 0.6,
+   "out": 1.6,
+   "why": "of Bo'u restaurant",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_43_05.mp4",
+   "in": 7.0,
+   "out": 8.0,
+   "why": "in Tel Aviv: חזית המסעדה והבניין",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_22_21.mp4",
+   "in": 1.5,
+   "out": 2.3,
+   "why": "Bo'u",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_23_42.mp4",
+   "in": 0.4,
+   "out": 1.3,
+   "why": "offers a full range",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_58_59.mp4",
+   "in": 1.2,
+   "out": 2.15,
+   "why": "experience: תומר והצוות ליד החלון",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_24_41.mp4",
+   "in": 1.2,
+   "out": 2.7,
+   "why": "You can come for a drink",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_45_06.mp4",
+   "in": 5.0,
+   "out": 5.9,
+   "why": "spend the evening: הצוות יושב וצוחק",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3,
+   "zoom": 1.5,
+   "frame": {
+    "x": 0.5,
+    "y": 0.6
+   }
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_53_11.mp4",
+   "in": 2.4,
+   "out": 3.35,
+   "why": "with us: מלצרית עורכת שולחן",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_19_00.mp4",
+   "in": 0.8,
+   "out": 1.65,
+   "why": "לחם: על הגריל | Enjoy a",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_51_09.mp4",
+   "in": 11.6,
+   "out": 12.35,
+   "why": "לחם: מגש יוצא מהפס | quick bite",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_51_24.mp4",
+   "in": 0.5,
+   "out": 1.45,
+   "why": "לחם: קלוז-אפ | or a seat",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_22_36.mp4",
+   "in": 0.3,
+   "out": 1.4,
+   "why": "for a long meal: שולחן מנות",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_17_26.mp4",
+   "in": 0.8,
+   "out": 1.6,
+   "why": "ירוקים: חיתוך | Our cooking",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_19_14.mp4",
+   "in": 2.0,
+   "out": 2.8,
+   "why": "ירוקים: ג'וליאן | is driven",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_15_04.mp4",
+   "in": 0.2,
+   "out": 1.0,
+   "why": "ירוקים: עשבים | by seasonal",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_30_48.mp4",
+   "in": 6.6,
+   "out": 7.4,
+   "why": "ירוקים: תומר שופך שמן על המנה | ingredients",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_56_04.mp4",
+   "in": 26.2,
+   "out": 27.0,
+   "why": "פירות ים: תומר מכניס למחבת | We have a fire",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_57_15.mp4",
+   "in": 0.8,
+   "out": 1.6,
+   "why": "פירות ים: צבת במחבת | in the",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_57_41.mp4",
+   "in": 4.0,
+   "out": 5.1,
+   "why": "פירות ים: להבה ותומר | heart of",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_59_12.mp4",
+   "in": 4.5,
+   "out": 5.4,
+   "why": "פירות ים: רוטב מבעבע | everything we do",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_18_01.mp4",
+   "in": 0.9,
+   "out": 1.8,
+   "why": "פסטה: טרייה לתוך הסיר | We love exploring",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_59_05.mp4",
+   "in": 0.8,
+   "out": 1.6,
+   "why": "פסטה: במחבת",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_19_08.mp4",
+   "in": 0.2,
+   "out": 1.1,
+   "why": "פסטה: גלגול לצלחת | different ingredients",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_32_59.mp4",
+   "in": 12.5,
+   "out": 13.3,
+   "why": "קרודו: פינצטה | flavors",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_34_06.mp4",
+   "in": 7.5,
+   "out": 8.3,
+   "why": "קרודו: כפית | techniques",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_34_29.mp4",
+   "in": 18.0,
+   "out": 18.8,
+   "why": "קרודו: פיפטה | always letting",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_01_41.mp4",
+   "in": 4.2,
+   "out": 5.05,
+   "why": "פירות ים: לצלחת | the season",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_02_57.mp4",
+   "in": 1.5,
+   "out": 2.55,
+   "why": "פירות ים: שמן על המנה | guide us",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_43_05.mp4",
+   "in": 13.0,
+   "out": 15.55,
+   "why": "So what are you waiting for?",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.3
+  }
+ ],
+ "voice": {
+  "src": "raw/Video_27-10-2026__15_40_44.mp4",
+  "volume": 1.0,
+  "filter": "highpass=f=110:p=2,highpass=f=110:p=2,afftdn=nr=24:nf=-22:tn=0:gs=8,equalizer=f=280:t=q:w=1.0:g=-4,equalizer=f=3500:t=q:w=0.9:g=4,highshelf=f=7500:g=4",
+  "post": "acompressor=threshold=-18dB:ratio=3:attack=8:release=150:makeup=2,alimiter=limit=0.9",
+  "segments": [
+   {
+    "in": 60.8,
+    "out": 62.65,
+    "at": 0.1
+   },
+   {
+    "in": 3.82,
+    "out": 9.0,
+    "at": 2.07
+   },
+   {
+    "in": 9.15,
+    "out": 11.7,
+    "at": 7.42
+   },
+   {
+    "in": 12.24,
+    "out": 15.4,
+    "at": 10.12
+   },
+   {
+    "in": 16.34,
+    "out": 19.74,
+    "at": 13.48
+   },
+   {
+    "in": 23.56,
+    "out": 26.56,
+    "at": 17.08
+   },
+   {
+    "in": 27.36,
+    "out": 30.76,
+    "at": 20.26
+   },
+   {
+    "in": 32.0,
+    "out": 38.68,
+    "at": 23.84
+   },
+   {
+    "in": 62.9,
+    "out": 64.35,
+    "at": 30.74
+   }
+  ]
+ },
+ "music": {
+  "src": "raw/Video_27-10-2026__13_56_04.mp4",
+  "start": 7.0,
+  "volume": 0.12,
+  "duck": false,
+  "fade_in": 0.2,
+  "fade_out": 0.5,
+  "_note": "לא מוזיקה: מיטת אווירת מטבח נקייה מדיבורים"
+ },
+ "captions": {
+  "enabled": false
+ },
+ "texts": [],
+ "loudness": -14
+}

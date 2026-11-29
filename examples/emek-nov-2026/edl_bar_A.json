@@ -1,0 +1,191 @@
+{
+ "name": "bar_A",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "grade": "eq=contrast=1.17:saturation=1.19:gamma=0.84:brightness=-0.03,colorbalance=rs=-0.02:bs=0.08:rm=0.04:bm=-0.005:rh=0.06:gh=0.02:bh=-0.05,vignette=PI/4.2,noise=alls=5:allf=t",
+ "clips": [
+  {
+   "src": "raw/V_17_42_23.mp4",
+   "in": 0.8,
+   "out": 3.54,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw",
+   "zoom": 1.0,
+   "zoom_end": 1.06
+  },
+  {
+   "src": "raw/V_17_37_27.mp4",
+   "in": 0.5,
+   "out": 1.592,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_17_37_49.mp4",
+   "in": 2.0,
+   "out": 3.091,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_17_39_01.mp4",
+   "in": 1.8,
+   "out": 2.891,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_17_59_58.mp4",
+   "in": 10.3,
+   "out": 11.392,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_18_00_17.mp4",
+   "in": 4.0,
+   "out": 5.091,
+   "speed": 1.0,
+   "volume": 0.12,
+   "mute": false,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_17_40_39.mp4",
+   "in": 2.0,
+   "out": 3.091,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_17_41_50.mp4",
+   "in": 1.5,
+   "out": 3.683,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_17_47_29.mp4",
+   "in": 0.6,
+   "out": 2.225,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_18_02_40.mp4",
+   "in": 8.0,
+   "out": 9.649,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_18_01_04.mp4",
+   "in": 2.0,
+   "out": 3.091,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_18_05_00.mp4",
+   "in": 0.8,
+   "out": 2.426,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_17_48_04.mp4",
+   "in": 3.5,
+   "out": 5.148,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_17_42_23.mp4",
+   "in": 2.8,
+   "out": 4.983,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw",
+   "zoom": 1.0,
+   "zoom_end": 1.05
+  }
+ ],
+ "music": {
+  "src": "music/Alex MakeMusic - Night Lights.mp3",
+  "start": 14.605,
+  "volume": 0.5,
+  "duck": false,
+  "fade_in": 0.05,
+  "fade_out": 1.2
+ },
+ "captions": {
+  "enabled": false
+ },
+ "texts": [
+  {
+   "text": "Night Vibes",
+   "start": 0.3,
+   "end": 2.6,
+   "y": 0.43,
+   "font": "Marvelous Photograph Script",
+   "size": 320,
+   "outline": 4,
+   "blur": 10,
+   "fade": 0.35
+  },
+  {
+   "text": "עמק בראסרי",
+   "start": 0.55,
+   "end": 2.6,
+   "y": 0.505,
+   "font": "Bellefair",
+   "size": 78,
+   "outline": 4,
+   "blur": 8,
+   "fade": 0.35
+  }
+ ],
+ "loudness": -14
+}

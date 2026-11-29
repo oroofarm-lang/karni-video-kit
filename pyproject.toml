@@ -1,0 +1,22 @@
+[project]
+name = "video-studio"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "av>=19.0.2",
+    "faster-whisper>=1.2.1",
+    "ffmpeg-normalize>=1.44.0",
+    "fonttools>=4.68.0",
+    "imageio-ffmpeg==0.8.1",
+    "librosa>=1.0.0",
+    "numpy>=2.5.4",
+    "opencv-python>=5.0.0.93",
+    "opentimelineio>=0.18.1",
+    "opentimelineio-plugins>=0.18.1",
+    "pillow>=13.0.0",
+    "pyobjc-framework-quartz>=13.0",
+    "pyobjc-framework-vision>=13.0",
+    "scenedetect[opencv]>=0.7.3",
+    "silero-vad>=6.2.3",
+]

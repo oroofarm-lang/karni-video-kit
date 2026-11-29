@@ -1,0 +1,5872 @@
+{
+ "name": "keren-or_film",
+ "fps": 25,
+ "bins": {
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707195555_0241_D.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C384A260707_14213506_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0020.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C386A260707_142202VZ_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0027.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C393A260707_14325647_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0031.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C387A260707_142459VG_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C394A260707_143533TN_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0041.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C402A260707_144653ZF_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C403A260707_14473642_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C405A260707_145054KI_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C406A260707_145307DS_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C407A260707_145356AU_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0078.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C410A260707_151153EJ_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0085.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C411A260707_151332FE_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C412A260707_151738E8_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C415A260707_1520371N_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C416A260707_15215800_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C417A260707_15223513_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C419A260707_152343LJ_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C420A260707_152404P5_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C421A260707_15245206_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C422A260707_152630EK_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C427A260707_154405J4_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C428A260707_1544405E_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C429A260707_1545161N_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C431A260707_15462913_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C432A260707_154649SP_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0118.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C433A260707_154757LJ_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Burna Boy - For My Hand (feat. Ed Sheeran).mp3": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C436A260707_154951EK_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/A_0231C436A260707_154951EK_CANON +12dB.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C440A260707_155753CF_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C441A260707_160846EJ_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C442A260707_160954FE_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0146.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C443A260707_161113E8_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0147.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C444A260707_161246J4_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C445A260707_1613025E_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0148.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C446A260707_1613291N_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C450A260707_161639LJ_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C453A260707_161902EK_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C456A260707_162606EJ_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0165.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C457A260707_162638FE_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C458A260707_162722E8_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C461A260707_1630151N_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C462A260707_16305700_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C466A260707_170200E8_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C467A260707_170222J4_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C468A260707_1702485E_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C469A260707_1703111N_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C472A260707_170436SP_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C473A260707_170450LJ_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C475A260707_17061006_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C476A260707_170635EK_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C477A260707_170659VZ_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C479A260707_171730FE_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C480A260707_171841E8_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0198.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C481A260707_171916J4_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C482A260707_1719315E_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0200.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C484A260707_17211400_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C485A260707_17213613_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C486A260707_172227SP_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C487A260707_172259LJ_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0211.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C488A260707_172437P5_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C490A260707_172631EK_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0215.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C491A260707_172648VZ_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C493A260707_172856LE_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C494A260707_172942CF_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C499A260707_173651TN_CANON.MP4": "הכנות",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Bob Sinclar - Love Generation (Radio Edit).mp3": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0235.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C505A260707_1802561N_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C507A260707_18043413_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707182419_0217_D.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707182559_0219_D.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707182712_0221_D.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C509A260707_184816EJ_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C511A260707_185245E8_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C514A260707_1857231N_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C516A260707_18580913_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C518A260707_185939LJ_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C525A260707_191116CF_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C527A260707_191251B0_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C528A260707_191329XG_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C536A260707_191733Y1_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C538A260707_192406ZF_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/A_0231C538A260707_192406ZF_CANON +12dB.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C543A260707_193621AU_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C545A260707_193906ZC_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707195148_0236_D.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707195306_0237_D.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C550A260707_1953455G_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C551A260707_195413GX_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C556A260707_200336MX_CANON.MP4": "קבלת פנים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/youve-got-the-love.mp3": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707203626_0243_D.MP4": "חופה",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4": "חופה",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4": "חופה",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +36dB.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +12dB.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +24dB.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C564A260707_211701E8_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C565A260707_211751J4_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C567A260707_222109EJ_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707221550_0246_D.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707221725_0247_D.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707221838_0249_D.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_002 +24dB.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C573A260707_23094000_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707233428_0254_D.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0250.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C572A260707_2308211N_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0247.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0248.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707233054_0251_D.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0251.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0252.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C577A260708_000048FE_CANON.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_003 +24dB.wav": "Sound",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707233249_0253_D.MP4": "ריקודים",
+  "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/A_0231C578A260708_001027EJ_CANON +12dB.wav": "Sound",
+  "/Users/ohadfait/Desktop/פרוייקטים/video-studio/library/weddings/assets/לוגו/LOGO-ALL WHITE.png": "Logos",
+  "/Users/ohadfait/Desktop/פרוייקטים/video-studio/library/weddings/assets/overlays/EFFECTS BURN-ROI.mp4": "Logos"
+ },
+ "sequences": [
+  {
+   "name": "1 - סרט ארוך v9 - Keren & Or",
+   "w": 3840,
+   "h": 2160,
+   "video": [
+    [
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707195555_0241_D.MP4",
+      "in": 52.0,
+      "out": 61.0,
+      "at": 0.0,
+      "name": "0340 רחפן מעל כל האחוזה בשקיעה, שולחנות ואורו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C384A260707_14213506_CANON.MP4",
+      "in": 6.0,
+      "out": 10.0,
+      "at": 9.0,
+      "name": "0017 הזמנה 'קרן אור 7.7.2026' על שולחן, ליד ק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C386A260707_142202VZ_CANON.MP4",
+      "in": 8.35,
+      "out": 10.73,
+      "at": 13.0,
+      "name": "0020 חברה מחזיקה אלבום ונכנסת לחדר, קרן שואלת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C386A260707_142202VZ_CANON.MP4",
+      "in": 14.67,
+      "out": 17.66,
+      "at": 15.38,
+      "name": "0021 קרן בחלוק מתרגשת, פרצוף מופתע, מאפרת מאפ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C386A260707_142202VZ_CANON.MP4",
+      "in": 110.75,
+      "out": 116.915,
+      "at": 18.37,
+      "name": "0027 קרן בחלוק מסתכלת באלבום עם חברה, חיוכים "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C386A260707_142202VZ_CANON.MP4",
+      "in": 139.1,
+      "out": 141.029,
+      "at": 24.535,
+      "name": "0028 קרוב על פני קרן עם עיניים עצומות בזמן אי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C393A260707_14325647_CANON.MP4",
+      "in": 35.81,
+      "out": 38.198,
+      "at": 26.464,
+      "name": "0043 קרן עם עיצוב שיער ופרחים, מאפרת מגעת בפנ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C393A260707_14325647_CANON.MP4",
+      "in": 39.8,
+      "out": 42.4,
+      "at": 28.852,
+      "name": "0044 קרן מסתיימת עם סיכות שיער, מאפרת נוגעת ב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C386A260707_142202VZ_CANON.MP4",
+      "in": 123.832,
+      "out": 124.76,
+      "at": 31.452,
+      "name": "0027 קרן בחלוק מסתכלת באלבום עם חברה, חיוכים "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C387A260707_142459VG_CANON.MP4",
+      "in": 33.08,
+      "out": 36.24,
+      "at": 32.38,
+      "name": "0031 קרן עם סיכת שיער מתאפרת, מאפרת עובדת עלי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C394A260707_143533TN_CANON.MP4",
+      "in": 36.23,
+      "out": 40.97,
+      "at": 35.54,
+      "name": "0047 קרן בחלוק, מאפרת מתאפרת את פניה, שיער פז"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C393A260707_14325647_CANON.MP4",
+      "in": 0.0,
+      "out": 3.78,
+      "at": 40.28,
+      "name": "0041 קרן מסתדרת בשיער, מאפרת ושתי נשים, שיחה "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C402A260707_144653ZF_CANON.MP4",
+      "in": 9.98,
+      "out": 12.52,
+      "at": 44.06,
+      "name": "0061 מאפרת מאפרת את קרן, שפתיים, פרחים ברקע"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C403A260707_14473642_CANON.MP4",
+      "in": 0.6,
+      "out": 3.48,
+      "at": 46.6,
+      "name": "0063 מאפרת עם שיער ארוך מתאפרת את שפתי קרן"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C403A260707_14473642_CANON.MP4",
+      "in": 20.96,
+      "out": 23.84,
+      "at": 49.48,
+      "name": "0064 קרן בחלוק, מאפרת מסיימת, קרן מסתכלת למצל"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C403A260707_14473642_CANON.MP4",
+      "in": 34.25,
+      "out": 37.15,
+      "at": 52.36,
+      "name": "0065 קרן מחייכת בחלוק ליד פרחים, שיחה על האחי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C405A260707_145054KI_CANON.MP4",
+      "in": 17.54,
+      "out": 21.0,
+      "at": 55.26,
+      "name": "0068 חברות ממש מתחבקות וצוחקות, קרן רוקדת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C405A260707_145054KI_CANON.MP4",
+      "in": 24.0,
+      "out": 26.88,
+      "at": 58.72,
+      "name": "0069 חברות רוקדות על המרפסת, קרן בחלוק מסתובב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C405A260707_145054KI_CANON.MP4",
+      "in": 99.75,
+      "out": 105.75,
+      "at": 61.6,
+      "name": "0075 אמא? מחבקת את קרן, שתיהן מחייכות ברגש"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C406A260707_145307DS_CANON.MP4",
+      "in": 9.25,
+      "out": 12.47,
+      "at": 67.6,
+      "name": "0076 קרן בחלוק מחובקת עם חברות ואמא?, רגש ושמ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C407A260707_145356AU_CANON.MP4",
+      "in": 1.95,
+      "out": 4.25,
+      "at": 70.82,
+      "name": "0077 קרן בחלוק צוחקת ומסדרת שיער, אמא? לידה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C407A260707_145356AU_CANON.MP4",
+      "in": 10.88,
+      "out": 20.791,
+      "at": 73.12,
+      "name": "0078 קרן בחלוק מדברת בהתרגשות, ידיים על החזה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C407A260707_145356AU_CANON.MP4",
+      "in": 24.74,
+      "out": 27.496,
+      "at": 83.031,
+      "name": "0079 קרן בחלוק מספרת בהתרגשות, שואפת ומחייכת,"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C410A260707_151153EJ_CANON.MP4",
+      "in": 4.46,
+      "out": 7.399,
+      "at": 85.787,
+      "name": "0083 חברה בשמלה מנומרת פותחת דלת, קרן בשמלה ל"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C410A260707_151153EJ_CANON.MP4",
+      "in": 17.54,
+      "out": 19.954,
+      "at": 88.726,
+      "name": "0084 קרן בשמלה לבנה עומדת בחדר ומחייכת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C411A260707_151332FE_CANON.MP4",
+      "in": 8.09,
+      "out": 11.397,
+      "at": 91.14,
+      "name": "0086 קרוב על שיער קרן עם סיכות, יד מתקנת עגיל"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C412A260707_151738E8_CANON.MP4",
+      "in": 0.31,
+      "out": 2.698,
+      "at": 94.447,
+      "name": "0087 קרן מסתכלת בעגיל מקופסה קטנה ומתכוננת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C412A260707_151738E8_CANON.MP4",
+      "in": 5.79,
+      "out": 7.719,
+      "at": 96.835,
+      "name": "0088 קרן ליד מראה עם קופסת תכשיט, שיער מסודר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C412A260707_151738E8_CANON.MP4",
+      "in": 25.65,
+      "out": 29.946,
+      "at": 98.764,
+      "name": "0089 קרן שמה עגילים, מראה ומחייכת בסוף"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C415A260707_1520371N_CANON.MP4",
+      "in": 10.02,
+      "out": 12.98,
+      "at": 103.06,
+      "name": "0092 קרן בשמלה לבנה מסדרת שיער מול מראה, אמא?"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C415A260707_1520371N_CANON.MP4",
+      "in": 24.49,
+      "out": 27.95,
+      "at": 106.02,
+      "name": "0093 אמא? מסדרת את שיערה של קרן, קרן מסתובבת "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C416A260707_15215800_CANON.MP4",
+      "in": 3.55,
+      "out": 6.45,
+      "at": 109.48,
+      "name": "0096 קרן בשמלה לבנה יושבת על המיטה ופותחת קופ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C417A260707_15223513_CANON.MP4",
+      "in": 11.56,
+      "out": 14.44,
+      "at": 112.38,
+      "name": "0097 קרן יושבת על המיטה בשמלה, קוראת ומחייכת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C417A260707_15223513_CANON.MP4",
+      "in": 30.44,
+      "out": 33.9,
+      "at": 115.26,
+      "name": "0098 קרן מרכינה לנעלים, קמה ועומדת בשמלה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C419A260707_152343LJ_CANON.MP4",
+      "in": 1.41,
+      "out": 4.87,
+      "at": 118.72,
+      "name": "0100 קרן בשמלה בפני החלון, מסתובבת ומחייכת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C420A260707_152404P5_CANON.MP4",
+      "in": 0.81,
+      "out": 3.69,
+      "at": 122.18,
+      "name": "0101 קרן בשמלה בצללית ליד חלון מרים יד לאחור"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C420A260707_152404P5_CANON.MP4",
+      "in": 7.22,
+      "out": 10.1,
+      "at": 125.06,
+      "name": "0102 קרן בשמלה מחייכת ליד וילון מסדרת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C421A260707_15245206_CANON.MP4",
+      "in": 6.56,
+      "out": 9.44,
+      "at": 127.94,
+      "name": "0103 קרן בשמלה ליד חלון מסדרת וילון, גבה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C421A260707_15245206_CANON.MP4",
+      "in": 15.58,
+      "out": 19.06,
+      "at": 130.82,
+      "name": "0104 קרן בשמלה צוחקת וממחזרת ליד החלון ושדות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C422A260707_152630EK_CANON.MP4",
+      "in": 1.81,
+      "out": 4.69,
+      "at": 134.3,
+      "name": "0105 קרן בשמלה במרפסת, חוף ירוק מאחוריה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C422A260707_152630EK_CANON.MP4",
+      "in": 20.32,
+      "out": 23.88,
+      "at": 137.18,
+      "name": "0106 קרן בשמלה במרפסת, מחייכת ומסתכלת הצידה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C427A260707_154405J4_CANON.MP4",
+      "in": 3.5,
+      "out": 6.91,
+      "at": 140.74,
+      "name": "0111 אור בחליפה בהירה ובחולצה לבנה, חבר מסדר "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C428A260707_1544405E_CANON.MP4",
+      "in": 1.55,
+      "out": 4.45,
+      "at": 144.15,
+      "name": "0112 אבא בחולצה כתומה מגיע, אחר כך חיבוק של א"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C429A260707_1545161N_CANON.MP4",
+      "in": 8.54,
+      "out": 11.46,
+      "at": 147.05,
+      "name": "0113 אור באמצע עם שני אחים בחולצות בז', צילום"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C431A260707_15462913_CANON.MP4",
+      "in": 1.1,
+      "out": 2.92,
+      "at": 149.97,
+      "name": "0115 זר פרחים לבן ביד של אור, מחויך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C431A260707_15462913_CANON.MP4",
+      "in": 9.47,
+      "out": 12.33,
+      "at": 151.79,
+      "name": "0116 אור עם זר פרחים, מביט הצידה ומחייך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C432A260707_154649SP_CANON.MP4",
+      "in": 10.9,
+      "out": 13.66,
+      "at": 154.65,
+      "name": "0117 אור עם הזר, פוקוס על גוף, פנים בצד, צוחק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C433A260707_154757LJ_CANON.MP4",
+      "in": 15.49,
+      "out": 17.986,
+      "at": 157.41,
+      "name": "0118 אור הולך עם זר פרחים ברחוב, מחייך ומתרגש"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C433A260707_154757LJ_CANON.MP4",
+      "in": 17.986,
+      "out": 21.73,
+      "at": 159.906,
+      "name": "0118 אור הולך עם זר פרחים ברחוב, מחייך ומתרגש"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C436A260707_154951EK_CANON.MP4",
+      "in": 9.05,
+      "out": 13.75,
+      "at": 163.65,
+      "name": "0121 אור נכנס עם הזר לגג, משפחה מוחאת כפיים ו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C436A260707_154951EK_CANON.MP4",
+      "in": 28.25,
+      "out": 38.75,
+      "at": 168.35,
+      "name": "0122 אור מחבק את קרן, משפחה מוחאת כפיים ובוכה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C436A260707_154951EK_CANON.MP4",
+      "in": 49.75,
+      "out": 56.25,
+      "at": 178.85,
+      "name": "0123 קרן ואור חבוקים, אבא מצטרף וחיבוק משפחתי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C436A260707_154951EK_CANON.MP4",
+      "in": 121.75,
+      "out": 126.75,
+      "at": 185.35,
+      "name": "0126 קרן ואור עם הזר ומשפחה, פנים אל פנים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C436A260707_154951EK_CANON.MP4",
+      "in": 180.7,
+      "out": 185.7,
+      "at": 190.35,
+      "name": "0129 קרן ואור מחובקים מחייכים, אורחים מוחאים "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C436A260707_154951EK_CANON.MP4",
+      "in": 230.8,
+      "out": 233.02,
+      "at": 195.35,
+      "name": "0132 קרן ואור צוחקים ומתרגשים, קרן מוחה דמעה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C440A260707_155753CF_CANON.MP4",
+      "in": 1.99,
+      "out": 5.49,
+      "at": 197.57,
+      "name": "0139 קרן וחברות בחיבוק קבוצתי מרגש"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C441A260707_160846EJ_CANON.MP4",
+      "in": 13.49,
+      "out": 19.5,
+      "at": 201.07,
+      "name": "0141 קרן ואור יורדים במדרגות בחוץ, אורחים מסת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C441A260707_160846EJ_CANON.MP4",
+      "in": 21.56,
+      "out": 23.45,
+      "at": 207.08,
+      "name": "0142 קרן ואור מחזיקים ידיים ומתקרבים אל המצלמ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C442A260707_160954FE_CANON.MP4",
+      "in": 28.44,
+      "out": 32.66,
+      "at": 208.97,
+      "name": "0144 קרן מסדרת לאור את החליפה, שיחה קרובה ברח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C443A260707_161113E8_CANON.MP4",
+      "in": 8.79,
+      "out": 11.85,
+      "at": 213.19,
+      "name": "0146 קרן ואור הולכים בשביל מוצל עם זר, מדברים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C443A260707_161113E8_CANON.MP4",
+      "in": 14.23,
+      "out": 16.525,
+      "at": 216.25,
+      "name": "0147 קרן ואור הולכים יחד, שיחה קלילה, אור מחי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C444A260707_161246J4_CANON.MP4",
+      "in": 1.58,
+      "out": 3.86,
+      "at": 218.545,
+      "name": "0149 קרן ואור מתנשקים ליד קיר לבן, אחד מוסתר "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C445A260707_1613025E_CANON.MP4",
+      "in": 2.59,
+      "out": 4.815,
+      "at": 220.825,
+      "name": "0150 קרן ואור מחייכים למצלמה בקרבה, מבט זה על"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C443A260707_161113E8_CANON.MP4",
+      "in": 25.83,
+      "out": 29.182,
+      "at": 223.05,
+      "name": "0148 קרן ואור הולכים בין עצים, אור צוחק, מתרח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C446A260707_1613291N_CANON.MP4",
+      "in": 2.15,
+      "out": 7.178,
+      "at": 226.402,
+      "name": "0151 אור ממלמל לקרן, נשיקה על הראש, קרן מחייכ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C450A260707_161639LJ_CANON.MP4",
+      "in": 19.12,
+      "out": 23.38,
+      "at": 231.43,
+      "name": "0155 קרן ואור הולכים לעבר המצלמה ברחוב ביד בי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C453A260707_161902EK_CANON.MP4",
+      "in": 3.15,
+      "out": 7.35,
+      "at": 235.69,
+      "name": "0161 קרן ואור מושיטים זה לזה את הזר בין הידיי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C456A260707_162606EJ_CANON.MP4",
+      "in": 4.15,
+      "out": 8.85,
+      "at": 239.89,
+      "name": "0164 אור מרים את קרן בידיים בשביל במטע בננות,"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C457A260707_162638FE_CANON.MP4",
+      "in": 5.03,
+      "out": 9.11,
+      "at": 244.59,
+      "name": "0165 קרן ואור הולכים ידיים אחוזות בשביל במטע "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C457A260707_162638FE_CANON.MP4",
+      "in": 18.61,
+      "out": 25.79,
+      "at": 248.67,
+      "name": "0166 קרן ואור הולכים, ואחר כך אור סוחב את קרן"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C458A260707_162722E8_CANON.MP4",
+      "in": 1.16,
+      "out": 7.24,
+      "at": 255.85,
+      "name": "0167 אור מרים את קרן, נשיקה במטע, ואז הם עומד"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C461A260707_1630151N_CANON.MP4",
+      "in": 14.28,
+      "out": 18.98,
+      "at": 261.93,
+      "name": "0171 קרן ואור יד ביד, חיוך, שיחה על הליכה למט"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C462A260707_16305700_CANON.MP4",
+      "in": 20.22,
+      "out": 24.9,
+      "at": 266.63,
+      "name": "0175 רגליים הולכות, ואז קרן ואור הולכים וחוזר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C466A260707_170200E8_CANON.MP4",
+      "in": 0.55,
+      "out": 1.95,
+      "at": 271.31,
+      "name": "0179 ידיים של קרן ואור אחוזות, רקע מטושטש של "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C466A260707_170200E8_CANON.MP4",
+      "in": 3.18,
+      "out": 5.54,
+      "at": 272.71,
+      "name": "0180 ידיים אחוזות של אור וקרן, שמים ונוף"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C467A260707_170222J4_CANON.MP4",
+      "in": 0.5,
+      "out": 5.19,
+      "at": 275.07,
+      "name": "0181 קרן מחייכת ויד של אור על ידה בתצפית, אור"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C467A260707_170222J4_CANON.MP4",
+      "in": 12.33,
+      "out": 16.07,
+      "at": 279.76,
+      "name": "0182 אור מחייך מעבר לכתף של קרן, יד אוחזת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C468A260707_1702485E_CANON.MP4",
+      "in": 9.72,
+      "out": 14.88,
+      "at": 283.5,
+      "name": "0183 קרן ואור מחובקים על ספסל, נשיקה על הלחי,"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C469A260707_1703111N_CANON.MP4",
+      "in": 7.66,
+      "out": 12.34,
+      "at": 288.66,
+      "name": "0184 קרן ואור מתנשקים על הספסל מתחת לעץ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C472A260707_170436SP_CANON.MP4",
+      "in": 0.38,
+      "out": 3.66,
+      "at": 293.34,
+      "name": "0187 אור סוחב את קרן על הגב, דרך עם ספסל"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C473A260707_170450LJ_CANON.MP4",
+      "in": 4.26,
+      "out": 8.74,
+      "at": 296.62,
+      "name": "0188 אור סוחב את קרן על הגב, היא מרימה יד וצו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C475A260707_17061006_CANON.MP4",
+      "in": 2.16,
+      "out": 5.9,
+      "at": 301.1,
+      "name": "0190 קרן ואור רצים יד ביד בכביש כפרי לעבר המצ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C476A260707_170635EK_CANON.MP4",
+      "in": 1.75,
+      "out": 5.02,
+      "at": 304.84,
+      "name": "0191 קרן ואור רצים בכביש יד ביד, תנועה מטושטש"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C477A260707_170659VZ_CANON.MP4",
+      "in": 19.07,
+      "out": 21.4,
+      "at": 308.11,
+      "name": "0193 קרן ואור רצים אל המצלמה על הכביש, מטושטש"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C479A260707_171730FE_CANON.MP4",
+      "in": 1.28,
+      "out": 6.45,
+      "at": 310.44,
+      "name": "0195 אור וקרן מתחבקים בין עצי זית, אור זורק א"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C480A260707_171841E8_CANON.MP4",
+      "in": 1.12,
+      "out": 4.4,
+      "at": 315.61,
+      "name": "0196 קרן ואור בין עצי זית, קרן מלטפת את כתפו,"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C481A260707_171916J4_CANON.MP4",
+      "in": 2.72,
+      "out": 4.56,
+      "at": 318.89,
+      "name": "0198 אור מרים את קרן ומסובב אותה בין עצי הזית"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C482A260707_1719315E_CANON.MP4",
+      "in": 7.87,
+      "out": 11.9,
+      "at": 320.73,
+      "name": "0199 קרן ואור מחובקים ומחייכים, אור מחזיק את "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C484A260707_17211400_CANON.MP4",
+      "in": 8.0,
+      "out": 11.497,
+      "at": 324.76,
+      "name": "0202 קרן עומדת לבד בדרך ליד גדר, אור מצטרף וה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C485A260707_17213613_CANON.MP4",
+      "in": 0.5,
+      "out": 3.263,
+      "at": 328.257,
+      "name": "0203 קרן ואור הולכים יד ביד על דרך עפר, מתרחק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C485A260707_17213613_CANON.MP4",
+      "in": 38.25,
+      "out": 41.82,
+      "at": 331.02,
+      "name": "0204 קרן ואור הולכים חזרה לעבר המצלמה יד ביד"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C486A260707_172227SP_CANON.MP4",
+      "in": 0.76,
+      "out": 5.21,
+      "at": 334.59,
+      "name": "0205 אור וקרן מתחבקים בדרך עפר, יד חוסמת בהתח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C486A260707_172227SP_CANON.MP4",
+      "in": 13.69,
+      "out": 17.91,
+      "at": 339.04,
+      "name": "0206 קרן ואור מחובקים, ראשה על חזהו, חיוך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C487A260707_172259LJ_CANON.MP4",
+      "in": 7.12,
+      "out": 10.4,
+      "at": 343.26,
+      "name": "0207 גב של קרן ואור מחבק, ואז נשיקה בצד"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C487A260707_172259LJ_CANON.MP4",
+      "in": 11.59,
+      "out": 14.41,
+      "at": 346.54,
+      "name": "0208 קרן ואור מתנשקים בדרך, מצלמה נעה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C488A260707_172437P5_CANON.MP4",
+      "in": 1.84,
+      "out": 4.98,
+      "at": 349.36,
+      "name": "0211 קרן ואור נשענים על שער עץ ומסתכלים זה על"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C490A260707_172631EK_CANON.MP4",
+      "in": 1.65,
+      "out": 3.45,
+      "at": 352.5,
+      "name": "0213 אור מחבק את קרן מאחור ליד הגדר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C490A260707_172631EK_CANON.MP4",
+      "in": 5.53,
+      "out": 9.97,
+      "at": 354.3,
+      "name": "0214 אור מחבק את קרן מאחור, היא מחייכת, הוא מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C491A260707_172648VZ_CANON.MP4",
+      "in": 6.98,
+      "out": 10.204,
+      "at": 358.74,
+      "name": "0215 תחילה שמלה על חצץ, אחר כך אור מחבק את קר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C493A260707_172856LE_CANON.MP4",
+      "in": 6.71,
+      "out": 10.207,
+      "at": 361.964,
+      "name": "0216 ידיים של קרן ואור בין פרחים צהובים, מצלמ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C493A260707_172856LE_CANON.MP4",
+      "in": 19.13,
+      "out": 20.469,
+      "at": 365.461,
+      "name": "0217 ידיים של קרן ואור נוגעות בפרחים צהובים, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C493A260707_172856LE_CANON.MP4",
+      "in": 24.35,
+      "out": 26.59,
+      "at": 366.8,
+      "name": "0218 ידיים של קרן ואור משתלבות בין פרחים צהוב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C494A260707_172942CF_CANON.MP4",
+      "in": 10.4,
+      "out": 13.21,
+      "at": 369.04,
+      "name": "0220 ידה של קרן נוגעת בידו של אור מול שיחי פר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C494A260707_172942CF_CANON.MP4",
+      "in": 17.35,
+      "out": 20.65,
+      "at": 371.85,
+      "name": "0221 אור מחזיק את ידה של קרן, אצבעות ושעון; ה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C494A260707_172942CF_CANON.MP4",
+      "in": 22.1,
+      "out": 23.98,
+      "at": 375.15,
+      "name": "0222 ידיים שלובות של קרן ואור, אצבעות נוגעות "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C499A260707_173651TN_CANON.MP4",
+      "in": 12.34,
+      "out": 15.15,
+      "at": 377.03,
+      "name": "0228 אור וקרן צוחקים על מכסה המכונית עם הסרט"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C505A260707_1802561N_CANON.MP4",
+      "in": 0.76,
+      "out": 2.782,
+      "at": 379.84,
+      "name": "0235 שולחנות עם אגרטל ומספרים ואורות ברקע; הע"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C507A260707_18043413_CANON.MP4",
+      "in": 13.1,
+      "out": 17.068,
+      "at": 381.862,
+      "name": "0238 קרן ואור הולכים יד ביד בין שולחנות, מתחב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707182419_0217_D.MP4",
+      "in": 10.0,
+      "out": 14.0,
+      "at": 385.83,
+      "name": "0240 רחפן: שולחנות עגולים בגן מלמעלה, מתקדם ק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707182559_0219_D.MP4",
+      "in": 5.67,
+      "out": 9.8,
+      "at": 389.83,
+      "name": "0242 רחפן: חופה קרובה על מדשאה, מתרחק לאט"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707182559_0219_D.MP4",
+      "in": 15.85,
+      "out": 26.45,
+      "at": 393.96,
+      "name": "0243 רחפן: מתרחק מהחופה, עולה ומגלה שולחנות ה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707182712_0221_D.MP4",
+      "in": 9.08,
+      "out": 12.92,
+      "at": 404.56,
+      "name": "0245 רחפן: מבט ישר למטה על שולחנות עגולים ושו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707182712_0221_D.MP4",
+      "in": 18.73,
+      "out": 25.27,
+      "at": 408.4,
+      "name": "0246 רחפן מלמעלה על שולחנות, מתקדם לאורך שולח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C509A260707_184816EJ_CANON.MP4",
+      "in": 8.0,
+      "out": 13.46,
+      "at": 414.94,
+      "name": "0252 צילום משפחתי: קרן, אור, אמא ואבא? עומדים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C511A260707_185245E8_CANON.MP4",
+      "in": 0.1,
+      "out": 3.91,
+      "at": 420.4,
+      "name": "0254 קרן מנופפת, משפחה קרובה עם תינוקות, מסתד"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C511A260707_185245E8_CANON.MP4",
+      "in": 32.01,
+      "out": 37.49,
+      "at": 424.21,
+      "name": "0255 תמונה משפחתית: קרן ואור עם הורים, אחים ו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C514A260707_1857231N_CANON.MP4",
+      "in": 3.09,
+      "out": 6.91,
+      "at": 429.69,
+      "name": "0261 קרן ואור עם סבא וסבתא מול פרחים צהובים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C516A260707_18580913_CANON.MP4",
+      "in": 3.0,
+      "out": 6.78,
+      "at": 433.51,
+      "name": "0263 אור מחבק את סבא וסבתא מול הפרחים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C518A260707_185939LJ_CANON.MP4",
+      "in": 0.1,
+      "out": 3.93,
+      "at": 437.29,
+      "name": "0265 תמונה משפחתית: קרן ואור עם כל המשפחה, תי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C525A260707_191116CF_CANON.MP4",
+      "in": 16.0,
+      "out": 21.43,
+      "at": 441.12,
+      "name": "0272 סבא יושב ליד שולחן, שתי נשים מחבקות אותו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C527A260707_191251B0_CANON.MP4",
+      "in": 1.31,
+      "out": 6.69,
+      "at": 446.55,
+      "name": "0276 קרון מזון צהוב וינטג' בשקיעה, פאן קל"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C528A260707_191329XG_CANON.MP4",
+      "in": 21.63,
+      "out": 26.87,
+      "at": 451.93,
+      "name": "0277 שלט 'קרן ואור מתחתנים 7.7.2026' על כן צי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C536A260707_191733Y1_CANON.MP4",
+      "in": 8.6,
+      "out": 11.17,
+      "at": 457.17,
+      "name": "0292 אור מחבק אורחת ורוקד בין אורחים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C538A260707_192406ZF_CANON.MP4",
+      "in": 3.5,
+      "out": 10.03,
+      "at": 459.74,
+      "name": "0294 קרן מתחבקת עם אורחים בלבן, קבלת פנים עמו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C538A260707_192406ZF_CANON.MP4",
+      "in": 29.6,
+      "out": 34.5,
+      "at": 466.27,
+      "name": "0295 קרן מתחבקת עם סבא ואשה, תמונה זוגית עם א"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C543A260707_193621AU_CANON.MP4",
+      "in": 0.58,
+      "out": 4.92,
+      "at": 471.17,
+      "name": "0305 אור וקרן מתחבקים ונושקים בין אורחים; צלם"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C543A260707_193621AU_CANON.MP4",
+      "in": 25.51,
+      "out": 27.69,
+      "at": 475.51,
+      "name": "0306 אור וקרן מתחבקים עם אורחים, אורח עם זקן "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C545A260707_193906ZC_CANON.MP4",
+      "in": 13.1,
+      "out": 18.53,
+      "at": 477.69,
+      "name": "0316 קבוצת חברות עם תינוק מצטלמות וצוחקות לשק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707195148_0236_D.MP4",
+      "in": 12.0,
+      "out": 18.55,
+      "at": 483.12,
+      "name": "0322 רחפן מעל האחוזה בשעת קבלת הפנים, שולחנות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707195148_0236_D.MP4",
+      "in": 29.23,
+      "out": 33.07,
+      "at": 489.67,
+      "name": "0323 רחפן טס מעל שולחנות ערוכים ואורחים בין ה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707195148_0236_D.MP4",
+      "in": 44.28,
+      "out": 50.82,
+      "at": 493.51,
+      "name": "0325 רחפן מעל שולחנות העגולים והשולחן הארוך ב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707195306_0237_D.MP4",
+      "in": 7.1,
+      "out": 10.9,
+      "at": 500.05,
+      "name": "0326 רחפן מציג את האחוזה, שולחנות והחופה הריק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C550A260707_1953455G_CANON.MP4",
+      "in": 2.97,
+      "out": 9.53,
+      "at": 503.85,
+      "name": "0327 קלוז על ידיים חותמות על הכתובה בעט"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707195306_0237_D.MP4",
+      "in": 24.74,
+      "out": 28.56,
+      "at": 510.41,
+      "name": "0328 רחפן יורד אל האורחים ועגלת המשקאות בין ה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C551A260707_195413GX_CANON.MP4",
+      "in": 8.47,
+      "out": 13.38,
+      "at": 514.23,
+      "name": "0329 אור בכיפה חותם על הכתובה, אנשים מטושטשים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707195555_0241_D.MP4",
+      "in": 43.65,
+      "out": 47.45,
+      "at": 519.14,
+      "name": "0339 רחפן מתקרב לשולחנות באחוזה, אורות קטנים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C556A260707_200336MX_CANON.MP4",
+      "in": 12.67,
+      "out": 16.51,
+      "at": 522.94,
+      "name": "0343 אור? לוחץ יד לרב ומחייך, הרב מצביע עליו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707203626_0243_D.MP4",
+      "in": 1.0,
+      "out": 7.0,
+      "at": 526.78,
+      "name": "0448 רחפן מעל החופה המוארת והקהל עם נרות בליל"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 259.9,
+      "out": 262.65,
+      "at": 532.78,
+      "name": "0407 שביל מואר, אורחים עומדים בשורות ומוחאים "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 262.65,
+      "out": 268.15,
+      "at": 535.53,
+      "name": "A_0231C561A260707_202933FE_CANON.MP4"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 268.15,
+      "out": 270.9,
+      "at": 541.03,
+      "name": "0411 אור? נכנס עם אביו בשביל המואר, אורחים מו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 270.9,
+      "out": 276.4,
+      "at": 543.78,
+      "name": "A_0231C561A260707_202933FE_CANON.MP4"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 276.4,
+      "out": 280.9,
+      "at": 549.28,
+      "name": "0414 אור? בחליפה בז' ואב בחליפה אפורה מגיעים "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 280.9,
+      "out": 286.4,
+      "at": 553.78,
+      "name": "0414 אור? בחליפה בז' ואב בחליפה אפורה מגיעים "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 286.4,
+      "out": 290.9,
+      "at": 559.28,
+      "name": "0414 אור? בחליפה בז' ואב בחליפה אפורה מגיעים "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 290.9,
+      "out": 296.4,
+      "at": 563.78,
+      "name": "0414 אור? בחליפה בז' ואב בחליפה אפורה מגיעים "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 296.4,
+      "out": 300.9,
+      "at": 569.28,
+      "name": "A_0231C561A260707_202933FE_CANON.MP4"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 300.9,
+      "out": 306.4,
+      "at": 573.78,
+      "name": "0419 אור? מחייך מתחת לחופה ומחכה לכלה, קלוז נ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 306.4,
+      "out": 310.9,
+      "at": 579.28,
+      "name": "0419 אור? מחייך מתחת לחופה ומחכה לכלה, קלוז נ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 310.9,
+      "out": 316.4,
+      "at": 583.78,
+      "name": "0419 אור? מחייך מתחת לחופה ומחכה לכלה, קלוז נ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 316.4,
+      "out": 318.4,
+      "at": 589.28,
+      "name": "0419 אור? מחייך מתחת לחופה ומחכה לכלה, קלוז נ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 344.99,
+      "out": 350.49,
+      "at": 591.28,
+      "name": "0421 אור? בחליפה בז' עומד בחופה, אורחים בקהל,"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 350.49,
+      "out": 353.54,
+      "at": 596.78,
+      "name": "0421 אור? בחליפה בז' עומד בחופה, אורחים בקהל,"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 326.95,
+      "out": 331.9,
+      "at": 599.83,
+      "name": "A_0231C561A260707_202933FE_CANON.MP4"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 406.49,
+      "out": 408.89,
+      "at": 604.78,
+      "name": "0432 חיבוק של אב ובן ואישה בשמלה כהה מתקרבת, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 382.3,
+      "out": 387.8,
+      "at": 607.18,
+      "name": "A_0231C561A260707_202933FE_CANON.MP4"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 387.8,
+      "out": 392.3,
+      "at": 612.68,
+      "name": "0437 קרן עם הינומה מתקרבת בין אורחים בשביל, א"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 392.3,
+      "out": 397.8,
+      "at": 617.18,
+      "name": "0437 קרן עם הינומה מתקרבת בין אורחים בשביל, א"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 424.39,
+      "out": 428.89,
+      "at": 622.68,
+      "name": "0438 משפחה ליד החופה, הרב נכנס, אישה עם זר פר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 402.3,
+      "out": 407.8,
+      "at": 627.18,
+      "name": "0439 קרן ואור נפגשים בשביל, מתחבקים, אורחים מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 407.8,
+      "out": 412.3,
+      "at": 632.68,
+      "name": "0439 קרן ואור נפגשים בשביל, מתחבקים, אורחים מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 412.3,
+      "out": 416.8,
+      "at": 637.18,
+      "name": "0439 קרן ואור נפגשים בשביל, מתחבקים, אורחים מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 443.39,
+      "out": 447.89,
+      "at": 641.68,
+      "name": "0441 המשפחה מסביב לחופה, אישה עם זר, הרב ליד"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 421.3,
+      "out": 426.8,
+      "at": 646.18,
+      "name": "0443 אור מכסה את קרן בהינומה, אורחים מצלמים ב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 426.8,
+      "out": 431.3,
+      "at": 651.68,
+      "name": "0443 אור מכסה את קרן בהינומה, אורחים מצלמים ב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 457.89,
+      "out": 463.39,
+      "at": 656.18,
+      "name": "0444 משפחה עומדת מסביב לחופה לפני הכניסה, הרב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 436.8,
+      "out": 441.3,
+      "at": 661.68,
+      "name": "0445 קרן ואור הולכים יחד בשביל מואר, קרן מחיי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 441.3,
+      "out": 446.8,
+      "at": 666.18,
+      "name": "0445 קרן ואור הולכים יחד בשביל מואר, קרן מחיי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 446.8,
+      "out": 451.3,
+      "at": 671.68,
+      "name": "0445 קרן ואור הולכים יחד בשביל מואר, קרן מחיי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 451.3,
+      "out": 456.8,
+      "at": 676.18,
+      "name": "0445 קרן ואור הולכים יחד בשביל מואר, קרן מחיי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 483.39,
+      "out": 487.89,
+      "at": 681.68,
+      "name": "0449 הרב ואורחים עומדים, מישהו כנראה מנחה את "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 461.3,
+      "out": 466.8,
+      "at": 686.18,
+      "name": "0452 קרן ואור מתחבקים בשביל, אורחים שמחים ואז"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 466.8,
+      "out": 471.3,
+      "at": 691.68,
+      "name": "0452 קרן ואור מתחבקים בשביל, אורחים שמחים ואז"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 497.89,
+      "out": 503.39,
+      "at": 696.18,
+      "name": "0454 הכלה? עם הינומה נכנסת לחופה מימין, אב בב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 476.8,
+      "out": 481.3,
+      "at": 701.68,
+      "name": "0456 קרן ואור נכנסים לחופה, אב ואמא מקבלים או"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 485.96,
+      "out": 491.46,
+      "at": 706.18,
+      "name": "0457 קרן עם הינומה ואור מתקרבים, אב בבז' ואמא"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 486.8,
+      "out": 491.15,
+      "at": 711.68,
+      "name": "0456 קרן ואור נכנסים לחופה, אב ואמא מקבלים או"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 495.81,
+      "out": 501.31,
+      "at": 716.03,
+      "name": "0460 קרן עם הינומה מתחבקת עם אב, אור ליד, חבי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 523.24,
+      "out": 527.74,
+      "at": 721.53,
+      "name": "0461 קרן עם הינומה ליד אור, הורים ומשפחה מסבי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 505.81,
+      "out": 507.95,
+      "at": 726.03,
+      "name": "0460 קרן עם הינומה מתחבקת עם אב, אור ליד, חבי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 529.88,
+      "out": 534.38,
+      "at": 728.17,
+      "name": "0461 קרן עם הינומה ליד אור, הורים ומשפחה מסבי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 512.45,
+      "out": 517.95,
+      "at": 732.67,
+      "name": "0464 קרן עם הינומה ואור ומשפחה עומדים מתחת לח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 513.29,
+      "out": 517.79,
+      "at": 738.17,
+      "name": "0466 קרן ואור ומשפחה מתכנסים מתחת לחופה, הינו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 522.45,
+      "out": 527.95,
+      "at": 742.67,
+      "name": "0464 קרן עם הינומה ואור ומשפחה עומדים מתחת לח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 523.29,
+      "out": 528.4,
+      "at": 748.17,
+      "name": "0466 קרן ואור ומשפחה מתכנסים מתחת לחופה, הינו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 535.86,
+      "out": 542.36,
+      "at": 753.28,
+      "name": "0469 קרן ואור ומשפחה מול המנחה שקורא, הוא מחז"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 537.7,
+      "out": 546.2,
+      "at": 759.78,
+      "name": "0471 המנחה עם מיקרופון וקורא מדף, אורחים בפרי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 550.86,
+      "out": 557.36,
+      "at": 768.28,
+      "name": "0473 המנחה קורא להזכיר סבים וסבתות, קרן מתרגש"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 557.36,
+      "out": 563.16,
+      "at": 774.78,
+      "name": "0473 המנחה קורא להזכיר סבים וסבתות, קרן מתרגש"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 585.09,
+      "out": 589.25,
+      "at": 780.58,
+      "name": "0474 המנחה מזכיר סבים וסבתות של הכלה, אב מרים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 567.32,
+      "out": 575.82,
+      "at": 784.74,
+      "name": "0476 המנחה מזכיר את הנפטרים, קרן ואור מקשיבים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 597.75,
+      "out": 604.25,
+      "at": 793.24,
+      "name": "0478 המנחה מזכיר את הסבים שנפטרו, קרן מתרגשת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 582.32,
+      "out": 590.82,
+      "at": 799.74,
+      "name": "0481 המנחה מזכיר סבים שנפטרו, קרן ואור ומשפחה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 590.82,
+      "out": 596.47,
+      "at": 808.24,
+      "name": "0481 המנחה מזכיר סבים שנפטרו, קרן ואור ומשפחה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 591.81,
+      "out": 594.63,
+      "at": 813.89,
+      "name": "0484 הכלה והחתן ומשפחה מתחת לחופה מצד, חצובה "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 599.29,
+      "out": 602.06,
+      "at": 816.71,
+      "name": "0485 המנחה ממשיך, צלם עם פנס חולף בימין, קרן "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 603.5,
+      "out": 610.0,
+      "at": 819.48,
+      "name": "0488 המנחה קורא מדף ומחזיק מיקרופון וקצה פנס,"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 614.66,
+      "out": 620.2,
+      "at": 825.98,
+      "name": "0489 המנחה מקריא על קרן 'עברתי מסע', עד מחזיק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 615.54,
+      "out": 622.04,
+      "at": 831.52,
+      "name": "0492 המנחה קורא להזכיר סבים וסבתות, בעל פנס, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 626.7,
+      "out": 634.14,
+      "at": 838.02,
+      "name": "0493 המנחה מקריא על אור 'רוחב לב', הקהל מקשיב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 629.48,
+      "out": 635.98,
+      "at": 845.46,
+      "name": "0492 המנחה קורא להזכיר סבים וסבתות, בעל פנס, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 640.64,
+      "out": 643.42,
+      "at": 851.96,
+      "name": "0496 המנחה מקריא על אור, קרן מוחה דמעה?"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 638.76,
+      "out": 641.65,
+      "at": 854.74,
+      "name": "0492 המנחה קורא להזכיר סבים וסבתות, בעל פנס, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 646.31,
+      "out": 653.38,
+      "at": 857.63,
+      "name": "0499 המנחה מקריא 'למדתי להתמיד', אישה מרימה י"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 689.49,
+      "out": 695.99,
+      "at": 864.7,
+      "name": "0502 אישה מרימה יד בשמחה, המנחה מקריא על ציונ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 674.06,
+      "out": 682.16,
+      "at": 871.2,
+      "name": "0501 אישה מרימה יד, המנחה מקריא על ציונות ומש"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 684.76,
+      "out": 691.26,
+      "at": 879.3,
+      "name": "0506 המנחה מקריא 'קרן המצפן שלי', קרן ואור עו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 713.19,
+      "out": 717.79,
+      "at": 885.8,
+      "name": "0505 המנחה מרים דף וקורא את מה שאור אומר על ק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 691.2,
+      "out": 697.7,
+      "at": 890.4,
+      "name": "A_0231C561A260707_202933FE_CANON.MP4"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 697.7,
+      "out": 706.2,
+      "at": 896.9,
+      "name": "0511 חופה במבט רחב עם כולם, המנחה מדבר, משפחה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 706.2,
+      "out": 712.7,
+      "at": 905.4,
+      "name": "0511 חופה במבט רחב עם כולם, המנחה מדבר, משפחה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 717.36,
+      "out": 721.49,
+      "at": 911.9,
+      "name": "0513 המנחה מקריא על זוגיות ותודה, צלם מאיר בפ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 716.83,
+      "out": 718.97,
+      "at": 916.03,
+      "name": "0511 חופה במבט רחב עם כולם, המנחה מדבר, משפחה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 723.63,
+      "out": 731.86,
+      "at": 918.17,
+      "name": "0515 המנחה מסיים את ההקראה ופונה לעבר הקהל"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 727.7,
+      "out": 729.49,
+      "at": 926.4,
+      "name": "0518 משפחה על הקצה של החופה, אב מחזיק ילד, יד"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 745.23,
+      "out": 753.73,
+      "at": 928.19,
+      "name": "0519 המנחה מספר איך קרן ואור נפגשו, אב מחייך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 749.07,
+      "out": 755.57,
+      "at": 936.69,
+      "name": "0523 המנחה מקריא מדף על סיפור ההיכרות, זוג מח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 760.23,
+      "out": 767.21,
+      "at": 943.19,
+      "name": "0524 המנחה מספר על המסיבה בדרום ו'איזה חמוד',"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 762.55,
+      "out": 769.05,
+      "at": 950.17,
+      "name": "0526 המנחה מספר על השידוך, עדים מחייכים, אורח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 773.71,
+      "out": 782.21,
+      "at": 956.67,
+      "name": "0527 המנחה מספר על השידוך ותמונה, קרן מחייכת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 804.14,
+      "out": 810.64,
+      "at": 965.17,
+      "name": "0529 המנחה מספר על בית הקפה הסגור והאח, חברים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 788.71,
+      "out": 797.21,
+      "at": 971.67,
+      "name": "0530 המנחה מספר על בית הקפה, אנשים צוחקים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 792.55,
+      "out": 799.05,
+      "at": 980.17,
+      "name": "A_0231C561A260707_202933FE_CANON.MP4"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 799.05,
+      "out": 807.55,
+      "at": 986.67,
+      "name": "0536 קרן ואור ומשפחה עומדים בשורה, קרן מחייכת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 807.55,
+      "out": 810.3,
+      "at": 995.17,
+      "name": "0536 קרן ואור ומשפחה עומדים בשורה, קרן מחייכת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 900.56,
+      "out": 902.66,
+      "at": 997.92,
+      "name": "0556 המנחה מברך אותם ברכת הדרך, קרן ואור מחיי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 924.59,
+      "out": 928.89,
+      "at": 1000.02,
+      "name": "0559 המנחה מברך ברכת הדרך, קרן ואור עומדים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 902.3,
+      "out": 908.8,
+      "at": 1004.32,
+      "name": "0561 סבתות יושבות בכיסאות, ילדה מרימה יד לקהל"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 908.8,
+      "out": 912.04,
+      "at": 1010.82,
+      "name": "0561 סבתות יושבות בכיסאות, ילדה מרימה יד לקהל"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 916.7,
+      "out": 923.2,
+      "at": 1014.06,
+      "name": "0563 המנחה מברך 'בית מלא בבנים ובנות', אורחים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 918.54,
+      "out": 927.04,
+      "at": 1020.56,
+      "name": "0564 ילדים יושבים על הדשא וצוחקים, אורחים מוח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 931.7,
+      "out": 935.87,
+      "at": 1029.06,
+      "name": "0563 המנחה מברך 'בית מלא בבנים ובנות', אורחים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 931.21,
+      "out": 935.3,
+      "at": 1033.23,
+      "name": "A_0231C561A260707_202933FE_CANON.MP4"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 967.56,
+      "out": 974.96,
+      "at": 1037.32,
+      "name": "0572 ברכת היין, מנחה מוזג כוס ליד החבית"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1044.9,
+      "out": 1047.07,
+      "at": 1044.72,
+      "name": "0589 המנחה מדבר מול ישראל, אור מחייך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1047.07,
+      "out": 1055.57,
+      "at": 1046.89,
+      "name": "A_0231C561A260707_202933FE_CANON.MP4"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1055.57,
+      "out": 1062.3,
+      "at": 1055.39,
+      "name": "0592 המנחה אוחז בכתף אור, 'הטבעת שלך?', קרן מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1097.76,
+      "out": 1104.26,
+      "at": 1062.12,
+      "name": "0600 אור אומר 'הרי את מקודשת לי' ומחזיק את יד"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1099.6,
+      "out": 1108.1,
+      "at": 1068.62,
+      "name": "0601 אור אומר 'הרי את מקודשת לי' לקרן עם דף, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1112.76,
+      "out": 1118.65,
+      "at": 1077.12,
+      "name": "0600 אור אומר 'הרי את מקודשת לי' ומחזיק את יד"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1113.99,
+      "out": 1123.9,
+      "at": 1083.01,
+      "name": "0604 אור אומר את הנוסח ומנשק את קרן, אורחים מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1188.06,
+      "out": 1193.83,
+      "at": 1092.92,
+      "name": "0614 אור פורס טלית על שניהם, שהחיינו ובעיני כ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1189.17,
+      "out": 1191.4,
+      "at": 1098.69,
+      "name": "0616 אור מקבל טלית מהמנחה, קרן מחייכת, הוא מח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1227.76,
+      "out": 1234.06,
+      "at": 1100.92,
+      "name": "0622 המנחה קורא כתובה, אב ליד קרן, אור מקשיב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1253.9,
+      "out": 1258.59,
+      "at": 1107.22,
+      "name": "0629 אור וקרן עומדים והמנחה קורא כתובה, אב לי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1263.25,
+      "out": 1266.62,
+      "at": 1111.91,
+      "name": "0627 המנחה קורא כתובה 'אור בן יצחק וקרן בת אב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1261.96,
+      "out": 1268.46,
+      "at": 1115.28,
+      "name": "A_0231C561A260707_202933FE_CANON.MP4"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1273.12,
+      "out": 1282.76,
+      "at": 1121.78,
+      "name": "0631 המנחה מקריא את התחייבויות אור בכתובה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1408.1,
+      "out": 1414.6,
+      "at": 1131.42,
+      "name": "0656 קרן ואור בתוך שבע ברכות, אב מחייך, אמא ב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1414.6,
+      "out": 1416.9,
+      "at": 1137.92,
+      "name": "0656 קרן ואור בתוך שבע ברכות, אב מחייך, אמא ב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1421.56,
+      "out": 1428.06,
+      "at": 1140.22,
+      "name": "0660 שבע ברכות, אורחים מוחאים כפיים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1423.4,
+      "out": 1431.9,
+      "at": 1146.72,
+      "name": "0661 המנחה מברך עם כוס יין, עד לידו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1436.56,
+      "out": 1443.06,
+      "at": 1155.22,
+      "name": "0662 שבע ברכות נגמרות, אור מרים טלית, קהל מוח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1443.06,
+      "out": 1450.16,
+      "at": 1161.72,
+      "name": "0662 שבע ברכות נגמרות, אור מרים טלית, קהל מוח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 1526.09,
+      "out": 1531.92,
+      "at": 1168.82,
+      "name": "0674 קרן מסתכלת לשמיים ומתרגשת, אור לצידה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1509.99,
+      "out": 1517.34,
+      "at": 1174.65,
+      "name": "0675 המנחה מוסר מיקרופון לקרן ומסמן לה להתחיל"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1522.54,
+      "out": 1528.99,
+      "at": 1182.0,
+      "name": "0679 קרן מקבלת מיקרופון ומתחילה לקרוא, אור מק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1528.99,
+      "out": 1537.49,
+      "at": 1188.45,
+      "name": "A_0231C561A260707_202933FE_CANON.MP4"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1537.49,
+      "out": 1543.99,
+      "at": 1196.95,
+      "name": "0684 קרן אומרת 'ברכה לכולם', אור מביט בה, ילד"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1548.65,
+      "out": 1557.15,
+      "at": 1203.45,
+      "name": "0685 קרן מקריאה נדרים, אב עם ילד מאחור, אור מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1557.15,
+      "out": 1560.31,
+      "at": 1211.95,
+      "name": "0685 קרן מקריאה נדרים, אב עם ילד מאחור, אור מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1555.65,
+      "out": 1565.03,
+      "at": 1215.11,
+      "name": "0687 קרן אומרת 'נתחיל בטבעת' ועונדת טבעת לאור"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1575.53,
+      "out": 1582.03,
+      "at": 1224.49,
+      "name": "0690 קרן עונדת לאור טבעת, אור מקבל, מלווים בצ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1577.37,
+      "out": 1580.47,
+      "at": 1230.99,
+      "name": "0692 קרן עונדת לאור טבעת ואז מקריאה, אב מחייך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1588.88,
+      "out": 1595.38,
+      "at": 1234.09,
+      "name": "0693 קרן מקריאה נדרים מדף, אור בטלית מקשיב, י"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1590.72,
+      "out": 1599.22,
+      "at": 1240.59,
+      "name": "0695 קרן קוראת 'השביל הזה מתחיל כאן', אור בטל"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1603.88,
+      "out": 1608.15,
+      "at": 1249.09,
+      "name": "0696 קרן קוראת 'מתחת לכיפת השמיים', אור מביט "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1603.49,
+      "out": 1608.92,
+      "at": 1253.36,
+      "name": "0695 קרן קוראת 'השביל הזה מתחיל כאן', אור בטל"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1613.58,
+      "out": 1620.08,
+      "at": 1258.79,
+      "name": "0698 קרן קוראת 'אורי שלי, האור בחיים שלי', או"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1615.42,
+      "out": 1623.92,
+      "at": 1265.29,
+      "name": "0700 קרן קוראת נדרים לאור, 'הצטרפת לחיים שלי "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1628.58,
+      "out": 1635.08,
+      "at": 1273.79,
+      "name": "0701 קרן קוראת על הספינה והעוגן, אור מביט בה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1630.42,
+      "out": 1638.92,
+      "at": 1280.29,
+      "name": "0703 קרן קוראת 'זכיתי באדם צנוע', אור בטלית ע"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1643.58,
+      "out": 1645.9,
+      "at": 1288.79,
+      "name": "0701 קרן קוראת על הספינה והעוגן, אור מביט בה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 1667.83,
+      "out": 1671.61,
+      "at": 1291.11,
+      "name": "0704 קרן קוראת: 'אדם רגיש וטוב לבריות', אור מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1645.02,
+      "out": 1651.52,
+      "at": 1294.89,
+      "name": "0706 קרן קוראת 'חבר הכי טוב שיכלתי לבקש'"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1656.18,
+      "out": 1663.45,
+      "at": 1301.39,
+      "name": "0705 קרן מקריאה 'חבר הכי טוב', ידיים של אורח "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1658.79,
+      "out": 1665.29,
+      "at": 1308.66,
+      "name": "0708 קרן קוראת 'השביל מלא בפרחים וטבע', אור מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1669.95,
+      "out": 1675.48,
+      "at": 1315.16,
+      "name": "0709 קרן ממשיכה בנדרים, אור שמח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 1697.41,
+      "out": 1703.91,
+      "at": 1320.69,
+      "name": "0710 קרן מרגשת בסוף הנדרים, אור מנופף בידיו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1681.98,
+      "out": 1684.38,
+      "at": 1327.19,
+      "name": "0711 קרן מאחלת גשמי ברכה, אור מרים יד לחזה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1686.6,
+      "out": 1693.1,
+      "at": 1329.59,
+      "name": "0715 קרן קוראת 'משפחה בריאה ואוהבת', אור מרים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1697.76,
+      "out": 1701.55,
+      "at": 1336.09,
+      "name": "0714 קרן מאחלת משפחה בריאה, אור מחייך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1696.89,
+      "out": 1703.39,
+      "at": 1339.88,
+      "name": "A_0231C561A260707_202933FE_CANON.MP4"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1703.39,
+      "out": 1709.48,
+      "at": 1346.38,
+      "name": "0718 קרן קוראת 'תודה למשפחות', אישה מאחור מחי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1709.48,
+      "out": 1715.98,
+      "at": 1352.47,
+      "name": "A_0231C561A260707_202933FE_CANON.MP4"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1720.64,
+      "out": 1728.38,
+      "at": 1358.97,
+      "name": "0719 קרן מתחייבת לאור בנדרים, אור מקשיב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 1750.31,
+      "out": 1756.81,
+      "at": 1366.71,
+      "name": "0720 קרן מתחייבת לאור בנדרים, אורחים בוכים מא"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1734.88,
+      "out": 1743.38,
+      "at": 1373.21,
+      "name": "0722 קרן ממשיכה 'נחזור הביתה', אור מרגש"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1738.72,
+      "out": 1745.22,
+      "at": 1381.71,
+      "name": "0725 קרן אומרת 'אני אוהבת אותך', מתחבקים בסוף"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1745.22,
+      "out": 1750.9,
+      "at": 1388.21,
+      "name": "0725 קרן אומרת 'אני אוהבת אותך', מתחבקים בסוף"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1789.96,
+      "out": 1792.48,
+      "at": 1393.89,
+      "name": "0729 קרן מחייכת, אור מקבל דף מהמנחה, מוחאים כ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1792.75,
+      "out": 1801.25,
+      "at": 1396.41,
+      "name": "0734 אור מתחיל את הנדרים 'מתרגש כמו שלא חשבתי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1805.91,
+      "out": 1811.7,
+      "at": 1404.91,
+      "name": "0735 אור מתחיל נדרים, קרן מחייכת אליו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1807.04,
+      "out": 1815.54,
+      "at": 1410.7,
+      "name": "0737 אור קורא 'החיים הם מסע מטורף', קרן מביטה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1820.2,
+      "out": 1826.35,
+      "at": 1419.2,
+      "name": "0738 אור קורא 'החיים הם מסע מטורף', קרן מביטה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 1848.28,
+      "out": 1855.45,
+      "at": 1425.35,
+      "name": "0739 אור קורא 'דבר אחד לא עבד לנו, למצוא זוגי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1833.52,
+      "out": 1840.02,
+      "at": 1432.52,
+      "name": "0740 אור קורא 'למצוא זוגיות', קרן מקשיבה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1835.36,
+      "out": 1843.86,
+      "at": 1439.02,
+      "name": "0743 אור מספר על ההודעה הראשונה, קרן מחייכת, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1848.52,
+      "out": 1851.45,
+      "at": 1447.52,
+      "name": "0744 אור מספר על ההודעה הראשונה, קרן מחייכת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1850.76,
+      "out": 1858.26,
+      "at": 1450.45,
+      "name": "0743 אור מספר על ההודעה הראשונה, קרן מחייכת, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1862.92,
+      "out": 1869.42,
+      "at": 1457.95,
+      "name": "0746 אור מקריא 'קרן הייתה לי בראש', קרן מביטה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1864.76,
+      "out": 1873.26,
+      "at": 1464.45,
+      "name": "0748 אור מקריא 'הכרתי בחורה מדהימה', קרן מביט"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1877.92,
+      "out": 1884.42,
+      "at": 1472.95,
+      "name": "0750 אור קורא 'הוקסמתי מכל פגישה', קרן מחייכת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1879.76,
+      "out": 1888.26,
+      "at": 1479.45,
+      "name": "0751 אור קורא 'את מהווה הרבה דברים עבורי', מק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1892.92,
+      "out": 1899.42,
+      "at": 1487.95,
+      "name": "0753 אור מבטיח לקרן 'מצפן של מה נכון', מקריא "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1894.76,
+      "out": 1903.26,
+      "at": 1494.45,
+      "name": "0754 אור מבטיח לקרן 'להיות בעל דואג', מקרוב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1907.92,
+      "out": 1914.42,
+      "at": 1502.95,
+      "name": "0755 אור מבטיח להיות לצידה כשקשה וכשמרגש, היא"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1909.76,
+      "out": 1918.26,
+      "at": 1509.45,
+      "name": "0757 אור קורא 'באש ובמים', קרן מחייכת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1922.92,
+      "out": 1927.07,
+      "at": 1517.95,
+      "name": "0755 אור מבטיח להיות לצידה כשקשה וכשמרגש, היא"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 1922.41,
+      "out": 1925.5,
+      "at": 1522.1,
+      "name": "0759 אור אומר 'אני אוהב אותך' ומתחבק עם קרן"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1946.56,
+      "out": 1950.56,
+      "at": 1525.19,
+      "name": "0762 קרן ואור מתחבקים ומתנשקים, המנחה מוחא כפ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 2015.56,
+      "out": 2022.06,
+      "at": 1529.19,
+      "name": "0775 המנחה מכין את אור לשבירה, מניח כוס ברגלי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 2017.4,
+      "out": 2025.9,
+      "at": 1535.69,
+      "name": "0777 המנחה נותן לאור דף ומדבר איתו לפני שבירת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 2030.56,
+      "out": 2037.06,
+      "at": 1544.19,
+      "name": "0775 המנחה מכין את אור לשבירה, מניח כוס ברגלי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 2058.99,
+      "out": 2067.49,
+      "at": 1550.69,
+      "name": "0780 אור שובר, מזל טוב, קרן ואור מתחבקים, הקה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 2045.56,
+      "out": 2051.55,
+      "at": 1559.19,
+      "name": "0781 אור שובר את הכוס והקהל שמח, מתנפלים עליה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 2046.89,
+      "out": 2047.9,
+      "at": 1565.18,
+      "name": "0785 קרן ואור מתנשקים, אב מוחא כפיים, אורחים "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4",
+      "in": 15.65,
+      "out": 21.442,
+      "at": 1566.19,
+      "name": "0814 קרן מתחבקת עם חברה על הרחבה, אורות סגולי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 62.4,
+      "out": 64.192,
+      "at": 1571.982,
+      "name": "0853 קרן בשמלה לבנה ואור וחברים רוקדים באור כ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4",
+      "in": 105.9,
+      "out": 107.66,
+      "at": 1573.774,
+      "name": "0826 קרן ואור וחברים רוקדים בעיגול, מחיאות כפ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 159.4,
+      "out": 162.92,
+      "at": 1575.534,
+      "name": "0864 חברים צוהלים עם ידיים באוויר, פנים שמחות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4",
+      "in": 165.9,
+      "out": 167.692,
+      "at": 1579.054,
+      "name": "0836 קרן בשמלה צהובה ואחרים רוקדים בעיגול, או"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C564A260707_211701E8_CANON.MP4",
+      "in": 2.15,
+      "out": 5.67,
+      "at": 1580.846,
+      "name": "0873 קרן ואור מורמים על כתפיים מעל הרחבה, חבר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4",
+      "in": 209.15,
+      "out": 212.766,
+      "at": 1584.366,
+      "name": "0840 חברים וקרן רוקדים ומתחבקים בעיגול באורות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C564A260707_211701E8_CANON.MP4",
+      "in": 22.65,
+      "out": 24.474,
+      "at": 1587.982,
+      "name": "0876 קרן וחברים רוקדים וצוחקים, פנים קרובות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C565A260707_211751J4_CANON.MP4",
+      "in": 23.15,
+      "out": 26.702,
+      "at": 1589.806,
+      "name": "0883 אור וקרן ושורת חברים רוקדים בעיגול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C564A260707_211701E8_CANON.MP4",
+      "in": 36.9,
+      "out": 38.66,
+      "at": 1593.358,
+      "name": "0878 קרן ואור רוקדים עם חברים באור סגול וכחול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4",
+      "in": 0.4,
+      "out": 2.256,
+      "at": 1595.118,
+      "name": "0811 קרן בשמלה לבנה וחברים רוקדים ומרימים ידי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 0.65,
+      "out": 4.106,
+      "at": 1596.974,
+      "name": "0847 רחבה צפופה מול הבמה באור ירוק, חברים רוק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4",
+      "in": 11.4,
+      "out": 13.16,
+      "at": 1600.43,
+      "name": "0812 קרן רוקדת עם חברים מול הלהקה, אורות צהוב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 14.65,
+      "out": 18.17,
+      "at": 1602.19,
+      "name": "0848 גבר בחולצה לבנה וחברים רוקדים מול הלהקה,"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4",
+      "in": 32.15,
+      "out": 35.83,
+      "at": 1605.71,
+      "name": "0816 חברים בעיגול מחובק מקפצים באורות כחולים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 148.4,
+      "out": 150.192,
+      "at": 1609.39,
+      "name": "0901 קרן ואור רוקדים ומתחבקים מול הבמה, חברים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4",
+      "in": 60.15,
+      "out": 63.606,
+      "at": 1611.182,
+      "name": "0819 קרן רוקדת באור ירוק עם אורחים וכוסות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 162.15,
+      "out": 163.974,
+      "at": 1614.638,
+      "name": "0902 קרן ואור וחברים רוקדים בידיים באוויר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4",
+      "in": 130.9,
+      "out": 132.788,
+      "at": 1616.462,
+      "name": "0829 סקסופוניסט מנגן בין הרוקדים, חברים סביבו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 25.4,
+      "out": 28.856,
+      "at": 1618.35,
+      "name": "0850 קרן בשמלה לבנה רוקדת עם חבר, סקסופון מאח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 2103.521,
+      "out": 2105.377,
+      "at": 1621.806,
+      "name": "0800 חיבוק אור? עם חבר או אב, הרבה אנשים סביב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4",
+      "in": 235.9,
+      "out": 239.484,
+      "at": 1623.662,
+      "name": "0843 חברים רוקדים בעיגול בעשן ואורות צהובים, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C561A260707_202933FE_CANON.MP4",
+      "in": 2108.961,
+      "out": 2112.673,
+      "at": 1627.246,
+      "name": "0801 אור? מחבק אורח בין האורחים, אור זורח מאח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 168.9,
+      "out": 171.496,
+      "at": 1630.958,
+      "name": "0904 קרן ואור רוקדים, נשיקה קטנה בסוף"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 36.15,
+      "out": 39.286,
+      "at": 1633.554,
+      "name": "0852 סקסופוניסט מנגן בין הרוקדים, קרן בלבן ממ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 189.9,
+      "out": 191.628,
+      "at": 1636.69,
+      "name": "0905 קרן ואור רוקדים צמוד ואורחים מוחאים סביב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 69.3,
+      "out": 70.996,
+      "at": 1638.418,
+      "name": "0854 אור וקרן רוקדים קרוב באור כחול, אחר כך ר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C564A260707_211701E8_CANON.MP4",
+      "in": 12.4,
+      "out": 15.856,
+      "at": 1640.114,
+      "name": "0875 קרן בשמלה לבנה וחברים רוקדים באור צהוב ס"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 81.45,
+      "out": 83.114,
+      "at": 1643.57,
+      "name": "0855 רחבה עם חברים, קרן ואור רוקדים באור כתום"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C564A260707_211701E8_CANON.MP4",
+      "in": 27.15,
+      "out": 30.574,
+      "at": 1645.234,
+      "name": "0877 קרן ואורחות רוקדות, שיער ארוך ושמלות לבנ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 2156.963,
+      "out": 2160.387,
+      "at": 1648.658,
+      "name": "0804 אורחים מרקדים ומרימים ידיים, ילד על כתפי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 154.4,
+      "out": 156.096,
+      "at": 1652.082,
+      "name": "0863 חברים מחובקים מקפצים באור סגול, ידיים בא"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C565A260707_211751J4_CANON.MP4",
+      "in": 1.4,
+      "out": 4.728,
+      "at": 1653.778,
+      "name": "0881 אורחות מוחאות ורוקדות עם ידיים באוויר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 178.9,
+      "out": 180.628,
+      "at": 1657.106,
+      "name": "0868 אורחות צוחקות ומוחאות באור ירוק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4",
+      "in": 147.15,
+      "out": 148.782,
+      "at": 1658.834,
+      "name": "0832 הסקסופוניסט קרוב באור צהוב, הלהקה מאחור"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 2168.771,
+      "out": 2172.195,
+      "at": 1660.466,
+      "name": "0805 קהל צפוף שמח ומתחבק, אנשים מחייכים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 185.15,
+      "out": 186.878,
+      "at": 1663.89,
+      "name": "0869 אורחות מוחאות כפיים וצוחקות, צלם מאחור"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C565A260707_211751J4_CANON.MP4",
+      "in": 36.9,
+      "out": 40.356,
+      "at": 1665.618,
+      "name": "0885 חברים צוהלים בעיגול, קרן בלבן באמצע"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 2202.56,
+      "out": 2205.984,
+      "at": 1669.074,
+      "name": "0807 חברים מחבקים ומרקדים, מישהו מרים יד בשמח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C564A260707_211701E8_CANON.MP4",
+      "in": 45.65,
+      "out": 47.378,
+      "at": 1672.498,
+      "name": "0880 קרן ואור רוקדים ידיים באוויר, הסוף מטושט"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 2182.531,
+      "out": 2185.955,
+      "at": 1674.226,
+      "name": "0806 אורחים וחברים מתחבקים בסוף הטקס"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C565A260707_211751J4_CANON.MP4",
+      "in": 71.9,
+      "out": 73.628,
+      "at": 1677.65,
+      "name": "0888 רחבה מלאה באורות סגולים, אורחים צוהלים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 2213.46,
+      "out": 2215.124,
+      "at": 1679.378,
+      "name": "0808 אורחים מחבקים ורוקדים, אישה מחייכת למצלמ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4",
+      "in": 90.9,
+      "out": 94.324,
+      "at": 1681.042,
+      "name": "0823 חברים שותים ורוקדים, החופה מאחור"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C565A260707_211751J4_CANON.MP4",
+      "in": 104.9,
+      "out": 106.596,
+      "at": 1684.466,
+      "name": "0892 אור וקרן רוקדים ומוחאים בין חברים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 2224.86,
+      "out": 2228.284,
+      "at": 1686.162,
+      "name": "0809 חברים רוקדים ומרימים כוסות, חולצה ירוקה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 4.9,
+      "out": 8.324,
+      "at": 1689.586,
+      "name": "0893 רחבה מול הבמה באורות סגולים, אור וקרן בי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 2238.76,
+      "out": 2241.048,
+      "at": 1693.01,
+      "name": "0810 גבר בחולצה ירוקה מרים ידיים בשמחה, חברים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 134.4,
+      "out": 138.848,
+      "at": 1695.298,
+      "name": "0900 קרן ואחרים רוקדים, אורות צהובים, קרן קרו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 21.15,
+      "out": 23.39,
+      "at": 1699.746,
+      "name": "0849 חברים רוקדים באור ירוק, קרן בשמלה לבנה ב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 12.9,
+      "out": 15.14,
+      "at": 1701.986,
+      "name": "0894 עיגול חברים מחובקים באור סגול חזק מול הב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 2252.91,
+      "out": 2257.358,
+      "at": 1704.226,
+      "name": "0813 הורים ואורחים מבוגרים מתחבקים ומברכים בח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 20.4,
+      "out": 22.576,
+      "at": 1708.674,
+      "name": "0895 חברים מחובקים בעיגול באורות סגולים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 2268.81,
+      "out": 2273.258,
+      "at": 1710.85,
+      "name": "0815 גברים עם כיפות מתחבקים, אורחים מברכים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 108.9,
+      "out": 113.348,
+      "at": 1715.298,
+      "name": "0858 אורחים בזוגות רוקדים צמוד על הרחבה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 2289.96,
+      "out": 2292.136,
+      "at": 1719.746,
+      "name": "0817 אורחים מבוגרים וחברים מתחבקים ומחייכים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 121.15,
+      "out": 125.502,
+      "at": 1721.922,
+      "name": "0859 אורחים ואורחות מתחבקים רוקדים, חברים עומ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 2300.11,
+      "out": 2302.254,
+      "at": 1726.274,
+      "name": "0818 אורחים מחבקים ומברכים, האורחות עם מטפחות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 30.65,
+      "out": 32.794,
+      "at": 1728.418,
+      "name": "0851 סקסופוניסט ובחורה בלבן רוקדים בין חברים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/C CAM/MVI_9552.MP4",
+      "in": 2311.01,
+      "out": 2315.298,
+      "at": 1730.562,
+      "name": "0820 משפחה מתחבקת ליד החופה, גבר עם חולצה בור"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 101.9,
+      "out": 104.012,
+      "at": 1734.85,
+      "name": "0856 אורחות רוקדות בזוגות באור ירוק וצהוב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 36.9,
+      "out": 41.092,
+      "at": 1736.962,
+      "name": "0897 זמר עם גיטרה, סקסופוניסט ומתופף בשטח חשו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 135.4,
+      "out": 139.624,
+      "at": 1741.154,
+      "name": "0860 חברים מתחבקים ורוקדים באורות סגולים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4",
+      "in": 143.15,
+      "out": 145.294,
+      "at": 1745.378,
+      "name": "0831 סקסופוניסט על הבמה מול רוקדים באורות ירו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 140.4,
+      "out": 144.688,
+      "at": 1747.522,
+      "name": "0861 אורחים רוקדים צמוד באורות סגול ואדום"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C562A260707_210627EJ_CANON.MP4",
+      "in": 19.813,
+      "out": 21.925,
+      "at": 1751.81,
+      "name": "0814 קרן מתחבקת עם חברה על הרחבה, אורות סגולי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 105.65,
+      "out": 107.762,
+      "at": 1753.922,
+      "name": "0857 שתי אורחות מתחבקות ורוקדות, פנים מחייכות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C565A260707_211751J4_CANON.MP4",
+      "in": 45.15,
+      "out": 49.374,
+      "at": 1756.034,
+      "name": "0886 חברה בשמלה בהירה פורשת ידיים ורוקדת בעיג"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 196.4,
+      "out": 198.512,
+      "at": 1760.258,
+      "name": "0871 אורחות רוקדות ומוחאות, ילדים ברקע, קרן ב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C565A260707_211751J4_CANON.MP4",
+      "in": 55.65,
+      "out": 60.162,
+      "at": 1762.37,
+      "name": "0887 רחבה צפופה מלאת אורחים, תנועת מצלמה חזקה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 109.15,
+      "out": 113.406,
+      "at": 1766.882,
+      "name": "0899 סקסופוניסט מנגן קרוב, מתופף ברקע"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 23.65,
+      "out": 27.042,
+      "at": 1771.138,
+      "name": "0896 חברים מחובקים וקפיצות באור סגול, ירוק בה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C565A260707_211751J4_CANON.MP4",
+      "in": 89.9,
+      "out": 91.564,
+      "at": 1774.53,
+      "name": "0891 אורחים ליד הבר ואחר כך רחבה עם ידיים באו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 78.4,
+      "out": 80.0,
+      "at": 1776.194,
+      "name": "0898 מתופף וגיטריסט מנגנים בחשכה, קצת תנועה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C565A260707_211751J4_CANON.MP4",
+      "in": 80.65,
+      "out": 83.946,
+      "at": 1777.794,
+      "name": "0890 אורחים צוחקים ליד הבר, אחד נשכב על הבר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C563A260707_211246FE_CANON.MP4",
+      "in": 168.4,
+      "out": 169.968,
+      "at": 1781.09,
+      "name": "0866 חברים מתחבקים וצוחקים קרוב, אור כתום"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 109.15,
+      "out": 112.414,
+      "at": 1782.658,
+      "name": "0926 קרן ואור רוקדים צמוד ומתנשקים על הרחבה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C567A260707_222109EJ_CANON.MP4",
+      "in": 8.9,
+      "out": 12.132,
+      "at": 1785.922,
+      "name": "0914 אור קרוב מחייך למצלמה, קרן ברקע בשמלה לב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 122.65,
+      "out": 124.378,
+      "at": 1789.154,
+      "name": "0927 קרן ואור מתחבקים רוקדים ומתנשקים באור כח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C567A260707_222109EJ_CANON.MP4",
+      "in": 1.4,
+      "out": 4.76,
+      "at": 1790.882,
+      "name": "0913 קרן בשמלה לבנה ואורחים רוקדים בזוגות, או"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 129.65,
+      "out": 131.378,
+      "at": 1794.242,
+      "name": "0928 קרן בשמלה לבנה רוקדת וצוחקת, אור לצידה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C567A260707_222109EJ_CANON.MP4",
+      "in": 29.65,
+      "out": 31.378,
+      "at": 1795.97,
+      "name": "0915 קרן ואחרים מתחבקים ורוקדים בזוגות, צלם ב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 285.9,
+      "out": 289.324,
+      "at": 1797.698,
+      "name": "0948 קרן ואיש מבוגר בלבן רוקדים ומוחאים, ידיי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707221550_0246_D.MP4",
+      "in": 10.4,
+      "out": 12.064,
+      "at": 1801.122,
+      "name": "0906 רחפן עף מעל גן מואר ושולחנות עם אורחים, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 302.9,
+      "out": 306.164,
+      "at": 1802.786,
+      "name": "0952 אור וחבר קרובים מחייכים ורוקדים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707221550_0246_D.MP4",
+      "in": 40.9,
+      "out": 44.26,
+      "at": 1806.05,
+      "name": "0907 רחפן מרחף מעל אזור האירוח ושרשראות אורות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 212.15,
+      "out": 213.782,
+      "at": 1809.41,
+      "name": "0941 חברים קופצים ומרימים ידיים באור כחול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707221550_0246_D.MP4",
+      "in": 62.9,
+      "out": 66.164,
+      "at": 1811.042,
+      "name": "0909 רחפן מעל שולחנות עגולים מלמעלה, מבט ישר "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 150.57,
+      "out": 153.834,
+      "at": 1814.306,
+      "name": "0901 קרן ואור רוקדים ומתחבקים מול הבמה, חברים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 389.9,
+      "out": 391.564,
+      "at": 1817.57,
+      "name": "0963 אור וקרן רוקדים בעיגול עם הורים וחברים, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707221725_0247_D.MP4",
+      "in": 12.9,
+      "out": 14.564,
+      "at": 1819.234,
+      "name": "0910 רחפן מלמעלה על שולחנות עגולים ושולחן ארו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 485.65,
+      "out": 489.01,
+      "at": 1820.898,
+      "name": "0973 אור מקפץ ומורם עם ידיים באוויר מול אורות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 160.522,
+      "out": 162.186,
+      "at": 1824.258,
+      "name": "0902 קרן ואור וחברים רוקדים בידיים באוויר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 869.15,
+      "out": 872.414,
+      "at": 1825.922,
+      "name": "1024 אור מורם על הכתפיים ויד באוויר, קהל סביב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707221838_0249_D.MP4",
+      "in": 5.9,
+      "out": 9.196,
+      "at": 1829.186,
+      "name": "0912 רחפן מלמעלה על שורות שולחנות, מתרחק בסוף"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 168.746,
+      "out": 170.378,
+      "at": 1832.482,
+      "name": "0904 קרן ואור רוקדים, נשיקה קטנה בסוף"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 900.9,
+      "out": 904.164,
+      "at": 1834.114,
+      "name": "1027 אור מורם על כתפיים בין הקהל, ארוך עם הרב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 173.642,
+      "out": 175.306,
+      "at": 1837.378,
+      "name": "0904 קרן ואור רוקדים, נשיקה קטנה בסוף"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 543.4,
+      "out": 545.0,
+      "at": 1839.042,
+      "name": "0982 אור וקרן רוקדים, אור צוהל עם יד באוויר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C566A260707_2125315E_CANON.MP4",
+      "in": 176.906,
+      "out": 180.138,
+      "at": 1840.642,
+      "name": "0904 קרן ואור רוקדים, נשיקה קטנה בסוף"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 601.9,
+      "out": 603.5,
+      "at": 1843.874,
+      "name": "0988 קרן ואור רוקדים עם איש מבוגר בלבן באור כ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 65.65,
+      "out": 68.946,
+      "at": 1845.474,
+      "name": "1049 אור צוהל קרוב עם חברים בשרשראות, אור כחו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 878.9,
+      "out": 880.564,
+      "at": 1848.77,
+      "name": "1025 אור מורם על כתפיים ומוחא, קהל מוחא סביבו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 918.4,
+      "out": 922.368,
+      "at": 1850.434,
+      "name": "1028 אור מורם גבוה על כתפיים באורות סגול כחול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 142.65,
+      "out": 144.634,
+      "at": 1854.402,
+      "name": "1058 קרן ואור מתנשקים באמצע הרחבה, חברים רוקד"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 100.403,
+      "out": 102.387,
+      "at": 1856.386,
+      "name": "0924 ילדה ואורחות רוקדות ומחייכות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 52.65,
+      "out": 56.618,
+      "at": 1858.37,
+      "name": "1047 אור וחבר מתחבקים וצוחקים קרוב באור כחול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 940.9,
+      "out": 942.884,
+      "at": 1862.338,
+      "name": "1030 אור מורם על הכתפיים מניף מפית, צוחק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 326.65,
+      "out": 330.554,
+      "at": 1864.322,
+      "name": "1108 חבר מורם על כתפיים מול הבמה, קהל מרים יד"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 133.9,
+      "out": 137.964,
+      "at": 1868.226,
+      "name": "0929 קרן ואור רוקדים באורות סגולים, חברים סבי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 343.05,
+      "out": 345.034,
+      "at": 1872.29,
+      "name": "1109 גבר בלבן מורם על כתפיים, קהל מוחא סביבו "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 118.291,
+      "out": 122.259,
+      "at": 1874.274,
+      "name": "0927 קרן ואור מתחבקים רוקדים ומתנשקים באור כח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 357.4,
+      "out": 359.384,
+      "at": 1878.242,
+      "name": "1110 חבר מורם על כתפיים מוחא עם חברים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 143.15,
+      "out": 145.166,
+      "at": 1880.226,
+      "name": "0930 קרן ואור רוקדים בין חברים בחולצות לבנות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 367.4,
+      "out": 369.352,
+      "at": 1882.242,
+      "name": "1112 חבר מורם גבוה מעל הקהל, ידיים באוויר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 387.555,
+      "out": 391.523,
+      "at": 1884.194,
+      "name": "0963 אור וקרן רוקדים בעיגול עם הורים וחברים, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 12.15,
+      "out": 14.102,
+      "at": 1888.162,
+      "name": "1041 קרן בשמלה לבנה רוקדת עם חברה בשרשרת ניאו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 393.475,
+      "out": 395.427,
+      "at": 1890.114,
+      "name": "0963 אור וקרן רוקדים בעיגול עם הורים וחברים, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 16.65,
+      "out": 20.586,
+      "at": 1892.066,
+      "name": "1042 קרן רוקדת בידיים מעל הראש, חברה בשרשרת י"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 399.363,
+      "out": 401.347,
+      "at": 1896.002,
+      "name": "0963 אור וקרן רוקדים בעיגול עם הורים וחברים, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 47.65,
+      "out": 51.522,
+      "at": 1897.986,
+      "name": "1046 קרן רוקדת עם פונפון ניאון ירוק, אור בצד "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 413.15,
+      "out": 417.054,
+      "at": 1901.858,
+      "name": "0964 קרן בשמלה לבנה רוקדת עם אור, חברים סביב,"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 36.65,
+      "out": 38.602,
+      "at": 1905.762,
+      "name": "1045 קרן ואורחות רוקדות עם ידיים באוויר, אור "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 411.075,
+      "out": 414.947,
+      "at": 1907.714,
+      "name": "0964 קרן בשמלה לבנה רוקדת עם אור, חברים סביב,"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 201.9,
+      "out": 203.82,
+      "at": 1911.586,
+      "name": "1064 אור רוקד עם חברות, קרן מניפה ידיים ובונה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 431.4,
+      "out": 433.352,
+      "at": 1913.506,
+      "name": "0967 קרן מחייכת קרוב בין אורחים רוקדים, תנועה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 285.9,
+      "out": 287.82,
+      "at": 1915.458,
+      "name": "1068 קרן רוקדת עם פונפון ירוק וצוחקת, חברים ס"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 607.15,
+      "out": 614.798,
+      "at": 1917.378,
+      "name": "0989 קרן ואיש מבוגר בלבן רוקדים ומחייכים, אור"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 6.65,
+      "out": 10.458,
+      "at": 1925.026,
+      "name": "1118 רחבה צפופה מול הבמה, ובסוף קרן ואור מורמ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 511.15,
+      "out": 514.958,
+      "at": 1928.834,
+      "name": "0978 איש מבוגר עם משקפיים רוקד ומחייך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 42.65,
+      "out": 50.266,
+      "at": 1932.642,
+      "name": "1124 קרן ואור מורמים בכיסאות ובהמשך אור נזרק "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 567.707,
+      "out": 571.515,
+      "at": 1940.258,
+      "name": "0986 אורחים רוקדים בחשכה ובאורות במה, תנועה ח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 53.15,
+      "out": 60.798,
+      "at": 1944.066,
+      "name": "1125 אור נזרק באוויר על ידי חברים, קרן ברקע ע"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 476.15,
+      "out": 483.766,
+      "at": 1951.714,
+      "name": "0972 אור רוקד עם חברים, ידיים באוויר בסוף"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 17.65,
+      "out": 21.458,
+      "at": 1959.33,
+      "name": "1121 קרן ואור מורמים על כסאות מול אורות ירוק "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 748.15,
+      "out": 755.734,
+      "at": 1963.138,
+      "name": "1010 אורחת עם משקפיים שחורים מרימה שוט ורוקדת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 26.4,
+      "out": 30.208,
+      "at": 1970.722,
+      "name": "1123 קרן ואור מורמים על כסאות באור ירוק, קהל "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 650.4,
+      "out": 654.208,
+      "at": 1974.53,
+      "name": "0995 חבר בחולצה בורדו רוקד וצוחק עם אור"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 67.55,
+      "out": 75.166,
+      "at": 1978.338,
+      "name": "1126 קרן ואור מורמים בכיסאות באורות כחולים, ב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 506.15,
+      "out": 509.958,
+      "at": 1985.954,
+      "name": "0977 אורחות צעירות רוקדות ומצטלמות למצלמה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 75.4,
+      "out": 86.78,
+      "at": 1989.762,
+      "name": "1050 חברים בשרשראות רוקדים, אור ירוק, מטושטש"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 775.65,
+      "out": 779.458,
+      "at": 2001.142,
+      "name": "1013 איש מבוגר שיער אפור רוקד עם ידיים באוויר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 14.9,
+      "out": 16.788,
+      "at": 2004.95,
+      "name": "1120 קרן ואור על כסאות מעל הקהל, אורות סגולים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 780.15,
+      "out": 783.958,
+      "at": 2006.838,
+      "name": "1014 איש מבוגר בלבן רוקד מחובק עם חברים, אור "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 1.65,
+      "out": 3.538,
+      "at": 2010.646,
+      "name": "1071 קרן בשמלה לבנה רוקדת עם איש מבוגר בחולצה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 670.4,
+      "out": 672.256,
+      "at": 2012.534,
+      "name": "0998 אור רוקד עם אורחת מבוגרת בשמלה כחולה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 4.9,
+      "out": 8.74,
+      "at": 2014.39,
+      "name": "1072 קרן צוחקת ורוקדת עם אורחים, חברה עם פונפ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 711.9,
+      "out": 713.788,
+      "at": 2018.23,
+      "name": "1004 חברים רוקדים וקופצים באור ירוק, מגש שוטי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 24.4,
+      "out": 28.208,
+      "at": 2020.118,
+      "name": "1074 קרן ואורחות רוקדות קרוב באור סגול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 786.4,
+      "out": 790.176,
+      "at": 2023.926,
+      "name": "1015 האיש המבוגר רוקד עם ידיים באוויר באור יר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 39.65,
+      "out": 41.57,
+      "at": 2027.702,
+      "name": "1075 איש מבוגר בלבן רוקד עם צעירה מתולתלת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 805.65,
+      "out": 809.426,
+      "at": 2029.622,
+      "name": "1018 חברים וגברים רוקדים עם חולצות פתוחות, צו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 43.15,
+      "out": 45.07,
+      "at": 2033.398,
+      "name": "1076 איש מבוגר רוקד צמוד עם צעירה, אור ורוד ו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 551.4,
+      "out": 553.288,
+      "at": 2035.318,
+      "name": "0984 אור וקרן רוקדים באור ירוק, הסוף מוגזם"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 242.15,
+      "out": 245.926,
+      "at": 2037.206,
+      "name": "1095 אורחות מחייכות ורוקדות בשרשראות פרחים ור"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 536.9,
+      "out": 538.82,
+      "at": 2040.982,
+      "name": "0981 קרן בשמלה לבנה רוקדת עם אורחות, סגול חזק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 255.15,
+      "out": 260.846,
+      "at": 2042.902,
+      "name": "1096 אור וחברים מתחבקים ורוקדים באור כחול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 839.9,
+      "out": 845.5,
+      "at": 2048.598,
+      "name": "1021 חברים בחולצה כחולה ופתוחה רוקדים וצוחקים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 112.4,
+      "out": 115.184,
+      "at": 2054.198,
+      "name": "1054 חבר בלבן שותה שוט ממגש ומחייך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 903.771,
+      "out": 906.555,
+      "at": 2056.982,
+      "name": "1027 אור מורם על כתפיים בין הקהל, ארוך עם הרב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 266.65,
+      "out": 272.218,
+      "at": 2059.766,
+      "name": "1098 אור וחברים מתחבקים ומחייכים מול הבמה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 912.123,
+      "out": 914.907,
+      "at": 2065.334,
+      "name": "1027 אור מורם על כתפיים בין הקהל, ארוך עם הרב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 288.65,
+      "out": 294.218,
+      "at": 2068.118,
+      "name": "1102 חברים בלבן רוקדים מול הבמה, אור ירוק ויד"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 920.475,
+      "out": 926.043,
+      "at": 2073.686,
+      "name": "1028 אור מורם גבוה על כתפיים באורות סגול כחול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 380.15,
+      "out": 385.494,
+      "at": 2079.254,
+      "name": "1113 חבר מורם על כתפיים וקופץ, חשוך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 0.9,
+      "out": 3.716,
+      "at": 2084.598,
+      "name": "1158 קרן בשמלה לבנה צוחקת ורוקדת קרוב, פנים מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 329.066,
+      "out": 331.754,
+      "at": 2087.414,
+      "name": "1108 חבר מורם על כתפיים מול הבמה, קהל מרים יד"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C573A260707_23094000_CANON.MP4",
+      "in": 12.9,
+      "out": 18.244,
+      "at": 2090.102,
+      "name": "1117 רחבה מול הבמה עם אורות ירוק וסגול, אורחי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 4.15,
+      "out": 6.838,
+      "at": 2095.446,
+      "name": "1159 קרן רוקדת ומחייכת עם אורחים, ידיים באווי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 339.786,
+      "out": 345.29,
+      "at": 2098.134,
+      "name": "1109 גבר בלבן מורם על כתפיים, קהל מוחא סביבו "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 319.65,
+      "out": 324.994,
+      "at": 2103.638,
+      "name": "1149 אור וקרן רוקדים קרוב בין אורחים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 350.634,
+      "out": 353.322,
+      "at": 2108.982,
+      "name": "1109 גבר בלבן מורם על כתפיים, קהל מוחא סביבו "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 90.4,
+      "out": 93.088,
+      "at": 2111.67,
+      "name": "1127 אור מחובק וצוחק קרוב עם חברים, אורות סגו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 2.894,
+      "out": 6.894,
+      "at": 2114.358,
+      "name": "1118 רחבה צפופה מול הבמה, ובסוף קרן ואור מורמ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 392.9,
+      "out": 394.916,
+      "at": 2118.358,
+      "name": "1115 חבר מורם על כתפיים, אור ירוק וכחול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 8.91,
+      "out": 10.894,
+      "at": 2120.374,
+      "name": "1118 רחבה צפופה מול הבמה, ובסוף קרן ואור מורמ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 315.9,
+      "out": 319.9,
+      "at": 2122.358,
+      "name": "1106 חברים בלבן מחובקים ורוקדים בעיגול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 310.9,
+      "out": 314.1,
+      "at": 2126.358,
+      "name": "1147 אור וקרן רוקדים ושותים שוטים, חברים סביב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 30.9,
+      "out": 34.836,
+      "at": 2129.558,
+      "name": "1162 עיגול חברים מחובקים מקפצים, קהל רב ברקע"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 283.9,
+      "out": 287.804,
+      "at": 2133.494,
+      "name": "1101 חברים בלבן רוקדים צפוף באור כחול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 25.934,
+      "out": 27.886,
+      "at": 2137.398,
+      "name": "1123 קרן ואור מורמים על כסאות באור ירוק, קהל "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 50.4,
+      "out": 54.304,
+      "at": 2139.35,
+      "name": "1163 רחבה גדולה באורות סגולים, בסוף חבר מורם "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 31.79,
+      "out": 33.742,
+      "at": 2143.254,
+      "name": "1124 קרן ואור מורמים בכיסאות ובהמשך אור נזרק "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 388.9,
+      "out": 390.852,
+      "at": 2145.206,
+      "name": "1114 חבר מורם על כתפיים ומקפץ, חברים מוחאים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 35.694,
+      "out": 39.566,
+      "at": 2147.158,
+      "name": "1124 קרן ואור מורמים בכיסאות ובהמשך אור נזרק "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 363.15,
+      "out": 365.102,
+      "at": 2151.03,
+      "name": "1111 חבר מורם על כתפיים באור ירוק מוחא"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 41.518,
+      "out": 45.39,
+      "at": 2152.982,
+      "name": "1124 קרן ואור מורמים בכיסאות ובהמשך אור נזרק "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 64.15,
+      "out": 68.054,
+      "at": 2156.854,
+      "name": "1165 חברים מורמים על כתפיים, אורות סגולים, רח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707233428_0254_D.MP4",
+      "in": 50.65,
+      "out": 52.57,
+      "at": 2160.758,
+      "name": "1183 רחפן מלמעלה על רחבה מלאה בלבן, אורות כחו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 51.214,
+      "out": 55.118,
+      "at": 2162.678,
+      "name": "1125 אור נזרק באוויר על ידי חברים, קרן ברקע ע"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 60.65,
+      "out": 62.602,
+      "at": 2166.582,
+      "name": "1164 חברים מורמים על כתפיים באמצע רחבה מלאה, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 57.07,
+      "out": 58.926,
+      "at": 2168.534,
+      "name": "1125 אור נזרק באוויר על ידי חברים, קרן ברקע ע"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707233428_0254_D.MP4",
+      "in": 70.9,
+      "out": 74.644,
+      "at": 2170.39,
+      "name": "1184 רחפן מלמעלה על רחבה כחולה מלאה בחגיגה, מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 62.67,
+      "out": 64.622,
+      "at": 2174.134,
+      "name": "1125 אור נזרק באוויר על ידי חברים, קרן ברקע ע"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0250.MP4",
+      "in": 9.4,
+      "out": 13.272,
+      "at": 2176.086,
+      "name": "1191 קרן ואור רוקדים ביחד על במה קטנה ליד הדי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 68.494,
+      "out": 72.366,
+      "at": 2179.958,
+      "name": "1126 קרן ואור מורמים בכיסאות באורות כחולים, ב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 262.9,
+      "out": 264.852,
+      "at": 2183.83,
+      "name": "1097 אור וחבר מתחבקים וצוחקים, אור כחול ואדום"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 74.318,
+      "out": 78.222,
+      "at": 2185.782,
+      "name": "1126 קרן ואור מורמים בכיסאות באורות כחולים, ב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 213.65,
+      "out": 215.57,
+      "at": 2189.686,
+      "name": "1093 אורחת מניפה שרשרת פרחים ורודה בהתלהבות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 80.142,
+      "out": 82.094,
+      "at": 2191.606,
+      "name": "1126 קרן ואור מורמים בכיסאות באורות כחולים, ב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C572A260707_2308211N_CANON.MP4",
+      "in": 3.4,
+      "out": 7.272,
+      "at": 2193.558,
+      "name": "1116 אורחים רוקדים זוגות, בחורה באדום וגבר בח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 314.9,
+      "out": 316.852,
+      "at": 2197.43,
+      "name": "1148 אור שותה שוט וקרן מחייכת לידו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0247.MP4",
+      "in": 2.57,
+      "out": 4.754,
+      "at": 2199.382,
+      "name": "1176 חברים בלבן רוקדים צמוד באור לבן וכחול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 337.9,
+      "out": 341.644,
+      "at": 2201.566,
+      "name": "1150 חברים רוקדים, אור בקצה, סגול בהמשך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 103.65,
+      "out": 105.506,
+      "at": 2205.31,
+      "name": "1167 רחבה מלאה, הרבה תנועה ואורות צהובים, מטו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 271.15,
+      "out": 273.038,
+      "at": 2207.166,
+      "name": "1143 אורחות צוהלות באור כתום, בלונדינית ובאדו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707233428_0254_D.MP4",
+      "in": 32.9,
+      "out": 36.644,
+      "at": 2209.054,
+      "name": "1182 רחפן מלמעלה על רחבה צפופה בלבן, אורות צה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 371.65,
+      "out": 373.506,
+      "at": 2212.798,
+      "name": "1155 אורחות צעירות רוקדות וצוחקות בחושך ובאור"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 127.9,
+      "out": 131.612,
+      "at": 2214.654,
+      "name": "1171 רחבה מלאה מול הבמה, תנועת מצלמה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 263.9,
+      "out": 267.644,
+      "at": 2218.366,
+      "name": "1142 אורחות רוקדות ומקבלות שוטים ממגש, בלונדי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0248.MP4",
+      "in": 5.65,
+      "out": 7.538,
+      "at": 2222.11,
+      "name": "1186 חבר צוחק קרוב באור ירוק צהוב, אחרים סביב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 383.4,
+      "out": 387.144,
+      "at": 2223.998,
+      "name": "1156 חברות רוקדות בשמלות, אור כחול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 57.9,
+      "out": 59.756,
+      "at": 2227.742,
+      "name": "1217 אור וקרן רוקדים באור סגול זוהר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 393.15,
+      "out": 395.006,
+      "at": 2229.598,
+      "name": "1157 חברות רוקדות באור כחול ורוד, בלונדינית מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 310.9,
+      "out": 314.644,
+      "at": 2231.454,
+      "name": "1105 אורחים בלבן רוקדים ומחובקים, אור ירוק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 252.16,
+      "out": 254.048,
+      "at": 2235.198,
+      "name": "1140 אורחים רוקדים עם מגש שוטים, אור סגול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 302.9,
+      "out": 306.644,
+      "at": 2237.086,
+      "name": "1103 חברים בלבן רוקדים באור ירוק חשוך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C574A260707_23112313_CANON.MP4",
+      "in": 223.4,
+      "out": 225.256,
+      "at": 2240.83,
+      "name": "1137 קרן בשמלה לבנה רוקדת עם חברה, ידיים נמוכ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 30.604,
+      "out": 34.444,
+      "at": 2242.686,
+      "name": "1162 עיגול חברים מחובקים מקפצים, קהל רב ברקע"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 60.9,
+      "out": 62.788,
+      "at": 2246.526,
+      "name": "1218 אור וקרן רוקדים צמוד, קרן צוחקת"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 36.332,
+      "out": 38.22,
+      "at": 2248.414,
+      "name": "1162 עיגול חברים מחובקים מקפצים, קהל רב ברקע"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707233054_0251_D.MP4",
+      "in": 11.65,
+      "out": 15.458,
+      "at": 2250.302,
+      "name": "1174 רחפן מלמעלה על הרחבה באור כחול, נראית קט"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 42.028,
+      "out": 43.948,
+      "at": 2254.11,
+      "name": "1163 רחבה גדולה באורות סגולים, בסוף חבר מורם "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 197.15,
+      "out": 202.618,
+      "at": 2256.03,
+      "name": "1091 חברים מחובקים בעיגול באור סגול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 49.416,
+      "out": 53.192,
+      "at": 2261.498,
+      "name": "1163 רחבה גדולה באורות סגולים, בסוף חבר מורם "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 321.15,
+      "out": 323.102,
+      "at": 2265.274,
+      "name": "1107 חברים מחובקים בעיגול מקפצים, גבות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 55.144,
+      "out": 59.048,
+      "at": 2267.226,
+      "name": "1163 רחבה גדולה באורות סגולים, בסוף חבר מורם "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0247.MP4",
+      "in": 45.9,
+      "out": 47.916,
+      "at": 2271.13,
+      "name": "1181 אורחים בשרשראות פרחים רוקדים באור ירוק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 61.064,
+      "out": 62.984,
+      "at": 2273.146,
+      "name": "1164 חברים מורמים על כתפיים באמצע רחבה מלאה, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 139.9,
+      "out": 143.708,
+      "at": 2275.066,
+      "name": "1083 חברים בלבן רוקדים בחושך, אחד מחייך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C575A260707_231831SP_CANON.MP4",
+      "in": 66.792,
+      "out": 68.68,
+      "at": 2278.874,
+      "name": "1165 חברים מורמים על כתפיים, אורות סגולים, רח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 117.15,
+      "out": 120.958,
+      "at": 2280.762,
+      "name": "1080 אורחים צעירים רוקדים, אחד מצביע למצלמה ב"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0250.MP4",
+      "in": 52.65,
+      "out": 56.458,
+      "at": 2284.57,
+      "name": "1193 זוגות רוקדים מחובקים, שמלה לבנה בקדמה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 147.4,
+      "out": 149.32,
+      "at": 2288.378,
+      "name": "1084 חברים רוקדים באור ירוק, פנים בולטות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4",
+      "in": 10.4,
+      "out": 14.208,
+      "at": 2290.298,
+      "name": "1241 קרן ואור רוקדים זוגי, ידיים אחוזות, באור"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 128.4,
+      "out": 130.288,
+      "at": 2294.106,
+      "name": "1082 אורחות ואורחים רוקדים בחושך עם שרשרת פרח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0250.MP4",
+      "in": 5.627,
+      "out": 13.115,
+      "at": 2295.994,
+      "name": "1191 קרן ואור רוקדים ביחד על במה קטנה ליד הדי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0251.MP4",
+      "in": 34.4,
+      "out": 38.144,
+      "at": 2303.482,
+      "name": "1195 אורחות מחובקות בעיגול רוקדות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4",
+      "in": 24.4,
+      "out": 28.144,
+      "at": 2307.226,
+      "name": "1243 קרן ואור רוקדים זוגי באור ירוק, ידיים אח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0252.MP4",
+      "in": 8.65,
+      "out": 16.138,
+      "at": 2310.97,
+      "name": "1196 רחבה מלאה מול הבמה, אורח אחד מרים ידיים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4",
+      "in": 58.9,
+      "out": 62.612,
+      "at": 2318.458,
+      "name": "1244 קרן ואור רוקדים ברחבה פתוחה, אורות צהובי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0252.MP4",
+      "in": 25.9,
+      "out": 33.388,
+      "at": 2322.17,
+      "name": "1199 אורחים בשחור רוקדים באור ירוק, צפוף"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 111.15,
+      "out": 118.67,
+      "at": 2329.658,
+      "name": "1225 אור בחולצה לבנה מוחא בין חברים, תנועה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0252.MP4",
+      "in": 37.4,
+      "out": 41.144,
+      "at": 2337.178,
+      "name": "1200 אורחים בגיל מבוגר רוקדים וצוחקים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C577A260708_000048FE_CANON.MP4",
+      "in": 25.15,
+      "out": 32.638,
+      "at": 2340.922,
+      "name": "1232 רחבה עם אורות כחולים, גבר בחולצה כחולה מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0252.MP4",
+      "in": 49.4,
+      "out": 55.492,
+      "at": 2348.41,
+      "name": "1203 אורחים רוקדים צפוף, אור בחולצה לבנה בסוף"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 3.65,
+      "out": 7.202,
+      "at": 2354.502,
+      "name": "1207 חברים מחובקים ורוקדים באור ירוק, קרן בשמ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0252.MP4",
+      "in": 61.15,
+      "out": 62.878,
+      "at": 2358.054,
+      "name": "1204 אורחים רוקדים ועושים תנועות יד באור סגול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 12.65,
+      "out": 14.41,
+      "at": 2359.782,
+      "name": "1208 חברים מחובקים בעיגול רוקדים באור ירוק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C577A260708_000048FE_CANON.MP4",
+      "in": 1.65,
+      "out": 5.138,
+      "at": 2361.542,
+      "name": "1231 הדי ג'יי עם אורות כחולים, חברים בתחילה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 27.9,
+      "out": 29.66,
+      "at": 2365.03,
+      "name": "1211 חברים בעיגול רוקדים, חבר בחולצה לבנה מחי"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C577A260708_000048FE_CANON.MP4",
+      "in": 70.65,
+      "out": 74.17,
+      "at": 2366.79,
+      "name": "1237 חברים בלבן ובבורדו מתחבקים וצוחקים, אחד "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 45.4,
+      "out": 48.92,
+      "at": 2370.31,
+      "name": "1214 אור רוקד קרוב עם בחורה בעלת שיער ארוך, א"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707233428_0254_D.MP4",
+      "in": 86.9,
+      "out": 88.628,
+      "at": 2373.83,
+      "name": "1185 רחפן מרחף מעל הבמה הירוקה, אחר כך מעל הג"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 100.9,
+      "out": 104.42,
+      "at": 2375.558,
+      "name": "1223 קרן ואורחות רוקדות ומחייכות, שרשרות אורו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4",
+      "in": 0.9,
+      "out": 2.66,
+      "at": 2379.078,
+      "name": "1239 קרן בשמלה לבנה רוקדת עם חברות באור כחול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 106.65,
+      "out": 108.41,
+      "at": 2380.838,
+      "name": "1224 קרן עם סיכות בשיער רוקדת באורות סגול וכח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4",
+      "in": 6.15,
+      "out": 7.678,
+      "at": 2382.598,
+      "name": "1240 קרן וחברות רוקדות מול אור בחולצה לבנה מח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C577A260708_000048FE_CANON.MP4",
+      "in": 55.688,
+      "out": 59.336,
+      "at": 2384.126,
+      "name": "1235 אורחות רוקדות בחושך, אור ירוק בסוף"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4",
+      "in": 16.4,
+      "out": 18.224,
+      "at": 2387.774,
+      "name": "1242 אור בחולצה לבנה רוקד ומקרב ידיים, קרן בר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C577A260708_000048FE_CANON.MP4",
+      "in": 45.9,
+      "out": 47.724,
+      "at": 2389.598,
+      "name": "1233 אורחים רוקדים ומתחבקים, שרשראות פרחים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 146.4,
+      "out": 150.016,
+      "at": 2391.422,
+      "name": "1230 אורחים רוקדים באור ירוק, אור בסוף"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C577A260708_000048FE_CANON.MP4",
+      "in": 80.4,
+      "out": 82.224,
+      "at": 2395.038,
+      "name": "1238 חברים רוקדים בחולצות לבנות, אור כחול בסו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 126.4,
+      "out": 130.016,
+      "at": 2396.862,
+      "name": "1227 אורחות רוקדות ומניפות ידיים באור כחול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4",
+      "in": 79.4,
+      "out": 83.048,
+      "at": 2400.478,
+      "name": "1246 איש מבוגר שיער אפור רוקד עם אורחים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 121.15,
+      "out": 122.942,
+      "at": 2404.126,
+      "name": "1226 בחורות צעירות רוקדות באור ורוד וכחול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4",
+      "in": 91.9,
+      "out": 95.548,
+      "at": 2405.918,
+      "name": "1247 אורחים מבוגרים בלבן רוקדים, חולצות לבנות"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 93.65,
+      "out": 95.442,
+      "at": 2409.566,
+      "name": "1222 קרן עם סיכות בשיער רוקדת, גבה למצלמה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4",
+      "in": 69.65,
+      "out": 71.474,
+      "at": 2411.358,
+      "name": "1245 אורחים מבוגרים וצעירים רוקדים, יד באוויר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 74.65,
+      "out": 78.266,
+      "at": 2413.182,
+      "name": "1221 חברות רוקדות בחושך עם ידיים באוויר"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4",
+      "in": 113.8,
+      "out": 115.624,
+      "at": 2416.798,
+      "name": "1248 אורחים מבוגרים רוקדים עם איש שיער אפור, "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 37.4,
+      "out": 41.08,
+      "at": 2418.622,
+      "name": "1212 אורחים רוקדים באור כחול, גבר בחזית צופה "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 46.9,
+      "out": 50.58,
+      "at": 2422.302,
+      "name": "1077 איש מבוגר רוקד עם אורחות, מוחאים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 50.9,
+      "out": 52.788,
+      "at": 2425.982,
+      "name": "1215 בחורה עם שיער ארוך רוקדת באור סגול, אור "
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C576A260707_235747EJ_CANON.MP4",
+      "in": 136.15,
+      "out": 139.51,
+      "at": 2427.87,
+      "name": "1228 אורחים וחברים עם מגש שוטים, אור סגול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707233249_0253_D.MP4",
+      "in": 37.65,
+      "out": 39.346,
+      "at": 2431.23,
+      "name": "1175 רחפן מלמעלה על שולחנות ושרשראות אורות בל"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 116.4,
+      "out": 118.096,
+      "at": 2432.926,
+      "name": "1055 חבר מחייך מרים שוט, שרשרת פרחים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 15.65,
+      "out": 19.042,
+      "at": 2434.622,
+      "name": "1073 קרן וחברות רוקדות באורות סגולים, איש מבו"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4",
+      "in": 10.004,
+      "out": 11.668,
+      "at": 2438.014,
+      "name": "1241 קרן ואור רוקדים זוגי, ידיים אחוזות, באור"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 290.9,
+      "out": 294.292,
+      "at": 2439.678,
+      "name": "1069 קרן ואור באור נמוך, חברים רוקדים"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C571A260707_2259005E_CANON.MP4",
+      "in": 171.4,
+      "out": 174.792,
+      "at": 2443.07,
+      "name": "1087 ידיים עם שוטים וחברים מחייכים בשרשראות פ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 297.4,
+      "out": 299.096,
+      "at": 2446.462,
+      "name": "1070 קרן ואור באור נמוך מול אורות הבמה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 992.15,
+      "out": 995.51,
+      "at": 2448.158,
+      "name": "1037 חברים בלבן רוקדים מול הבמה באור כחול"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4",
+      "in": 23.508,
+      "out": 25.204,
+      "at": 2451.518,
+      "name": "1243 קרן ואור רוקדים זוגי באור ירוק, ידיים אח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 254.3,
+      "out": 255.996,
+      "at": 2453.214,
+      "name": "1067 חברים רוקדים, פונפון ירוק באוויר, חשוך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4",
+      "in": 26.9,
+      "out": 30.292,
+      "at": 2454.91,
+      "name": "1243 קרן ואור רוקדים זוגי באור ירוק, ידיים אח"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 223.9,
+      "out": 225.628,
+      "at": 2458.302,
+      "name": "1065 אורחים צעירים רוקדים באור סגול, חשוך"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C568A260707_222238FE_CANON.MP4",
+      "in": 969.4,
+      "out": 972.92,
+      "at": 2460.03,
+      "name": "1032 אורחות בשחור רוקדות וצוחקות באור ירוק"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C570A260707_225140J4_CANON.MP4",
+      "in": 156.4,
+      "out": 159.856,
+      "at": 2463.55,
+      "name": "1059 אור רוקד באור סגול וירוק, גבו למצלמה"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/DRONE/DJI_20260707233428_0254_D.MP4",
+      "in": 68.4,
+      "out": 74.4,
+      "at": 2467.006,
+      "name": "1184 רחפן מלמעלה על רחבה כחולה מלאה בחגיגה, מ"
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C578A260708_001027EJ_CANON.MP4",
+      "in": 125.0,
+      "out": 133.0,
+      "at": 2473.006,
+      "name": "סיום מטושטש"
+     }
+    ],
+    [],
+    [
+     {
+      "text": "Keren & Or",
+      "at": 1.5,
+      "dur": 6.5,
+      "size": 300,
+      "font": "LarkenDEMO-Bold",
+      "color": "F1D6BE",
+      "pos": [
+       0.5,
+       0.46
+      ],
+      "fade_in": 1.0,
+      "fade_out": 1.0
+     },
+     {
+      "text": "Thank You",
+      "at": 2474.206,
+      "dur": 6.8,
+      "size": 260,
+      "font": "LarkenDEMO-Bold",
+      "color": "F1D6BE",
+      "pos": [
+       0.5,
+       0.47
+      ],
+      "fade_in": 1.5
+     }
+    ],
+    [
+     {
+      "text": "07.07.2026",
+      "at": 1.5,
+      "dur": 6.5,
+      "size": 120,
+      "font": "LarkenDEMO-Bold",
+      "color": "FFF4E8",
+      "pos": [
+       0.5,
+       0.57
+      ],
+      "fade_in": 1.0,
+      "fade_out": 1.0
+     },
+     {
+      "text": "Keren & Or",
+      "at": 2474.806,
+      "dur": 6.2,
+      "size": 110,
+      "font": "LarkenDEMO-Bold",
+      "color": "F1D6BE",
+      "pos": [
+       0.5,
+       0.6
+      ],
+      "fade_in": 1.5
+     }
+    ],
+    [
+     {
+      "src": "/Users/ohadfait/Desktop/פרוייקטים/video-studio/library/weddings/assets/לוגו/LOGO-ALL WHITE.png",
+      "in": 0,
+      "out": 6.5,
+      "at": 1.5,
+      "name": "LOGO-ALL WHITE.png",
+      "scale": 13,
+      "pos": [
+       0.5,
+       0.9
+      ],
+      "fade_in": 1.0,
+      "fade_out": 1.0
+     },
+     {
+      "src": "/Users/ohadfait/Desktop/פרוייקטים/video-studio/library/weddings/assets/overlays/EFFECTS BURN-ROI.mp4",
+      "in": 10.28,
+      "out": 14.12,
+      "at": 2480.406,
+      "name": "EFFECTS BURN-ROI.mp4",
+      "opacity": 100,
+      "blend": "screen"
+     },
+     {
+      "src": "/Users/ohadfait/Desktop/פרוייקטים/video-studio/library/weddings/assets/לוגו/LOGO-ALL WHITE.png",
+      "in": 0,
+      "out": 3.0,
+      "at": 2484.246,
+      "name": "LOGO-ALL WHITE.png",
+      "scale": 23,
+      "pos": [
+       0.5,
+       0.55
+      ],
+      "fade_out": 1.0
+     }
+    ]
+   ],
+   "audio": [
+    [
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C384A260707_14213506_CANON.MP4",
+      "in": 6.0,
+      "out": 10.0,
+      "at": 9.0,
+      "name": "0017 הזמנה 'קרן אור 7.7.2026' על שולחן, ליד ק",
+      "level": 6.0
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0020.wav",
+      "in": 3.0,
+      "out": 5.38,
+      "at": 13.0,
+      "name": "0020 דיבור נקי",
+      "level": -5.0
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0027.wav",
+      "in": 3.0,
+      "out": 19.2,
+      "at": 16.18,
+      "name": "0027 דיבור נקי",
+      "level": -5.2
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0031.wav",
+      "in": 3.0,
+      "out": 10.9,
+      "at": 32.38,
+      "name": "0031 דיבור נקי",
+      "level": -5.5
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0041.wav",
+      "in": 0.0,
+      "out": 3.78,
+      "at": 40.28,
+      "name": "0041 דיבור נקי",
+      "level": -6.0
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C405A260707_145054KI_CANON.MP4",
+      "in": 99.75,
+      "out": 105.75,
+      "at": 61.6,
+      "name": "0075 אמא? מחבקת את קרן, שתיהן מחייכות ברגש",
+      "level": 4.6
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0078.wav",
+      "in": 3.0,
+      "out": 22.52,
+      "at": 71.62,
+      "name": "0078 דיבור נקי",
+      "level": -3.8
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0085.wav",
+      "in": 3.0,
+      "out": 14.92,
+      "at": 91.14,
+      "name": "0085 דיבור נקי",
+      "level": -4.9
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0118.wav",
+      "in": 3.0,
+      "out": 9.24,
+      "at": 157.41,
+      "name": "0118 דיבור נקי",
+      "level": -3.3
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C436A260707_154951EK_CANON.MP4",
+      "in": 9.05,
+      "out": 13.75,
+      "at": 163.65,
+      "name": "0121 אור נכנס עם הזר לגג, משפחה מוחאת כפיים ו",
+      "level": 2.3
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C436A260707_154951EK_CANON.MP4",
+      "in": 28.25,
+      "out": 38.75,
+      "at": 168.35,
+      "name": "0122 אור מחבק את קרן, משפחה מוחאת כפיים ובוכה",
+      "level": -1.9
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C436A260707_154951EK_CANON.MP4",
+      "in": 49.75,
+      "out": 56.25,
+      "at": 178.85,
+      "name": "0123 קרן ואור חבוקים, אבא מצטרף וחיבוק משפחתי",
+      "level": 0.8
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C436A260707_154951EK_CANON.MP4",
+      "in": 121.75,
+      "out": 126.75,
+      "at": 185.35,
+      "name": "0126 קרן ואור עם הזר ומשפחה, פנים אל פנים",
+      "level": -6.1
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/A_0231C436A260707_154951EK_CANON +12dB.wav",
+      "in": 180.7,
+      "out": 185.7,
+      "at": 190.35,
+      "name": "0129 קרן ואור מחובקים מחייכים, אורחים מוחאים ",
+      "level": -5.2
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/A_0231C436A260707_154951EK_CANON +12dB.wav",
+      "in": 230.8,
+      "out": 233.02,
+      "at": 195.35,
+      "name": "0132 קרן ואור צוחקים ומתרגשים, קרן מוחה דמעה",
+      "level": 4.1
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/A CAM/A_0231C440A260707_155753CF_CANON.MP4",
+      "in": 1.99,
+      "out": 5.49,
+      "at": 197.57,
+      "name": "0139 קרן וחברות בחיבוק קבוצתי מרגש",
+      "level": -1.0
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0146.wav",
+      "in": 3.0,
+      "out": 6.86,
+      "at": 212.39,
+      "name": "0146 דיבור נקי",
+      "level": -0.8
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0147.wav",
+      "in": 3.0,
+      "out": 9.8,
+      "at": 216.25,
+      "name": "0147 דיבור נקי",
+      "level": -5.2
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0148.wav",
+      "in": 3.0,
+      "out": 11.38,
+      "at": 223.05,
+      "name": "0148 דיבור נקי",
+      "level": -5.3
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0165.wav",
+      "in": 3.0,
+      "out": 8.44,
+      "at": 243.23,
+      "name": "0165 דיבור נקי",
+      "level": -4.5
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0198.wav",
+      "in": 1.92,
+      "out": 4.56,
+      "at": 318.09,
+      "name": "0198 דיבור נקי",
+      "level": -6.3
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0200.wav",
+      "in": 3.0,
+      "out": 9.26,
+      "at": 324.76,
+      "name": "0200 דיבור נקי",
+      "level": -5.4
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0211.wav",
+      "in": 1.04,
+      "out": 4.98,
+      "at": 348.56,
+      "name": "0211 דיבור נקי",
+      "level": -4.9
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0215.wav",
+      "in": 3.0,
+      "out": 11.06,
+      "at": 358.74,
+      "name": "0215 דיבור נקי",
+      "level": -5.6
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד נקי/0235.wav",
+      "in": 0.76,
+      "out": 6.75,
+      "at": 379.84,
+      "name": "0235 דיבור נקי",
+      "level": -5.1
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/A_0231C538A260707_192406ZF_CANON +12dB.wav",
+      "in": 29.6,
+      "out": 34.5,
+      "at": 466.27,
+      "name": "0295 קרן מתחבקת עם סבא ואשה, תמונה זוגית עם א",
+      "level": 4.6
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/A_0231C578A260708_001027EJ_CANON +12dB.wav",
+      "in": 125.0,
+      "out": 133.0,
+      "at": 2473.006,
+      "name": "סיום מטושטש",
+      "level": -1.2,
+      "fade_out": 6.0
+     }
+    ],
+    [
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 622.0,
+      "out": 628.0,
+      "at": 526.78,
+      "name": "רשמקול 001 כניסה",
+      "fade_in": 1.5,
+      "level": 4.6
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 628.0,
+      "out": 700.0,
+      "at": 532.78,
+      "name": "רשמקול 001",
+      "level": 3.4
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 748.0,
+      "out": 896.5,
+      "at": 604.78,
+      "name": "רשמקול 001",
+      "level": 0.8
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +36dB.wav",
+      "in": 899.3,
+      "out": 965.5,
+      "at": 753.28,
+      "name": "רשמקול 001",
+      "level": -4.8
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 971.6,
+      "out": 1016.82,
+      "at": 819.48,
+      "name": "רשמקול 001",
+      "level": 4.6
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 1031.0,
+      "out": 1045.6,
+      "at": 864.7,
+      "name": "רשמקול 001",
+      "level": 0.2
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +36dB.wav",
+      "in": 1048.2,
+      "out": 1095.3,
+      "at": 879.3,
+      "name": "רשמקול 001",
+      "level": -6.0
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 1095.8,
+      "out": 1097.59,
+      "at": 926.4,
+      "name": "רשמקול 001",
+      "level": 4.4
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 1108.67,
+      "out": 1178.4,
+      "at": 928.19,
+      "name": "רשמקול 001",
+      "level": 3.3
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 1264.0,
+      "out": 1303.4,
+      "at": 997.92,
+      "name": "רשמקול 001",
+      "level": -0.7
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 1331.0,
+      "out": 1338.4,
+      "at": 1037.32,
+      "name": "רשמקול 001",
+      "level": 1.2
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +36dB.wav",
+      "in": 1413.0,
+      "out": 1430.4,
+      "at": 1044.72,
+      "name": "רשמקול 001",
+      "level": -1.7
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 1461.2,
+      "out": 1492.0,
+      "at": 1062.12,
+      "name": "רשמקול 001",
+      "level": -5.1
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 1551.5,
+      "out": 1559.5,
+      "at": 1092.92,
+      "name": "רשמקול 001",
+      "level": 1.6
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 1591.2,
+      "out": 1597.5,
+      "at": 1100.92,
+      "name": "רשמקול 001",
+      "level": 2.6
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +36dB.wav",
+      "in": 1622.0,
+      "out": 1646.2,
+      "at": 1107.22,
+      "name": "רשמקול 001",
+      "level": -5.6
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 1776.2,
+      "out": 1813.6,
+      "at": 1131.42,
+      "name": "רשמקול 001",
+      "level": -2.2
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 1867.6,
+      "out": 1880.78,
+      "at": 1168.82,
+      "name": "רשמקול 001",
+      "level": 4.7
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 1890.64,
+      "out": 1933.13,
+      "at": 1182.0,
+      "name": "רשמקול 001",
+      "level": 1.0
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 1938.97,
+      "out": 1948.57,
+      "at": 1224.49,
+      "name": "רשמקול 001",
+      "level": 4.3
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 1952.32,
+      "out": 2047.82,
+      "at": 1234.09,
+      "name": "רשמקול 001",
+      "level": 3.8
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 2054.7,
+      "out": 2119.0,
+      "at": 1329.59,
+      "name": "רשמקול 001",
+      "level": 2.0
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +36dB.wav",
+      "in": 2153.4,
+      "out": 2155.92,
+      "at": 1393.89,
+      "name": "רשמקול 001",
+      "level": -5.0
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +36dB.wav",
+      "in": 2160.85,
+      "out": 2214.89,
+      "at": 1396.41,
+      "name": "רשמקול 001",
+      "level": -8.3
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +36dB.wav",
+      "in": 2218.86,
+      "out": 2293.6,
+      "at": 1450.45,
+      "name": "רשמקול 001",
+      "level": -7.8
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 2310.0,
+      "out": 2314.0,
+      "at": 1525.19,
+      "name": "רשמקול 001",
+      "level": -2.8
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 2379.0,
+      "out": 2416.0,
+      "at": 1529.19,
+      "name": "רשמקול 001",
+      "level": -7.0
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 2416.0,
+      "out": 2624.532,
+      "at": 1566.19,
+      "name": "רשמקול 001 שיר 1 40:16.0",
+      "fade_out": 7.17,
+      "level": -5.1
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 3869.772,
+      "out": 3915.884,
+      "at": 1807.65,
+      "name": "רשמקול 001 שיר 4 64:36.4",
+      "fade_in": 6.66,
+      "fade_out": 6.66,
+      "level": -4.4
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_002 +24dB.wav",
+      "in": 533.396,
+      "out": 578.1,
+      "at": 1876.514,
+      "name": "רשמקול 002 שיר 9 09:01.1",
+      "fade_in": 7.68,
+      "fade_out": 7.68,
+      "level": -1.9
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_002 +24dB.wav",
+      "in": 1039.908,
+      "out": 1084.064,
+      "at": 2039.598,
+      "name": "רשמקול 002 שיר 16 17:28.9",
+      "fade_in": 9.0,
+      "fade_out": 9.0,
+      "level": -3.7
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_002 +24dB.wav",
+      "in": 3073.392,
+      "out": 3172.696,
+      "at": 2106.294,
+      "name": "רשמקול 002 שיר 15 51:21.5",
+      "fade_in": 8.06,
+      "fade_out": 8.06,
+      "level": -6.7
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_002 +24dB.wav",
+      "in": 3529.06,
+      "out": 3593.696,
+      "at": 2235.134,
+      "name": "רשמקול 002 שיר 20 58:56.6",
+      "fade_in": 7.55,
+      "fade_out": 7.55,
+      "level": -7.5
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_002 +24dB.wav",
+      "in": 4891.912,
+      "out": 4932.096,
+      "at": 2347.462,
+      "name": "רשמקול 002 שיר 7 81:39.0",
+      "fade_in": 7.04,
+      "fade_out": 7.04,
+      "level": -1.8
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_003 +24dB.wav",
+      "in": 1024.06,
+      "out": 1076.764,
+      "at": 2421.086,
+      "name": "רשמקול 003 שיר 14 17:10.8",
+      "fade_in": 6.78,
+      "fade_out": 8.78,
+      "level": 1.2
+     }
+    ],
+    [
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_001 +24dB.wav",
+      "in": 3737.228,
+      "out": 3790.38,
+      "at": 1764.482,
+      "name": "רשמקול 001 שיר 2 62:23.9",
+      "fade_in": 6.66,
+      "fade_out": 6.66,
+      "level": -2.2
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_002 +24dB.wav",
+      "in": 240.036,
+      "out": 285.7,
+      "at": 1842.498,
+      "name": "רשמקול 002 שיר 4 04:08.0",
+      "fade_in": 7.94,
+      "fade_out": 7.94,
+      "level": -0.7
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_002 +24dB.wav",
+      "in": 689.348,
+      "out": 834.068,
+      "at": 1908.378,
+      "name": "רשמקול 002 שיר 11 11:38.3",
+      "fade_in": 9.0,
+      "fade_out": 9.0,
+      "level": -2.4
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_002 +24dB.wav",
+      "in": 2646.864,
+      "out": 2695.468,
+      "at": 2070.254,
+      "name": "רשמקול 002 שיר 10 44:15.9",
+      "fade_in": 9.0,
+      "fade_out": 9.0,
+      "level": -2.6
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_002 +24dB.wav",
+      "in": 3379.1,
+      "out": 3431.356,
+      "at": 2194.142,
+      "name": "רשמקול 002 שיר 19 56:26.5",
+      "fade_in": 7.42,
+      "fade_out": 7.42,
+      "level": -7.0
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_002 +24dB.wav",
+      "in": 4715.892,
+      "out": 4787.9,
+      "at": 2286.994,
+      "name": "רשמקול 002 שיר 5 78:44.9",
+      "fade_in": 9.0,
+      "fade_out": 9.0,
+      "level": -2.7
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/260707_003 +24dB.wav",
+      "in": 499.24,
+      "out": 553.928,
+      "at": 2376.83,
+      "name": "רשמקול 003 שיר 7 08:26.5",
+      "fade_in": 7.3,
+      "fade_out": 7.3,
+      "level": -5.0
+     }
+    ],
+    [
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 264.56,
+      "out": 336.56,
+      "at": 532.78,
+      "name": "PIC_0246 אמביאנס",
+      "level": -6.1
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 384.56,
+      "out": 533.06,
+      "at": 604.78,
+      "name": "PIC_0246 אמביאנס",
+      "level": -5.6
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +12dB.wav",
+      "in": 535.86,
+      "out": 602.06,
+      "at": 753.28,
+      "name": "PIC_0246 אמביאנס",
+      "level": -2.9
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +12dB.wav",
+      "in": 608.16,
+      "out": 653.38,
+      "at": 819.48,
+      "name": "PIC_0246 אמביאנס",
+      "level": -5.1
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +12dB.wav",
+      "in": 667.56,
+      "out": 682.16,
+      "at": 864.7,
+      "name": "PIC_0246 אמביאנס",
+      "level": -6.5
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +12dB.wav",
+      "in": 684.76,
+      "out": 731.86,
+      "at": 879.3,
+      "name": "PIC_0246 אמביאנס",
+      "level": 1.1
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 732.36,
+      "out": 734.15,
+      "at": 926.4,
+      "name": "PIC_0246 אמביאנס",
+      "level": 2.1
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 745.23,
+      "out": 814.96,
+      "at": 928.19,
+      "name": "PIC_0246 אמביאנס",
+      "level": 1.7
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 900.56,
+      "out": 939.96,
+      "at": 997.92,
+      "name": "PIC_0246 אמביאנס",
+      "level": 3.8
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +12dB.wav",
+      "in": 967.56,
+      "out": 974.96,
+      "at": 1037.32,
+      "name": "PIC_0246 אמביאנס",
+      "level": -3.8
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +24dB.wav",
+      "in": 1049.56,
+      "out": 1066.96,
+      "at": 1044.72,
+      "name": "PIC_0246 אמביאנס",
+      "level": -3.9
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1097.76,
+      "out": 1128.56,
+      "at": 1062.12,
+      "name": "PIC_0246 אמביאנס",
+      "level": -7.3
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1188.06,
+      "out": 1196.06,
+      "at": 1092.92,
+      "name": "PIC_0246 אמביאנס",
+      "level": 0.7
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +12dB.wav",
+      "in": 1227.76,
+      "out": 1234.06,
+      "at": 1100.92,
+      "name": "PIC_0246 אמביאנס",
+      "level": -1.0
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +12dB.wav",
+      "in": 1258.56,
+      "out": 1282.76,
+      "at": 1107.22,
+      "name": "PIC_0246 אמביאנס",
+      "level": 2.8
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1412.76,
+      "out": 1450.16,
+      "at": 1131.42,
+      "name": "PIC_0246 אמביאנס",
+      "level": 4.2
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +12dB.wav",
+      "in": 1504.16,
+      "out": 1517.34,
+      "at": 1168.82,
+      "name": "PIC_0246 אמביאנס",
+      "level": -4.7
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +12dB.wav",
+      "in": 1527.2,
+      "out": 1569.69,
+      "at": 1182.0,
+      "name": "PIC_0246 אמביאנס",
+      "level": -6.8
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +12dB.wav",
+      "in": 1575.53,
+      "out": 1585.13,
+      "at": 1224.49,
+      "name": "PIC_0246 אמביאנס",
+      "level": -4.7
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +12dB.wav",
+      "in": 1588.88,
+      "out": 1684.38,
+      "at": 1234.09,
+      "name": "PIC_0246 אמביאנס",
+      "level": -5.1
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +12dB.wav",
+      "in": 1691.26,
+      "out": 1755.56,
+      "at": 1329.59,
+      "name": "PIC_0246 אמביאנס",
+      "level": -6.2
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1789.96,
+      "out": 1792.48,
+      "at": 1393.89,
+      "name": "PIC_0246 אמביאנס",
+      "level": 4.6
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1797.41,
+      "out": 1851.45,
+      "at": 1396.41,
+      "name": "PIC_0246 אמביאנס",
+      "level": 3.6
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1855.42,
+      "out": 1930.16,
+      "at": 1450.45,
+      "name": "PIC_0246 אמביאנס",
+      "level": 4.3
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1946.56,
+      "out": 1950.56,
+      "at": 1525.19,
+      "name": "PIC_0246 אמביאנס",
+      "level": 5.1
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 2015.56,
+      "out": 2052.56,
+      "at": 1529.19,
+      "name": "PIC_0246 אמביאנס",
+      "level": -9.3
+     }
+    ],
+    [
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Burna Boy - For My Hand (feat. Ed Sheeran).mp3",
+      "in": 0.0,
+      "out": 28.53,
+      "at": 0.0,
+      "name": "Burna Boy - For My Hand (feat. Ed Sheeran)",
+      "fade_in": 0.3,
+      "levels": [
+       [
+        11.8,
+        -7.6
+       ],
+       [
+        13.0,
+        -25.6
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Burna Boy - For My Hand (feat. Ed Sheeran).mp3",
+      "in": 28.53,
+      "out": 52.88,
+      "at": 28.53,
+      "name": "Burna Boy - For My Hand (feat. Ed Sheeran)",
+      "levels": [
+       [
+        15.53,
+        -25.6
+       ],
+       [
+        16.83,
+        -7.6
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Burna Boy - For My Hand (feat. Ed Sheeran).mp3",
+      "in": 52.88,
+      "out": 82.33,
+      "at": 52.88,
+      "name": "Burna Boy - For My Hand (feat. Ed Sheeran)",
+      "levels": [
+       [
+        7.52,
+        -7.6
+       ],
+       [
+        8.72,
+        -25.6
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Burna Boy - For My Hand (feat. Ed Sheeran).mp3",
+      "in": 82.33,
+      "out": 130.28,
+      "at": 82.33,
+      "name": "Burna Boy - For My Hand (feat. Ed Sheeran)",
+      "levels": [
+       [
+        20.73,
+        -25.6
+       ],
+       [
+        22.03,
+        -7.6
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Burna Boy - For My Hand (feat. Ed Sheeran).mp3",
+      "in": 130.28,
+      "out": 157.41,
+      "at": 130.28,
+      "name": "Burna Boy - For My Hand (feat. Ed Sheeran)",
+      "levels": [
+       [
+        25.93,
+        -7.6
+       ],
+       [
+        27.13,
+        -25.6
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Burna Boy - For My Hand (feat. Ed Sheeran).mp3",
+      "in": 157.41,
+      "out": 159.124,
+      "at": 157.41,
+      "name": "Burna Boy - For My Hand (feat. Ed Sheeran)",
+      "fade_out": 8.0,
+      "levels": [
+       [
+        0.0,
+        -25.6
+       ],
+       [
+        1.71,
+        -7.6
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Bob Sinclar - Love Generation (Radio Edit).mp3",
+      "in": 0.0,
+      "out": 20.84,
+      "at": 201.07,
+      "name": "Bob Sinclar - Love Generation (Radio Edit)",
+      "fade_in": 0.3,
+      "levels": [
+       [
+        10.12,
+        -13.5
+       ],
+       [
+        11.32,
+        -31.5
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Bob Sinclar - Love Generation (Radio Edit).mp3",
+      "in": 20.84,
+      "out": 36.31,
+      "at": 221.91,
+      "name": "Bob Sinclar - Love Generation (Radio Edit)",
+      "levels": [
+       [
+        9.52,
+        -31.5
+       ],
+       [
+        10.82,
+        -13.5
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Bob Sinclar - Love Generation (Radio Edit).mp3",
+      "in": 36.31,
+      "out": 44.88,
+      "at": 237.38,
+      "name": "Bob Sinclar - Love Generation (Radio Edit)",
+      "levels": [
+       [
+        4.65,
+        -13.5
+       ],
+       [
+        5.85,
+        -31.5
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Bob Sinclar - Love Generation (Radio Edit).mp3",
+      "in": 44.88,
+      "out": 82.36,
+      "at": 245.95,
+      "name": "Bob Sinclar - Love Generation (Radio Edit)",
+      "levels": [
+       [
+        2.72,
+        -31.5
+       ],
+       [
+        4.02,
+        -13.5
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Bob Sinclar - Love Generation (Radio Edit).mp3",
+      "in": 82.36,
+      "out": 123.48,
+      "at": 283.43,
+      "name": "Bob Sinclar - Love Generation (Radio Edit)",
+      "levels": [
+       [
+        33.46,
+        -13.5
+       ],
+       [
+        34.66,
+        -31.5
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Bob Sinclar - Love Generation (Radio Edit).mp3",
+      "in": 123.48,
+      "out": 138.77,
+      "at": 324.55,
+      "name": "Bob Sinclar - Love Generation (Radio Edit)",
+      "levels": [
+       [
+        6.47,
+        -31.5
+       ],
+       [
+        7.77,
+        -13.5
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Bob Sinclar - Love Generation (Radio Edit).mp3",
+      "in": 138.77,
+      "out": 149.46,
+      "at": 339.84,
+      "name": "Bob Sinclar - Love Generation (Radio Edit)",
+      "levels": [
+       [
+        7.52,
+        -13.5
+       ],
+       [
+        8.72,
+        -31.5
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Bob Sinclar - Love Generation (Radio Edit).mp3",
+      "in": 149.46,
+      "out": 154.6,
+      "at": 350.53,
+      "name": "Bob Sinclar - Love Generation (Radio Edit)",
+      "levels": [
+       [
+        1.97,
+        -31.5
+       ],
+       [
+        3.27,
+        -13.5
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Bob Sinclar - Love Generation (Radio Edit).mp3",
+      "in": 154.6,
+      "out": 161.7,
+      "at": 355.67,
+      "name": "Bob Sinclar - Love Generation (Radio Edit)",
+      "levels": [
+       [
+        1.87,
+        -13.5
+       ],
+       [
+        3.07,
+        -31.5
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/Bob Sinclar - Love Generation (Radio Edit).mp3",
+      "in": 161.7,
+      "out": 179.37,
+      "at": 362.77,
+      "name": "Bob Sinclar - Love Generation (Radio Edit)",
+      "fade_out": 8.0,
+      "levels": [
+       [
+        4.03,
+        -31.5
+       ],
+       [
+        5.33,
+        -13.5
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/youve-got-the-love.mp3",
+      "in": 0.0,
+      "out": 3.1,
+      "at": 379.84,
+      "name": "youve-got-the-love",
+      "fade_in": 0.3,
+      "levels": [
+       [
+        0.0,
+        -5.6
+       ],
+       [
+        0.2,
+        -23.6
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/youve-got-the-love.mp3",
+      "in": 3.1,
+      "out": 46.26,
+      "at": 382.94,
+      "name": "youve-got-the-love",
+      "levels": [
+       [
+        2.89,
+        -23.6
+       ],
+       [
+        4.19,
+        -5.6
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/youve-got-the-love.mp3",
+      "in": 46.26,
+      "out": 88.88,
+      "at": 426.1,
+      "name": "youve-got-the-love",
+      "levels": [
+       [
+        38.97,
+        -5.6
+       ],
+       [
+        40.17,
+        -23.6
+       ]
+      ]
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/מוזיקה/youve-got-the-love.mp3",
+      "in": 88.88,
+      "out": 147.94,
+      "at": 468.72,
+      "name": "youve-got-the-love",
+      "fade_out": 18.0,
+      "levels": [
+       [
+        2.45,
+        -23.6
+       ],
+       [
+        3.75,
+        -5.6
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1112.06,
+      "out": 1128.56,
+      "at": 1076.42,
+      "name": "PIC_0246 כפיים",
+      "fade_in": 0.5,
+      "fade_out": 1.5,
+      "level": -3.0
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/סאונד מוגבר/PIC_0246 +12dB.wav",
+      "in": 1750.06,
+      "out": 1755.56,
+      "at": 1388.39,
+      "name": "PIC_0246 כפיים",
+      "fade_in": 0.5,
+      "fade_out": 1.5,
+      "level": -3.4
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 1924.06,
+      "out": 1930.16,
+      "at": 1519.09,
+      "name": "PIC_0246 כפיים",
+      "fade_in": 0.5,
+      "fade_out": 1.5,
+      "level": 6.0
+     },
+     {
+      "src": "/Volumes/Ohad SSD/קרן ואור 7.7.26/raw/B CAM/PIC_0246.MP4",
+      "in": 2030.06,
+      "out": 2052.56,
+      "at": 1543.69,
+      "name": "PIC_0246 כפיים",
+      "fade_in": 0.5,
+      "fade_out": 1.5,
+      "level": -5.0
+     }
+    ]
+   ],
+   "markers": [
+    {
+     "t": 0.0,
+     "name": "פתיחה",
+     "comment": ""
+    },
+    {
+     "t": 13.0,
+     "name": "התארגנות",
+     "comment": ""
+    },
+    {
+     "t": 163.65,
+     "name": "המפגש",
+     "comment": "סאונד טבעי בלבד"
+    },
+    {
+     "t": 201.07,
+     "name": "צילומי זוג",
+     "comment": ""
+    },
+    {
+     "t": 379.84,
+     "name": "קבלת פנים, משפחה, כתובה",
+     "comment": ""
+    },
+    {
+     "t": 526.78,
+     "name": "חופה",
+     "comment": "מולטיקאם A/B/C, סאונד רשמקול 001 ו-B לאמביאנס. ברכות מקוצרות, הנדרים שלמים"
+    },
+    {
+     "t": 532.78,
+     "name": "כניסה: אור נכנס ומחכה",
+     "comment": ""
+    },
+    {
+     "t": 604.78,
+     "name": "כניסה: קרן מגיעה, הינומה, נכנסים לחופה",
+     "comment": ""
+    },
+    {
+     "t": 753.28,
+     "name": "המנחה: הסבים והסבתות",
+     "comment": ""
+    },
+    {
+     "t": 819.48,
+     "name": "מה קרן אמרה על אור",
+     "comment": ""
+    },
+    {
+     "t": 879.3,
+     "name": "מה אור אמר על קרן",
+     "comment": ""
+    },
+    {
+     "t": 926.4,
+     "name": "איך הכירו",
+     "comment": ""
+    },
+    {
+     "t": 997.92,
+     "name": "ברכת הדרך (מקוצר)",
+     "comment": ""
+    },
+    {
+     "t": 1037.32,
+     "name": "יין",
+     "comment": ""
+    },
+    {
+     "t": 1044.72,
+     "name": "טבעת",
+     "comment": ""
+    },
+    {
+     "t": 1062.12,
+     "name": "הרי את מקודשת",
+     "comment": ""
+    },
+    {
+     "t": 1092.92,
+     "name": "שהחיינו",
+     "comment": ""
+    },
+    {
+     "t": 1100.92,
+     "name": "כתובה",
+     "comment": ""
+    },
+    {
+     "t": 1107.22,
+     "name": "כתובה: ההתחייבויות",
+     "comment": ""
+    },
+    {
+     "t": 1131.42,
+     "name": "שבע ברכות (הברכה האחרונה)",
+     "comment": ""
+    },
+    {
+     "t": 1168.82,
+     "name": "קרן: טבעת ונדרים",
+     "comment": ""
+    },
+    {
+     "t": 1393.89,
+     "name": "אור: נדרים",
+     "comment": ""
+    },
+    {
+     "t": 1525.19,
+     "name": "ירושלים",
+     "comment": ""
+    },
+    {
+     "t": 1529.19,
+     "name": "אם אשכחך, שבירת הכוס",
+     "comment": ""
+    },
+    {
+     "t": 1566.19,
+     "name": "ריקודים: הלהקה אחרי החופה",
+     "comment": ""
+    },
+    {
+     "t": 1771.14,
+     "name": "ריקודים: מול הבמה",
+     "comment": ""
+    },
+    {
+     "t": 1850.43,
+     "name": "ריקודים: אור על הכתפיים",
+     "comment": ""
+    },
+    {
+     "t": 2079.25,
+     "name": "ריקודים: הרמות וכיסאות",
+     "comment": ""
+    },
+    {
+     "t": 2295.99,
+     "name": "ריקודים: הדי ג'יי",
+     "comment": ""
+    },
+    {
+     "t": 2384.13,
+     "name": "ריקודים: אחרי חצות",
+     "comment": ""
+    },
+    {
+     "t": 2467.01,
+     "name": "סיום",
+     "comment": ""
+    },
+    {
+     "t": 2487.25,
+     "name": "סוף",
+     "comment": ""
+    }
+   ],
+   "continuous": true
+  }
+ ]
+}

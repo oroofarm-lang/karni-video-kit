@@ -1,0 +1,417 @@
+{
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "grade": "curves=all='0/0 0.12/0.02 0.30/0.20 0.50/0.52 0.70/0.82 0.85/0.95 1/1',eq=saturation=1.55",
+ "captions": {
+  "enabled": false
+ },
+ "texts": [],
+ "loudness": -14,
+ "name": "style_A",
+ "title": "סגנון A - אש",
+ "clips": [
+  {
+   "src": "raw/Video_27-10-2026__13_57_41.mp4",
+   "in": 3.1,
+   "out": 4.09,
+   "why": "A: פתיחה על הדרופ: פרץ אש",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.12
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_56_04.mp4",
+   "in": 34.6,
+   "out": 35.59,
+   "why": "A: תומר מאחורי הלהבה",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_58_50.mp4",
+   "in": 0.6,
+   "out": 1.095,
+   "why": "A: להבה מתחת למחבת",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_57_15.mp4",
+   "in": 0.8,
+   "out": 1.295,
+   "why": "A: צבת, שרימפס למחבת",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_58_16.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "A: עשבים לתוך מחבת עם אדים",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.1
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_01_17.mp4",
+   "in": 1.6,
+   "out": 3.085,
+   "why": "A: תומר יוצק שמן (השם שלו)",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_56_53.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "A: תומר ליד הכיריים",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_56_04.mp4",
+   "in": 9.6,
+   "out": 10.59,
+   "why": "A: תומר יוצק שמן מבקבוק",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_24_41.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "A: הבר והחלונות",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_47_51.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "A: מלצרית ליד החלונות (תל אביב)",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__15_01_36.mp4",
+   "in": 3.0,
+   "out": 3.99,
+   "why": "A: ידיים מסדרות ירוקים",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_17_26.mp4",
+   "in": 2.1,
+   "out": 2.595,
+   "why": "A: סכין",
+   "no_captions": true,
+   "rotate": "ccw",
+   "volume": 0.1
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_19_14.mp4",
+   "in": 3.0,
+   "out": 3.495,
+   "why": "A: ג'וליאן, קלוז",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_38_23.mp4",
+   "in": 2.0,
+   "out": 2.99,
+   "why": "A: צבת וירקות צלויים",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_59_33.mp4",
+   "in": 5.0,
+   "out": 5.495,
+   "why": "A: דיסק קראמבל",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_02_18.mp4",
+   "in": 7.8,
+   "out": 8.79,
+   "why": "A: פסטה מורמת גבוה",
+   "no_captions": true,
+   "frame": "center",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_02_27.mp4",
+   "in": 23.6,
+   "out": 24.095,
+   "why": "A: פסטה לקן",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_02_40.mp4",
+   "in": 3.0,
+   "out": 3.99,
+   "why": "A: רוטב על הפסטה",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_03_18.mp4",
+   "in": 2.0,
+   "out": 2.495,
+   "why": "A: גבינה",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_32_59.mp4",
+   "in": 14.0,
+   "out": 14.495,
+   "why": "A: פינצטה על הקרודו",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_34_06.mp4",
+   "in": 9.6,
+   "out": 10.095,
+   "why": "A: כפית פנינים",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_34_29.mp4",
+   "in": 17.0,
+   "out": 17.99,
+   "why": "A: טפטפת",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_30_38.mp4",
+   "in": 15.0,
+   "out": 15.99,
+   "why": "A: תומר, זרם שמן על מנה ירוקה",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_27_33.mp4",
+   "in": 0.5,
+   "out": 1.49,
+   "why": "A: מנה גמורה",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_31_22.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "A: הצוות בדלפק",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_39_19.mp4",
+   "in": 1.1,
+   "out": 2.09,
+   "why": "A: צלחת על הפס",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_24_41.mp4",
+   "in": 2.7,
+   "out": 3.69,
+   "why": "A: הבר (משקה)",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_53_11.mp4",
+   "in": 0.6,
+   "out": 1.59,
+   "why": "A: מלצרית עורכת שולחן",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_22_36.mp4",
+   "in": 2.0,
+   "out": 2.99,
+   "why": "A: מנות על השולחן",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_49_18.mp4",
+   "in": 3.5,
+   "out": 4.49,
+   "why": "A: מגש לחם",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_36_22.mp4",
+   "in": 2.0,
+   "out": 3.485,
+   "why": "A: קרודו מלמעלה",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_43_05.mp4",
+   "in": 12.0,
+   "out": 13.485,
+   "why": "A: השף הולך למצלמה ומחייך",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_45_06.mp4",
+   "in": 3.6,
+   "out": 4.59,
+   "why": "A: הצוות יושב בחוץ",
+   "no_captions": true,
+   "rotate": "ccw",
+   "zoom": 1.5,
+   "frame": {
+    "x": 0.5,
+    "y": 0.6
+   },
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_27_22.mp4",
+   "in": 0.6,
+   "out": 2.58,
+   "why": "A: סיום: מנה, זום-אין",
+   "no_captions": true,
+   "rotate": "ccw",
+   "mute": true,
+   "zoom": 1.0,
+   "zoom_end": 1.08
+  }
+ ],
+ "voice": {
+  "src": "assets/voice_A.wav",
+  "volume": 1.0,
+  "segments": [
+   {
+    "in": 0,
+    "out": 31.68,
+    "at": 0
+   }
+  ],
+  "source_segments": [
+   {
+    "in": 27.36,
+    "out": 30.95,
+    "at": 0.25,
+    "text": "With the fire in the heart of everything we do."
+   },
+   {
+    "in": 3.82,
+    "out": 9.0,
+    "at": 4.2,
+    "text": "Tomer Tal, and I am chef and co-owner of Bo'u restaurant in Tel Aviv."
+   },
+   {
+    "in": 23.56,
+    "out": 26.85,
+    "at": 9.7,
+    "text": "Our cooking is driven by seasonal ingredients."
+   },
+   {
+    "in": 32.0,
+    "out": 36.1,
+    "at": 13.4,
+    "text": "We love exploring different ingredients, flavors and techniques."
+   },
+   {
+    "in": 36.2,
+    "out": 38.8,
+    "at": 17.8,
+    "text": "Always letting the season guide us."
+   },
+   {
+    "in": 9.15,
+    "out": 11.7,
+    "at": 20.6,
+    "text": "Bo'u offers a full range experience."
+   },
+   {
+    "in": 12.24,
+    "out": 15.4,
+    "at": 23.4,
+    "text": "You can come for a drink, spend an evening with us,"
+   },
+   {
+    "in": 62.9,
+    "out": 64.4,
+    "at": 26.9,
+    "text": "So what are you waiting for?"
+   },
+   {
+    "in": 59.5,
+    "out": 62.65,
+    "at": 28.5,
+    "text": "And by the way, Bo'u means come in Hebrew."
+   }
+  ],
+  "_note": "segments of voice_soundcleaner_strong.wav, pre-placed (no extra processing)"
+ },
+ "music": {
+  "src": "assets/music_bed_A.wav",
+  "start": 0,
+  "volume": 0.12,
+  "duck": false,
+  "fade_in": 0.02,
+  "fade_out": 0.8,
+  "pieces": [
+   [
+    42.0,
+    67.745
+   ],
+   [
+    164.785,
+    170.726
+   ]
+  ],
+  "_note": "Morning Haze (Artlist). pieces = track in/out, back to back"
+ }
+}

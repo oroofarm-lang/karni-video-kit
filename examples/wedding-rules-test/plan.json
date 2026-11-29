@@ -1,0 +1,26 @@
+{
+ "name": "wedding-rules-test",
+ "fps": 25,
+ "bins": {
+  "raw/A CAM__A_0213C306A260615_141229E8_CANON.mp4": "הכנות",
+  "raw/A CAM__A_0213C373A260615_151309RR_CANON.mp4": "קבלת פנים",
+  "raw/A CAM__A_0213C544A260615_204224EJ_CANON.mp4": "חופה",
+  "raw/A CAM__A_0213C552A260615_223006J4_CANON.mp4": "ריקודים"
+ },
+ "sequences": [
+  {"name": "בדיקה - כותרות ותיקיות", "w": 1920, "h": 1080,
+   "video": [
+    [{"src": "raw/A CAM__A_0213C306A260615_141229E8_CANON.mp4", "in": 1, "out": 5, "at": 0},
+     {"src": "raw/A CAM__A_0213C373A260615_151309RR_CANON.mp4", "in": 1, "out": 5, "at": 4},
+     {"src": "raw/A CAM__A_0213C544A260615_204224EJ_CANON.mp4", "in": 10, "out": 14, "at": 8},
+     {"src": "raw/A CAM__A_0213C552A260615_223006J4_CANON.mp4", "in": 1, "out": 5, "at": 12}],
+    [{"text": "Bar", "at": 0, "dur": 4, "size": 150, "color": "E9B8A6", "pos": [0.42, 0.48], "name": "שם 1"},
+     {"text": "Stav", "at": 4, "dur": 4, "size": 150, "color": "E9B8A6", "pos": [0.58, 0.48], "name": "שם 2"}],
+    [{"text": "&", "at": 0, "dur": 4, "size": 108, "color": "E9B8A6", "font": "Baskerville", "name": "וגם"},
+     {"text": "15.06.2026", "at": 8, "dur": 4, "size": 72, "color": "F4EDE4", "font": "Baskerville", "pos": [0.5, 0.56], "name": "תאריך"}],
+    [{"src": "assets/logo/LOGO-ALL WHITE.png", "in": 0, "out": 3, "at": 13, "scale": 10}]
+   ],
+   "audio": [[{"src": "music/מאיר בנאי - אבל את.mp3", "in": 0, "out": 16, "at": 0, "level": -6}]],
+   "markers": [{"t": 0, "name": "בדיקה"}]}
+ ]
+}

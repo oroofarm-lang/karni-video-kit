@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>בוחר פריימים</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">בוחר פריימים</div>
+  <div class="seq" id="seq">—</div>
+</header>
+<main>
+  <p class="msg" id="msg"></p>
+  <div class="now">
+    <div class="pos" id="pos">—</div>
+    <div class="name" id="name">פתחו סיקוונס "כל הרגעים" ולחצו כאן</div>
+    <div class="state" id="state"></div>
+  </div>
+  <div class="keys">
+    <button id="yes" class="k yes"><b></b>כן</button>
+    <button id="must" class="k must"><b></b>חובה</button>
+    <button id="no" class="k no"><b></b>לא</button>
+  </div>
+  <div class="keys small">
+    <button id="prev" class="k"><b></b>הקודם</button>
+    <button id="play" class="k"><b></b>נגן</button>
+    <button id="next" class="k"><b></b>הבא</button>
+  </div>
+  <p class="hint" id="hint"></p>
+  <label class="auto"><input type="checkbox" id="autoplay" checked> לנגן לבד את הרגע הבא</label>
+  <div class="count" id="count"></div>
+  <button id="finish" class="finish">סיימתי לבחור</button>
+  <button id="learn" class="learn">לימוד מקשים</button>
+  <div id="learnbox" class="learnbox" hidden>
+    <p class="hint">לוחצים על פעולה ואז על המקש שרוצים בשבילה. Esc מבטל.
+      מקשים שפרמייר משתמש בהם לעצמו לא יגיעו לכאן: אם שום דבר לא קורה, בוחרים מקש אחר.</p>
+    <div id="keylist"></div>
+    <button id="resetkeys" class="k">חזרה לברירת המחדל</button>
+  </div>
+</main>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+{
+ "name": "bar_B",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "grade": "eq=contrast=1.17:saturation=1.19:gamma=0.84:brightness=-0.03,colorbalance=rs=-0.02:bs=0.08:rm=0.04:bm=-0.005:rh=0.06:gh=0.02:bh=-0.05,vignette=PI/4.2,noise=alls=5:allf=t",
+ "clips": [
+  {
+   "src": "raw/V_18_23_45.mov",
+   "in": 0.1,
+   "out": 1.633,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "raw/V_17_40_31.mp4",
+   "in": 0.5,
+   "out": 2.682,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_18_19_37.mov",
+   "in": 0.5,
+   "out": 2.683,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "raw/V_18_19_18.mov",
+   "in": 4.0,
+   "out": 6.159,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "raw/V_18_20_36.mov",
+   "in": 1.2,
+   "out": 2.849,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "raw/V_18_21_07.mov",
+   "in": 0.5,
+   "out": 2.125,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "raw/V_18_21_15.mov",
+   "in": 5.9,
+   "out": 8.083,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "raw/V_18_21_29.mov",
+   "in": 7.0,
+   "out": 10.831,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "raw/V_18_22_12.mov",
+   "in": 8.0,
+   "out": 10.183,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "raw/V_18_22_12.mov",
+   "in": 11.5,
+   "out": 12.591,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "raw/V_18_22_53.mov",
+   "in": 2.0,
+   "out": 3.626,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "raw/V_18_22_53.mov",
+   "in": 6.5,
+   "out": 8.682,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "raw/V_18_23_23.mov",
+   "in": 3.3,
+   "out": 5.483,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true
+  },
+  {
+   "src": "raw/V_18_05_15.mp4",
+   "in": 2.6,
+   "out": 4.783,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_17_48_04.mp4",
+   "in": 4.0,
+   "out": 6.74,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw",
+   "zoom": 1.0,
+   "zoom_end": 1.05
+  }
+ ],
+ "music": {
+  "src": "music/Alex MakeMusic - Night Lights.mp3",
+  "start": 0.0,
+  "volume": 0.5,
+  "duck": false,
+  "fade_in": 0.05,
+  "fade_out": 1.2
+ },
+ "captions": {
+  "enabled": false
+ },
+ "texts": [
+  {
+   "text": "ערב בעמק",
+   "start": 0.2,
+   "end": 3.61,
+   "y": 0.68,
+   "font": "Bellefair",
+   "size": 112,
+   "outline": 5,
+   "fade": 0.2,
+   "blur": 8
+  },
+  {
+   "text": "מתחילים בבר",
+   "start": 3.81,
+   "end": 11.23,
+   "y": 0.68,
+   "font": "Bellefair",
+   "size": 112,
+   "outline": 5,
+   "fade": 0.2,
+   "blur": 8
+  },
+  {
+   "text": "שייק",
+   "start": 11.43,
+   "end": 13.46,
+   "y": 0.68,
+   "font": "Bellefair",
+   "size": 112,
+   "outline": 5,
+   "fade": 0.2,
+   "blur": 8
+  },
+  {
+   "text": "מסננים",
+   "start": 13.61,
+   "end": 17.29,
+   "y": 0.68,
+   "font": "Bellefair",
+   "size": 112,
+   "outline": 5,
+   "fade": 0.2,
+   "blur": 8
+  },
+  {
+   "text": "ומגישים",
+   "start": 17.39,
+   "end": 20.57,
+   "y": 0.68,
+   "font": "Bellefair",
+   "size": 112,
+   "outline": 5,
+   "fade": 0.2,
+   "blur": 8
+  },
+  {
+   "text": "לחיים",
+   "start": 24.53,
+   "end": 26.56,
+   "y": 0.68,
+   "font": "Bellefair",
+   "size": 112,
+   "outline": 5,
+   "fade": 0.2,
+   "blur": 8
+  },
+  {
+   "text": "Night Vibes",
+   "start": 28.893,
+   "end": 31.433,
+   "y": 0.43,
+   "font": "Marvelous Photograph Script",
+   "size": 320,
+   "outline": 4,
+   "blur": 10,
+   "fade": 0.35
+  },
+  {
+   "text": "עמק בראסרי",
+   "start": 29.143,
+   "end": 31.433,
+   "y": 0.505,
+   "font": "Bellefair",
+   "size": 78,
+   "outline": 4,
+   "blur": 8,
+   "fade": 0.35
+  }
+ ],
+ "loudness": -14
+}

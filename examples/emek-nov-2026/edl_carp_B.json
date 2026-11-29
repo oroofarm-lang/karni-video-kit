@@ -1,0 +1,263 @@
+{
+ "name": "carp_B",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "grade": "eq=contrast=1.05:saturation=1.07:gamma=0.98,colorbalance=bs=0.03:bm=0.015,noise=alls=5:allf=t",
+ "clips": [
+  {
+   "src": "raw/V_19_19_41.mp4",
+   "in": 44.0,
+   "out": 47.9,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_19_41.mp4",
+   "in": 30.8,
+   "out": 32.55,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_21_34.mp4",
+   "in": 12.8,
+   "out": 14.5,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_22_26.mp4",
+   "in": 0.8,
+   "out": 2.2,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_22_26.mp4",
+   "in": 9.8,
+   "out": 11.05,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_22_55.mp4",
+   "in": 0.3,
+   "out": 2.0,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_23_57.mp4",
+   "in": 2.8,
+   "out": 4.6,
+   "speed": 1.0,
+   "volume": 0.06,
+   "mute": false,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_24_07.mp4",
+   "in": 0.3,
+   "out": 1.85,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_26_29.mp4",
+   "in": 4.3,
+   "out": 5.9,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_30_00.mp4",
+   "in": 2.0,
+   "out": 4.4,
+   "speed": 1.5,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_30_55.mp4",
+   "in": 0.5,
+   "out": 1.93,
+   "speed": 0.55,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw",
+   "zoom": 1.0,
+   "zoom_end": 1.06
+  },
+  {
+   "src": "raw/A_0098D410A251229_1855221N_CANON.MP4",
+   "in": 0.3,
+   "out": 2.2,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/A_0098D410A251229_1855221N_CANON.MP4",
+   "in": 3.4,
+   "out": 4.8,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/0X7A1149.MP4",
+   "in": 3.0,
+   "out": 4.45,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_39_00.mp4",
+   "in": 2.68,
+   "out": 8.43,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  }
+ ],
+ "music": {
+  "src": "music/FrozenjaZz - Mellow Sofa.mp3",
+  "start": 7.36,
+  "volume": 0.11,
+  "duck": false,
+  "fade_in": 0.05,
+  "fade_out": 1.2
+ },
+ "captions": {
+  "enabled": true,
+  "font": "Heebo Black",
+  "size": 78,
+  "color": "FFFFFF",
+  "highlight": "FFC24A",
+  "outline": 6,
+  "y": 0.7,
+  "words_per_line": 3,
+  "max_chars": 18,
+  "replace": {
+   "טיפל": "פלפל",
+   "בלסמים": "בלסמי",
+   "וייסברטן": "וייסבראטן",
+   "הקרפצ": "הקרפצ'ו",
+   "קרפצ": "קרפצ'ו",
+   "'ו": "",
+   "ויטור": "ויטורה",
+   "ברסרי": "בראסרי"
+  }
+ },
+ "texts": [],
+ "loudness": -14,
+ "voice": {
+  "src": "assets/voice/chef_voice.wav",
+  "segments": [
+   {
+    "in": 44.15,
+    "out": 47.85,
+    "at": 0.15,
+    "tid": "V_19_19_41",
+    "toff": 0.0
+   },
+   {
+    "in": 48.0,
+    "out": 49.75,
+    "at": 4.0,
+    "tid": "V_19_19_41",
+    "toff": 0.0
+   },
+   {
+    "in": 19.02,
+    "out": 22.76,
+    "at": 5.95,
+    "tid": "V_19_19_41",
+    "toff": 0.0
+   },
+   {
+    "in": 23.0,
+    "out": 24.95,
+    "at": 9.75,
+    "tid": "V_19_19_41",
+    "toff": 0.0
+   },
+   {
+    "in": 25.45,
+    "out": 26.14,
+    "at": 11.95,
+    "tid": "V_19_19_41",
+    "toff": 0.0
+   },
+   {
+    "in": 26.58,
+    "out": 27.4,
+    "at": 12.66,
+    "tid": "V_19_19_41",
+    "toff": 0.0
+   },
+   {
+    "in": 31.9,
+    "out": 39.0,
+    "at": 13.75,
+    "tid": "V_19_19_41",
+    "toff": 0.0
+   },
+   {
+    "in": 14.08,
+    "out": 18.3,
+    "at": 21.1,
+    "tid": "V_19_19_41",
+    "toff": 0.0
+   },
+   {
+    "in": 102.68,
+    "out": 107.98,
+    "at": 25.6,
+    "tid": "V_19_39_00",
+    "toff": 100.0
+   }
+  ],
+  "volume": 1.0
+ }
+}

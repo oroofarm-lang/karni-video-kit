@@ -1,0 +1,256 @@
+{
+ "name": "v1",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "grade": "curves=all='0/0 0.12/0.02 0.30/0.20 0.50/0.52 0.70/0.82 0.85/0.95 1/1',eq=saturation=1.55",
+ "clips": [
+  {
+   "src": "raw/Video_27-10-2026__13_56_04.mp4",
+   "in": 33.9,
+   "out": 35.9,
+   "why": "הוק: האש נדלקת במחבת מול תומר | Bo'u means come in Hebrew",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.35
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_18_29.mp4",
+   "in": 0.3,
+   "out": 1.75,
+   "why": "My name is Tomer Tal: קלוז-אפ על תומר בפס",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.25
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_17_29.mp4",
+   "in": 2.0,
+   "out": 4.0,
+   "why": "and I am chef and co-owner: תומר מבשל, סירים תלויים",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_53_11.mp4",
+   "in": 0.6,
+   "out": 2.6,
+   "why": "of Bo'u restaurant in Tel Aviv: חלל המסעדה והחלונות",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.25
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_22_21.mp4",
+   "in": 1.5,
+   "out": 2.8,
+   "why": "Bo'u offers: תומר והשף השני ליד החלון",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_23_42.mp4",
+   "in": 0.4,
+   "out": 1.7,
+   "why": "a full range experience: צוות השירות",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_24_41.mp4",
+   "in": 1.2,
+   "out": 2.8,
+   "why": "You can come for a drink: הבר והאורחים",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.25
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_45_06.mp4",
+   "in": 5.0,
+   "out": 6.75,
+   "why": "spend the evening with us: הצוות יושב וצוחק",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true,
+   "zoom": 1.5,
+   "frame": {
+    "x": 0.5,
+    "y": 0.6
+   }
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_51_24.mp4",
+   "in": 0.5,
+   "out": 2.15,
+   "why": "Enjoy a quick bite: לחם ומטבלים",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_22_36.mp4",
+   "in": 0.3,
+   "out": 2.2,
+   "why": "or sit for a long meal: שולחן מנות",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_19_14.mp4",
+   "in": 2.0,
+   "out": 3.65,
+   "why": "Our cooking is driven: סכין ואספרגוס",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_38_23.mp4",
+   "in": 4.0,
+   "out": 5.6,
+   "why": "by seasonal ingredients: מנת שעועית ירוקה",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_57_41.mp4",
+   "in": 2.3,
+   "out": 4.45,
+   "why": "with fire at the heart: כדור האש",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.4
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_19_00.mp4",
+   "in": 1.0,
+   "out": 2.45,
+   "why": "of everything we do: הגריל והעשן",
+   "rotate": "ccw",
+   "no_captions": true,
+   "volume": 0.3
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_18_01.mp4",
+   "in": 1.0,
+   "out": 2.65,
+   "why": "We love exploring different ingredients: פסטה טרייה באדים",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_34_29.mp4",
+   "in": 18.0,
+   "out": 19.75,
+   "why": "flavors and techniques: פיפטה על דג נא",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__14_01_57.mp4",
+   "in": 1.0,
+   "out": 2.7,
+   "why": "always letting: צילחות פירות ים",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  },
+  {
+   "src": "raw/Video_27-10-2026__13_27_33.mp4",
+   "in": 1.5,
+   "out": 3.2,
+   "why": "the season guide us: מנה מוגמרת",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true,
+   "zoom": 1.0,
+   "zoom_end": 1.08
+  },
+  {
+   "src": "raw/Video_27-10-2026__12_43_05.mp4",
+   "in": 13.0,
+   "out": 15.7,
+   "why": "So what are you waiting for?: השף השני מגיע למצלמה מחייך, מחוץ למסעדה",
+   "rotate": "ccw",
+   "no_captions": true,
+   "mute": true
+  }
+ ],
+ "voice": {
+  "src": "raw/Video_27-10-2026__15_40_44.mp4",
+  "volume": 1.0,
+  "filter": "highpass=f=110:p=2,highpass=f=110:p=2,afftdn=nr=24:nf=-22:tn=0:gs=8,equalizer=f=280:t=q:w=1.0:g=-4,equalizer=f=3500:t=q:w=0.9:g=4,highshelf=f=7500:g=4",
+  "post": "acompressor=threshold=-18dB:ratio=3:attack=8:release=150:makeup=2,alimiter=limit=0.9",
+  "segments": [
+   {
+    "in": 60.8,
+    "out": 62.65,
+    "at": 0.1
+   },
+   {
+    "in": 3.82,
+    "out": 9.0,
+    "at": 2.07
+   },
+   {
+    "in": 9.15,
+    "out": 11.7,
+    "at": 7.42
+   },
+   {
+    "in": 12.24,
+    "out": 15.4,
+    "at": 10.12
+   },
+   {
+    "in": 16.34,
+    "out": 19.74,
+    "at": 13.48
+   },
+   {
+    "in": 23.56,
+    "out": 26.56,
+    "at": 17.08
+   },
+   {
+    "in": 27.36,
+    "out": 30.76,
+    "at": 20.26
+   },
+   {
+    "in": 32.0,
+    "out": 38.68,
+    "at": 23.84
+   },
+   {
+    "in": 62.9,
+    "out": 64.35,
+    "at": 30.74
+   }
+  ]
+ },
+ "music": {
+  "src": "raw/Video_27-10-2026__13_56_04.mp4",
+  "start": 7.0,
+  "volume": 0.12,
+  "duck": false,
+  "fade_in": 0.2,
+  "fade_out": 0.5,
+  "_note": "לא מוזיקה: מיטת אווירת מטבח נקייה מדיבורים"
+ },
+ "captions": {
+  "enabled": false
+ },
+ "texts": [],
+ "loudness": -14
+}

@@ -1,0 +1,220 @@
+{
+ "name": "carp_C",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "grade": "eq=contrast=1.05:saturation=1.07:gamma=0.98,colorbalance=bs=0.03:bm=0.015,noise=alls=5:allf=t",
+ "clips": [
+  {
+   "src": "raw/V_19_23_57.mp4",
+   "in": 2.8,
+   "out": 4.055,
+   "speed": 1.0,
+   "volume": 0.04,
+   "mute": false,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_30_55.mp4",
+   "in": 1.0,
+   "out": 1.627,
+   "speed": 0.5,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_22_26.mp4",
+   "in": 1.0,
+   "out": 1.604,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_24_07.mp4",
+   "in": 0.5,
+   "out": 1.127,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_26_29.mp4",
+   "in": 4.5,
+   "out": 5.15,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_30_00.mp4",
+   "in": 3.0,
+   "out": 3.906,
+   "speed": 1.5,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_24_25.mp4",
+   "in": 7.544,
+   "out": 10.3,
+   "speed": 1.0,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_30_47.mp4",
+   "in": 0.3,
+   "out": 1.98,
+   "speed": 0.6,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw",
+   "zoom": 1.0,
+   "zoom_end": 1.08
+  },
+  {
+   "src": "raw/A_0098D410A251229_1855221N_CANON.MP4",
+   "in": 0.3,
+   "out": 1.35,
+   "speed": 0.7,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/V_19_31_03.mp4",
+   "in": 0.3,
+   "out": 1.2,
+   "speed": 0.6,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw"
+  },
+  {
+   "src": "raw/A_0098D410A251229_1855221N_CANON.MP4",
+   "in": 10.95,
+   "out": 12.6,
+   "speed": 0.55,
+   "volume": 0.0,
+   "mute": true,
+   "no_captions": true,
+   "rotate": "ccw",
+   "zoom": 1.0,
+   "zoom_end": 1.06
+  }
+ ],
+ "music": {
+  "src": "music/FrozenjaZz - Mellow Sofa.mp3",
+  "start": 7.36,
+  "volume": 0.14,
+  "duck": false,
+  "fade_in": 0.05,
+  "fade_out": 1.2
+ },
+ "captions": {
+  "enabled": true,
+  "font": "Heebo Black",
+  "size": 78,
+  "color": "FFFFFF",
+  "highlight": "FFC24A",
+  "outline": 6,
+  "y": 0.7,
+  "words_per_line": 3,
+  "max_chars": 18,
+  "replace": {
+   "טיפל": "פלפל",
+   "בלסמים": "בלסמי",
+   "וייסברטן": "וייסבראטן",
+   "הקרפצ": "הקרפצ'ו",
+   "קרפצ": "קרפצ'ו",
+   "'ו": "",
+   "ויטור": "ויטורה",
+   "ברסרי": "בראסרי"
+  }
+ },
+ "texts": [
+  {
+   "text": "למה זה נקרא\nקרפצ'ו?",
+   "start": 0.15,
+   "end": 2.45,
+   "y": 0.4,
+   "font": "Heebo Black",
+   "size": 118,
+   "outline": 6,
+   "fade": 0.2
+  },
+  {
+   "text": "Vittore Carpaccio",
+   "start": 8.55,
+   "end": 10.4,
+   "y": 0.4,
+   "font": "Bellefair",
+   "size": 92,
+   "outline": 4,
+   "blur": 8,
+   "fade": 0.3
+  },
+  {
+   "text": "Carpaccio",
+   "start": 13.6,
+   "end": 16.6,
+   "y": 0.43,
+   "font": "Marvelous Photograph Script",
+   "size": 320,
+   "outline": 4,
+   "blur": 10,
+   "fade": 0.35
+  },
+  {
+   "text": "עמק בראסרי",
+   "start": 13.85,
+   "end": 16.6,
+   "y": 0.505,
+   "font": "Bellefair",
+   "size": 78,
+   "outline": 4,
+   "blur": 8,
+   "fade": 0.35
+  }
+ ],
+ "loudness": -14,
+ "voice": {
+  "src": "assets/voice/chef_voice.wav",
+  "segments": [
+   {
+    "in": 67.55,
+    "out": 72.9,
+    "at": 5.0,
+    "tid": "V_19_24_25",
+    "toff": 60.0
+   },
+   {
+    "in": 76.48,
+    "out": 79.05,
+    "at": 10.55,
+    "tid": "V_19_24_25",
+    "toff": 60.0
+   }
+  ],
+  "volume": 1.0
+ }
+}
